@@ -437,8 +437,10 @@ existing site, linked from the homepage and footer. It compares original summari
 event record. AI 2040's Plan A remains a **policy recommendation**, not a competing unconditional
 prediction. Scenario alternatives remain explicitly conditional.
 
-The embedded `timelineData` JSON is the only data source for this page. Its snapshot was reviewed
-on **22 September 2026**, with the latest precisely dated included event on **18 September 2026**.
+The embedded `timelineData` JSON is the only data source for this page. Its snapshot was first reviewed
+on **22 September 2026** and last revised on **11 November 2026** (an owner-requested editorial review adding
+METR's 5 November 2026 assessment of AI R&D acceleration at Anthropic and the AI Futures Project's
+10 November 2026 timelines update), with the latest precisely dated included event on **10 November 2026**.
 This is not a live feed or exhaustive news archive. Each event has a primary source, its own date,
 one or more individually explained checkpoint mappings, and an explicit limitation. Source dates
 are separate from event dates; revisions, effective dates, undated guidance, and month-only dates

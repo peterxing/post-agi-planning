@@ -2646,7 +2646,7 @@
       "id": "2028-5",
       "sourceId": "ref-1b5c7b499756",
       "predictionText": "Superintelligence emerges and recursive self-improvement begins on my ungoverned 2028–2030 branch",
-      "predictionSha256": "f281fbad7c594bf1d43543a112357a6a01fc506043f1cb4c1827d0b1feb8d8cd",
+      "predictionSha256": "22f68c1dd4e52d2f503e1eb6e89e5dcc9e65004bb432b7857f329f7528a58dd3",
       "predictionTextSha256": "14ec17ba0fb37e06fbb8f1b3e0f58e23eac1d86cf5113664c766cdf96dbc6766",
       "domain": "technology",
       "excerpt": "AlphaEvolve enhanced the efficiency of Google's data centers, chip design and AI training processes — including training the large language models underlying AlphaEvolve itself.",
@@ -2662,7 +2662,7 @@
         "evidence": "it sped up this vital kernel in Gemini’s architecture by 23%, leading to a 1% reduction in Gemini's training time."
       },
       "reuseFamily": "ai-generated-training-kernel-feedback",
-      "reviewedAt": "2026-09-05T00:34:41.188Z",
+      "reviewedAt": "2026-11-11T00:42:39.471Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
@@ -2852,7 +2852,7 @@
       "id": "2030-0",
       "sourceId": "ref-056e0ff33675",
       "predictionText": "Absent a sustained slowdown, AI fully automates frontier AI R&D by 2030",
-      "predictionSha256": "e3e05e382ea75e1214e9508e15082477aece36de05c7e573c1f8a93be661bf81",
+      "predictionSha256": "03285b3ebd4d459ec5e4cb4726d9cbf71fd1c56b9a95d99e42232c8b10aa2ded",
       "predictionTextSha256": "b0e3ff985b6c9077344f58455b2814842c4c3bf57780fe8960b01a94a456a265",
       "domain": "technology",
       "excerpt": "At a 32-hour time budget, the average human score is almost twice that of the best AI agent.",
@@ -2868,7 +2868,7 @@
         "evidence": "At a 32-hour time budget, the average human score is almost twice that of the best AI agent."
       },
       "reuseFamily": "bounded-ml-research-engineering-evaluation",
-      "reviewedAt": "2026-09-05T00:34:41.188Z",
+      "reviewedAt": "2026-11-11T00:42:39.471Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
@@ -2975,7 +2975,7 @@
       "id": "2031-0",
       "sourceId": "ref-056e0ff33675",
       "predictionText": "On the unpaused branch, fully automated AI R&D delivers roughly a 10x research speedup",
-      "predictionSha256": "02dada827f3c40b87871578318c66f1a503116f5314a25545bb0b54e81a14011",
+      "predictionSha256": "8eb03fe57d260c9a19e032ea6856b1248eb06364da40513114b3ce960d4aa8c4",
       "predictionTextSha256": "51bbd0773d7a4c17b843ae25b5e1d4909c99a0fef00a6c9979bed2eb6b7c6b69",
       "domain": "technology",
       "excerpt": "They generate and test implementations more than ten times faster than humans, allowing them to sometimes find very strong solutions and make consistent progress when given more attempts.",
@@ -2992,7 +2992,7 @@
         "evidence": "They generate and test implementations more than ten times faster than humans"
       },
       "reuseFamily": "bounded-ml-research-engineering-evaluation",
-      "reviewedAt": "2026-09-05T00:34:41.188Z",
+      "reviewedAt": "2026-11-11T00:42:39.471Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {

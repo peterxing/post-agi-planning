@@ -596,20 +596,20 @@ html[data-theme="dark"] {
   <script type="application/json" id="timelineData">
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-10-08",
+  "reviewedAt": "2026-11-11",
   "initialReviewDate": "2026-09-22",
   "actualsCheck": {
-    "status": "checked",
-    "attemptedAt": "2026-10-19T20:13:42.018Z",
-    "checkedAt": "2026-10-19T20:13:42.018Z",
-    "contentChangedAt": "2026-10-08T22:35:33.867Z",
+    "status": "updated",
+    "attemptedAt": "2026-11-11T00:45:00.000Z",
+    "checkedAt": "2026-11-11T00:45:00.000Z",
+    "contentChangedAt": "2026-11-11T00:45:00.000Z",
     "checkedSourceIds": [
-      "ieee-agility-digit5-production-capital",
-      "openai-safety-cases-frontier-training"
+      "metr-anthropic-acceleration",
+      "aifutures-q35-timelines"
     ],
-    "windowStart": "2026-10-01",
-    "windowEnd": "2026-10-19",
-    "summary": "2 selected canonical NEWS sources reverified. Catch-up after the October 19 Sydney candidate failed the Reality gate without publication. Both domains retain October 17 checks; the mirror remains at October 8. Discovery reached 81/95 sources with 1881 candidates; caps and access failures limit coverage. Rejected the MIT policy-profile backfill: it does not measure AI-driven 50% GDP growth. Read Guardian October 19 Anthropic fund reporting: conditional share donations are not enacted dividends or audited safety expenditure. Read Guardian October 18 World Bank reporting: local AI adoption proposals are not cross-border wealth-distribution negotiations. Read MIT Technology Review October 19 interpretability reporting: the disputed hypothesis is not a demonstrated scientific revolution or political realignment. Read the IEEE cofounder account: robot design goals are company claims, not independently measured mass deployment. No new NEWS or companion mapping approved. Re-read IEEE Digit 5 and OpenAI safety cases: the financing remains planned, and safety cases remain company aspiration rather than demonstrated alignment. IEEE text differs only by a related-links Loading marker; the headline, original date, supporting quote and relied-on claims remain unchanged. Selected-source review only, not every historical companion source. No new or changed companion facts. Original source and event dates retained."
+    "windowStart": "2026-11-05",
+    "windowEnd": "2026-11-11",
+    "summary": "Owner-requested editorial review on 11 November 2026, not a daily actuals sweep. Read METR's 5 November assessment of AI R&D acceleration at Anthropic and the AI Futures Project's 10 November Q3.5 timelines update in full, added both as dated records, and updated the research and takeoff checkpoint assessments to match. No other source has been checked since the 19 October actuals check, so other developments since then are not reflected. Original source and event dates retained."
   },
   "sources": [
     {
@@ -926,6 +926,26 @@ html[data-theme="dark"] {
       "checkedAt": "2026-10-19T20:13:42.018Z",
       "canonicalNewsSource": "openai-safety-cases-frontier-training",
       "textSha256": "e7f4a9e21b2f1e04109eb8b396cd2cbb5c3f0de40e8b9d26542a124562ffa759"
+    },
+    {
+      "id": "metr-anthropic-acceleration",
+      "publisher": "METR",
+      "kind": "Independent research",
+      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "published": "2026-11-05",
+      "dateNote": "Publication date. The embedded assessment it reports ran from 12 August to 29 October 2026 and describes the pace as of October 2026.",
+      "reviewedAt": "2026-11-11"
+    },
+    {
+      "id": "aifutures-q35-timelines",
+      "publisher": "AI Futures Project",
+      "kind": "Scenario authors' forecast update",
+      "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "url": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+      "published": "2026-11-10",
+      "dateNote": "Publication date in UTC (11 November in Sydney). A forecast by the AI 2027 and AI 2040 authors, not an observed event.",
+      "reviewedAt": "2026-11-11"
     }
   ],
   "events": [
@@ -1569,6 +1589,54 @@ html[data-theme="dark"] {
         }
       ],
       "reviewedAt": "2026-10-08"
+    },
+    {
+      "id": "metr-anthropic-acceleration-assessment",
+      "date": "2026-11-05",
+      "type": "Independent assessment",
+      "topics": [
+        "capabilities",
+        "safety"
+      ],
+      "title": "An embedded evaluator finds AI roughly doubling one lab's pace of progress.",
+      "summary": "After high-access work at Anthropic from 12 August to 29 October, METR judges that Anthropic is likely improving its models on well-specified tasks at about twice its March 2024 to October 2025 rate, and guesses that a majority, perhaps about 80%, of the current acceleration is due to AI. Anthropic's internal benchmark index grew 1.9 times faster after October 2025 (95% interval 1.5 to 2.8).",
+      "limitation": "One lab, well-specified tasks and high uncertainty: METR would not be surprised by 1.3x or 3x, and Anthropic redacted most of the evidence METR found most informative. Staff described AI assistance rather than fully autonomous research.",
+      "source": "metr-anthropic-acceleration",
+      "maps": [
+        {
+          "checkpoint": "research",
+          "note": "The first credible lab-wide estimate that AI is speeding up AI research itself. It measures the overall pace of capability progress rather than the scenario's 50% algorithmic-progress figure, and rests largely on evidence the public cannot inspect."
+        },
+        {
+          "checkpoint": "takeoff",
+          "note": "Consistent with an early research feedback loop, and METR saw no strong bottleneck for the next year. It reports AI assistance, not the self-sustaining autonomous research loop of the 2027 scenario."
+        }
+      ],
+      "reviewedAt": "2026-11-11"
+    },
+    {
+      "id": "aifutures-q35-timelines-update",
+      "date": "2026-11-10",
+      "type": "Forecast update",
+      "topics": [
+        "capabilities",
+        "governance"
+      ],
+      "title": "The scenario authors now expect a superhuman AI researcher most likely in 2027.",
+      "summary": "Reading METR's estimate as about 1.7 times faster progress due to AI, roughly five months ahead of the AI 2027 scenario, the AI Futures Project authors now forecast a superhuman AI researcher most likely in 2027 and give a 35 to 65% chance of top-expert-dominating AI before 2028, absent a substantial deliberate slowdown. They call for an industry-wide pause and an international agreement.",
+      "limitation": "A forecast and a policy recommendation, not an observed capability. It leans heavily on METR's largely redacted evidence, the authors' own medians differ by more than a year, and AI 2040's published 2030 default path is unchanged as a scenario.",
+      "source": "aifutures-q35-timelines",
+      "maps": [
+        {
+          "checkpoint": "takeoff",
+          "note": "The authors behind both scenarios now place this checkpoint's key transition, full automation of AI research, most likely in 2027 rather than at AI 2040's 2030 default. A forecast is not evidence that it has happened."
+        },
+        {
+          "checkpoint": "deal",
+          "note": "The authors now argue that an industry-wide pause and an international agreement should be the top priority before such a researcher exists. That is a recommendation, not a negotiation under way."
+        }
+      ],
+      "reviewedAt": "2026-11-11"
     }
   ],
   "checkpoints": [
@@ -1638,12 +1706,12 @@ html[data-theme="dark"] {
       "b": {
         "period": "2030 counterfactual",
         "title": "The same feedback loop, later.",
-        "text": "Without the proposed deal, the authors place full AI-R&D automation in 2030. Plan A deliberately prevents that fast, uncontrolled takeoff.",
+        "text": "Without the proposed deal, the scenario places full AI-R&D automation in 2030. Plan A deliberately prevents that fast, uncontrolled takeoff.",
         "section": "Introduction: AI timelines"
       },
-      "verdict": "Real progress. A much narrower claim.",
-      "assessment": "AlphaEvolve supplies a specific AI-assisted optimization example. METR shows both capability progress and difficulty measuring real-work uplift.",
-      "missing": "A credible lab-wide counterfactual for 50% faster algorithmic progress, or a demonstrated fully autonomous research loop."
+      "verdict": "Now measured at one lab, with caveats.",
+      "assessment": "AlphaEvolve supplies a specific AI-assisted optimization example. METR's November 2026 assessment estimates that Anthropic is progressing about twice as fast on well-specified tasks as before October 2025, mostly because of AI, which the AI 2027 authors read as about five months ahead of their scenario.",
+      "missing": "Evidence beyond one lab and beyond well-specified tasks, public access to the redacted evidence behind METR's estimate, and a demonstrated fully autonomous research loop."
     },
     {
       "id": "rivalry",
@@ -1741,7 +1809,7 @@ html[data-theme="dark"] {
         "section": "2027 opening; Introduction: AI timelines"
       },
       "verdict": "The distinguishing outcome is still unestablished.",
-      "assessment": "Task-horizon measurements and narrow AI-assisted optimizations are relevant prerequisites. Neither demonstrates the full, self-sustaining research loop in these scenarios.",
+      "assessment": "Task-horizon measurements, narrow AI-assisted optimizations and METR's measured acceleration at Anthropic are relevant prerequisites, and the scenario authors now expect a superhuman AI researcher most likely in 2027. None of these demonstrates the full, self-sustaining research loop in these scenarios.",
       "missing": "Independent evidence of end-to-end AI-R&D automation, resulting acceleration, and the broad capabilities claimed."
     },
     {

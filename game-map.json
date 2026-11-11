@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "reviewedBy": "Game adaptation under user-approved scope",
-  "reviewedAt": "2026-10-31T22:58:08.023Z",
-  "source": "Explicit 103-record semantic reconciliation against the implemented stations and decisions; imperative unimplemented proposal actions removed. Original record hashes retained. Re-reviewed 2026-10-05 for the owner-approved October 2026 update: seven changed records (probability and revision-note changes only; every mission, choice and chapter binding is probability-independent and still matches) and one dated note added to Chapter 07 (no chapter added, removed or retitled; chapter-to-mission bindings unchanged). Re-reviewed 2026-11-01 for the owner's correction to his family history (his father taught English and drove taxis and then Uber; his parents washed dishes and worked in a travel agency; tax advisory was his own): first-person wording changed in Chapters 01, 02, 03 and 07 and in the Chapter 01 summary card only; no forecast record, mission, choice, chapter or chapter-to-mission binding changed.",
+  "reviewedAt": "2026-11-11T00:42:48.996Z",
+  "source": "Explicit 103-record semantic reconciliation against the implemented stations and decisions; imperative unimplemented proposal actions removed. Original record hashes retained. Re-reviewed 2026-10-05 for the owner-approved October 2026 update: seven changed records (probability and revision-note changes only; every mission, choice and chapter binding is probability-independent and still matches) and one dated note added to Chapter 07 (no chapter added, removed or retitled; chapter-to-mission bindings unchanged). Re-reviewed 2026-11-01 for the owner's correction to his family history (his father taught English and drove taxis and then Uber; his parents washed dishes and worked in a travel agency; tax advisory was his own): first-person wording changed in Chapters 01, 02, 03 and 07 and in the Chapter 01 summary card only; no forecast record, mission, choice, chapter or chapter-to-mission binding changed. Re-reviewed 2026-11-11 for the owner-requested November 2026 reassessment: three changed records (2028-5, 2030-0 and 2031-0; probability and revision-note changes only; every mission, choice and chapter binding is probability-independent and still matches) and a reworded 2030 year summary, which no game binding uses; no chapter, mission, choice or chapter-to-mission binding changed.",
   "recordHashAlgorithm": "SHA-256 of JSON.stringify(the complete authored forecast record), distinct from the whole-forecast version.",
   "bookSha256": "309b67df150aa1cf9e5bb770638afdb4f9cb40e0b9a8a3488319d1c8c12e93fc",
   "toolsSha256": "34bfefacf44df312dbb9b63f0422a3028dd9cb4adcd615f94432677855fb859a",
@@ -499,7 +499,7 @@
     },
     {
       "forecastId": "2028-5",
-      "recordSha256": "f281fbad7c594bf1d43543a112357a6a01fc506043f1cb4c1827d0b1feb8d8cd",
+      "recordSha256": "22f68c1dd4e52d2f503e1eb6e89e5dcc9e65004bb432b7857f329f7528a58dd3",
       "mission": "M08",
       "region": "civic",
       "task": "interlocks",
@@ -744,7 +744,7 @@
     },
     {
       "forecastId": "2030-0",
-      "recordSha256": "e3e05e382ea75e1214e9508e15082477aece36de05c7e573c1f8a93be661bf81",
+      "recordSha256": "03285b3ebd4d459ec5e4cb4726d9cbf71fd1c56b9a95d99e42232c8b10aa2ded",
       "mission": "M03",
       "region": "foundry",
       "task": "routing",
@@ -894,7 +894,7 @@
     },
     {
       "forecastId": "2031-0",
-      "recordSha256": "02dada827f3c40b87871578318c66f1a503116f5314a25545bb0b54e81a14011",
+      "recordSha256": "8eb03fe57d260c9a19e032ea6856b1248eb06364da40513114b3ce960d4aa8c4",
       "mission": "M03",
       "region": "foundry",
       "task": "routing",
