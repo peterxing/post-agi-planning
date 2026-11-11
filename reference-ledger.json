@@ -2646,7 +2646,7 @@
       "id": "2028-5",
       "sourceId": "ref-1b5c7b499756",
       "predictionText": "Superintelligence emerges and recursive self-improvement begins on my ungoverned 2028–2030 branch",
-      "predictionSha256": "22f68c1dd4e52d2f503e1eb6e89e5dcc9e65004bb432b7857f329f7528a58dd3",
+      "predictionSha256": "2b0a74b4ecba8e79fd58e0916e4132ebe4386ef8868eec39b29797e6f5a5705b",
       "predictionTextSha256": "14ec17ba0fb37e06fbb8f1b3e0f58e23eac1d86cf5113664c766cdf96dbc6766",
       "domain": "technology",
       "excerpt": "AlphaEvolve enhanced the efficiency of Google's data centers, chip design and AI training processes — including training the large language models underlying AlphaEvolve itself.",
@@ -2662,7 +2662,7 @@
         "evidence": "it sped up this vital kernel in Gemini’s architecture by 23%, leading to a 1% reduction in Gemini's training time."
       },
       "reuseFamily": "ai-generated-training-kernel-feedback",
-      "reviewedAt": "2026-11-11T00:42:39.471Z",
+      "reviewedAt": "2026-11-11T03:55:42.249Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {

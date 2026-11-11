@@ -1,9 +1,9 @@
 {
   "referencePoints": {
     "schemaVersion": 1,
-    "forecastSha256": "6b348c42c8bb97b89bbd29db8e3c1e89915a8ac482db68e652e9b837105641c1",
-    "ledgerSha256": "355e5a40eeb51b761cc8ff64e480be5d25b6cd44a766c55922e5b6f1bcd5f7b1",
-    "updatedAt": "2026-11-11T00:46:59.628Z",
+    "forecastSha256": "a40446fe636d5b4a1595d093aca8909456fb0e0fb63c313123b71ff9b29f1735",
+    "ledgerSha256": "fba868d06fafb148900e1b5950c024d81441c66ecded23c3101f1e17f8c629e3",
+    "updatedAt": "2026-11-11T03:58:18.256Z",
     "sources": {
       "ref-b5286382df13": {
         "url": "https://www.nih.gov/news-events/nih-research-matters/brain-computer-device-helps-man-speak",
@@ -33,7 +33,7 @@
         "reviewSha256": "1341ab73a8594e92fb657eb563b9e53c60314468a789dd4c6fefa2e8c6fd5cb5",
         "health": {
           "status": "unavailable",
-          "lastCheckedAt": "2026-11-11T00:45:12.336Z",
+          "lastCheckedAt": "2026-11-11T03:56:36.815Z",
           "lastVerifiedAt": "2026-10-21T20:03:09.657Z",
           "textSha256": "a88ac0264d9978568b7ef1375cd2ff8b35d8073518a5539dad16e33169c3304c",
           "reviewSha256": "1341ab73a8594e92fb657eb563b9e53c60314468a789dd4c6fefa2e8c6fd5cb5",
@@ -71,7 +71,7 @@
         "reviewSha256": "b00609c936d7b48d811ffea2c93d5e5375e671c22819f4b896e95e7fbb4b0ee8",
         "health": {
           "status": "unavailable",
-          "lastCheckedAt": "2026-11-11T00:45:14.141Z",
+          "lastCheckedAt": "2026-11-11T03:56:38.730Z",
           "lastVerifiedAt": "2026-10-21T20:03:10.344Z",
           "textSha256": "efcedd4e2fc046dfeb9a2055157ab44dbf6ad1493ae9f6df015255c2a132aab7",
           "reviewSha256": "b00609c936d7b48d811ffea2c93d5e5375e671c22819f4b896e95e7fbb4b0ee8",
@@ -109,8 +109,8 @@
         "reviewSha256": "393f098e01dce55f1ad5ffc9d4ea7a1edf73e48b885c9f5f479d20acc5cabd02",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:15.203Z",
-          "lastVerifiedAt": "2026-11-11T00:45:15.203Z",
+          "lastCheckedAt": "2026-11-11T03:56:39.945Z",
+          "lastVerifiedAt": "2026-11-11T03:56:39.945Z",
           "textSha256": "ed42146f242308a0223688c3690cbec5995e5aad7e13a497b7e0e5b57577a15e",
           "reviewSha256": "393f098e01dce55f1ad5ffc9d4ea7a1edf73e48b885c9f5f479d20acc5cabd02",
           "error": null,
@@ -147,13 +147,13 @@
         "reviewSha256": "21a1faedd7f69b0f2820cb37f0723af89a55949599d68b32516464d2a46f12d8",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:15.841Z",
-          "lastVerifiedAt": "2026-11-11T00:45:15.841Z",
+          "lastCheckedAt": "2026-11-11T03:56:40.588Z",
+          "lastVerifiedAt": "2026-11-11T03:56:40.588Z",
           "textSha256": "b80c3672b755c17ab43e146b41b7bce069ef8529f369600034d75587edce5f49",
           "reviewSha256": "21a1faedd7f69b0f2820cb37f0723af89a55949599d68b32516464d2a46f12d8",
           "error": null,
           "etag": null,
-          "lastModified": "Tue, 10 Nov 2026 10:13:39 GMT",
+          "lastModified": "Wed, 11 Nov 2026 02:32:30 GMT",
           "retryAt": null
         }
       },
@@ -185,9 +185,9 @@
         "reviewSha256": "0193578ef7ceeadc4cc451ca3be33b85ea80fd93e11c39133d8951d7ce306e2a",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:21.816Z",
-          "lastVerifiedAt": "2026-11-11T00:45:21.816Z",
-          "textSha256": "28a2718737e42834bf069f28c1950e4c0069bed9e5d04f143702228ca517c7cb",
+          "lastCheckedAt": "2026-11-11T03:56:50.099Z",
+          "lastVerifiedAt": "2026-11-11T03:56:50.099Z",
+          "textSha256": "07f4b425bdf33af590904388ccab79e905956b6ae5674645b897747941e897a9",
           "reviewSha256": "0193578ef7ceeadc4cc451ca3be33b85ea80fd93e11c39133d8951d7ce306e2a",
           "error": null,
           "etag": null,
@@ -223,7 +223,7 @@
         "reviewSha256": "d7479d205ceabda7bea0f6df8a3e09d41d234f805d2941ba018a6fcc5180442c",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:22.033Z",
+          "lastCheckedAt": "2026-11-11T03:56:50.261Z",
           "lastVerifiedAt": "2026-09-05T00:45:40.985Z",
           "textSha256": "c29661d9db6fc603dff0969c4c1a700d679a92abe54b5f649a3af1a756f24fbe",
           "reviewSha256": "d7479d205ceabda7bea0f6df8a3e09d41d234f805d2941ba018a6fcc5180442c",
@@ -261,8 +261,8 @@
         "reviewSha256": "1f4541b1f75d44f55bfe89ab3af507e4050ee4a7bccf4284ff81d4379b1ef923",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:24.021Z",
-          "lastVerifiedAt": "2026-11-11T00:45:24.021Z",
+          "lastCheckedAt": "2026-11-11T03:56:51.655Z",
+          "lastVerifiedAt": "2026-11-11T03:56:51.655Z",
           "textSha256": "140592eab90f6a9693fe279d5650649db559226ab3e77456772f33a90eb36d7c",
           "reviewSha256": "1f4541b1f75d44f55bfe89ab3af507e4050ee4a7bccf4284ff81d4379b1ef923",
           "error": null,
@@ -299,12 +299,12 @@
         "reviewSha256": "9511c25cfdf33bf00eb53691866c03b04561978b3018cb23e2783fdc7e4950de",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:24.877Z",
-          "lastVerifiedAt": "2026-11-11T00:45:24.877Z",
+          "lastCheckedAt": "2026-11-11T03:56:52.480Z",
+          "lastVerifiedAt": "2026-11-11T03:56:52.480Z",
           "textSha256": "69bbf58328ef555868dc1c1b88e48f412562738d90ce02a004701de5fab19ea0",
           "reviewSha256": "9511c25cfdf33bf00eb53691866c03b04561978b3018cb23e2783fdc7e4950de",
           "error": null,
-          "etag": "W/\"3ysc9u0woxwos\"",
+          "etag": "W/\"ykk1del0urwoo\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -338,7 +338,7 @@
         "reviewSha256": "ab2998467035a63e3df6dd0ce1a9e74332f7cc981c1406854c425192ff5242d1",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:25.254Z",
+          "lastCheckedAt": "2026-11-11T03:56:52.745Z",
           "lastVerifiedAt": "2026-11-11T00:45:25.254Z",
           "textSha256": "a2b5485f6bdbdad24d4b8db93eeef5e915d392b13be4c40af2d8145d2ae1edc7",
           "reviewSha256": "ab2998467035a63e3df6dd0ce1a9e74332f7cc981c1406854c425192ff5242d1",
@@ -376,7 +376,7 @@
         "reviewSha256": "9d666e1bd8cc437287d4b95902746493193d41bf9b77d151f8d80b84c850ea9e",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:25.701Z",
+          "lastCheckedAt": "2026-11-11T03:56:52.921Z",
           "lastVerifiedAt": "2026-11-11T00:45:25.701Z",
           "textSha256": "8d6fe979b6427c0ea3d1fa6f6209900f5819207aa65b44ef7cf14e1c30351114",
           "reviewSha256": "9d666e1bd8cc437287d4b95902746493193d41bf9b77d151f8d80b84c850ea9e",
@@ -420,13 +420,13 @@
         "reviewSha256": "faab55369e24bb88e7c1b11f06cd7bebcfa7e02b84debf28def7398279019ae8",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:26.008Z",
-          "lastVerifiedAt": "2026-11-11T00:45:26.008Z",
+          "lastCheckedAt": "2026-11-11T03:56:55.157Z",
+          "lastVerifiedAt": "2026-11-11T03:56:55.157Z",
           "textSha256": "2ddfbe56107c7c1121c0ab099909f111c56e5a98d1d38442faee40680644dd42",
           "reviewSha256": "faab55369e24bb88e7c1b11f06cd7bebcfa7e02b84debf28def7398279019ae8",
           "error": null,
           "etag": null,
-          "lastModified": "Wed, 11 Nov 2026 00:34:31 GMT",
+          "lastModified": "Wed, 11 Nov 2026 03:07:47 GMT",
           "retryAt": null
         }
       },
@@ -458,8 +458,8 @@
         "reviewSha256": "4d115d51199c2cbf084a235a6c5b763971a62b74a9bcfe7e80257683b1c51892",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:28.851Z",
-          "lastVerifiedAt": "2026-11-11T00:45:28.851Z",
+          "lastCheckedAt": "2026-11-11T03:56:56.829Z",
+          "lastVerifiedAt": "2026-11-11T03:56:56.829Z",
           "textSha256": "5c43de2d113ec3f85f1812ddd4cbada909acd132ceeed61350d2851d17a1bc41",
           "reviewSha256": "4d115d51199c2cbf084a235a6c5b763971a62b74a9bcfe7e80257683b1c51892",
           "error": null,
@@ -496,8 +496,8 @@
         "reviewSha256": "b25e5142daa06a6dce5424c79db7fbe5e46a9653b583f2c7a11c1122e5db4917",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:29.829Z",
-          "lastVerifiedAt": "2026-11-11T00:45:29.829Z",
+          "lastCheckedAt": "2026-11-11T03:56:57.603Z",
+          "lastVerifiedAt": "2026-11-11T03:56:57.603Z",
           "textSha256": "ec4ae049f643aa77e97431b2e06ad33158b42125f292dee7f8bba6e16df30d56",
           "reviewSha256": "b25e5142daa06a6dce5424c79db7fbe5e46a9653b583f2c7a11c1122e5db4917",
           "error": null,
@@ -534,13 +534,13 @@
         "reviewSha256": "72c61232f5d3f71a993ba099e1db3cc08c6b12cba33077f6c11506e617da05a9",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:30.103Z",
-          "lastVerifiedAt": "2026-11-11T00:45:30.103Z",
+          "lastCheckedAt": "2026-11-11T03:56:58.022Z",
+          "lastVerifiedAt": "2026-11-11T03:56:58.022Z",
           "textSha256": "d04048606e2c618a8cc745ff3a92bb667954f56ca88625e4a45212ea9f838b20",
           "reviewSha256": "72c61232f5d3f71a993ba099e1db3cc08c6b12cba33077f6c11506e617da05a9",
           "error": null,
-          "etag": "W/\"6af2ef13-2ca9b\"",
-          "lastModified": "Tue, 10 Nov 2026 10:16:51 GMT",
+          "etag": "W/\"6af2ef16-2ca9b\"",
+          "lastModified": "Tue, 10 Nov 2026 10:16:54 GMT",
           "retryAt": null
         }
       },
@@ -575,13 +575,13 @@
         "reviewSha256": "c5360fd0b6f7a90aed205bb0cdd6e4cc8b71154bf6124a07104d1c85af2f0b39",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:34.087Z",
-          "lastVerifiedAt": "2026-11-11T00:45:34.087Z",
+          "lastCheckedAt": "2026-11-11T03:57:02.132Z",
+          "lastVerifiedAt": "2026-11-11T03:57:02.132Z",
           "textSha256": "95b0fb58ce54704a61e615f381df52f592d24d7097fa08293dfc5ee93a66a546",
           "reviewSha256": "c5360fd0b6f7a90aed205bb0cdd6e4cc8b71154bf6124a07104d1c85af2f0b39",
           "error": null,
           "etag": null,
-          "lastModified": "Wed, 11 Nov 2026 00:45:32 GMT",
+          "lastModified": "Wed, 11 Nov 2026 03:57:00 GMT",
           "retryAt": null
         }
       },
@@ -613,8 +613,8 @@
         "reviewSha256": "2a7966725c8edd6ab76fd32eef64f8894b6d0870530b118cd3b3fae99121bd6f",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:35.201Z",
-          "lastVerifiedAt": "2026-11-11T00:45:35.201Z",
+          "lastCheckedAt": "2026-11-11T03:57:03.101Z",
+          "lastVerifiedAt": "2026-11-11T03:57:03.101Z",
           "textSha256": "ff984d101c8efeae3ba22b1506effd2b9d9d5aca52a93b6f2064b62047239d42",
           "reviewSha256": "2a7966725c8edd6ab76fd32eef64f8894b6d0870530b118cd3b3fae99121bd6f",
           "error": null,
@@ -651,12 +651,12 @@
         "reviewSha256": "30c145d2caddd74f0bcb4869b594f1e89fdb35c909a3b60596901f9e05a08ba2",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:35.990Z",
-          "lastVerifiedAt": "2026-11-11T00:45:35.990Z",
+          "lastCheckedAt": "2026-11-11T03:57:03.882Z",
+          "lastVerifiedAt": "2026-11-11T03:57:03.882Z",
           "textSha256": "2527c6a9c1f787f324a1e13310e16e8af762a1e3188f62fbb99ad60f5d1a11bd",
           "reviewSha256": "30c145d2caddd74f0bcb4869b594f1e89fdb35c909a3b60596901f9e05a08ba2",
           "error": null,
-          "etag": "\"n8QdjA\"",
+          "etag": "\"uXYhzg\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -689,7 +689,7 @@
         "reviewSha256": "5d694da7edcf7adc7a53ed63cc2498e4c3b8461f925a8b835a95ed603ae8b43e",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:36.199Z",
+          "lastCheckedAt": "2026-11-11T03:57:04.089Z",
           "lastVerifiedAt": "2026-09-05T01:07:23.372Z",
           "textSha256": "3634658d50d64cc177aec3ec8c7b5fa5edac047eeb6475a0009008bc98c42b8d",
           "reviewSha256": "5d694da7edcf7adc7a53ed63cc2498e4c3b8461f925a8b835a95ed603ae8b43e",
@@ -727,13 +727,13 @@
         "reviewSha256": "c63148fe7b1a28888acfdf635093eba6c8d249c9e97b66c3e50fccbdf25f7340",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:38.045Z",
-          "lastVerifiedAt": "2026-11-11T00:45:38.045Z",
+          "lastCheckedAt": "2026-11-11T03:57:05.447Z",
+          "lastVerifiedAt": "2026-11-11T03:57:05.447Z",
           "textSha256": "698d1fe30253c69d3a20f10cf3f9b2d1866ad501b040e40d79ba4340bd6d3487",
           "reviewSha256": "c63148fe7b1a28888acfdf635093eba6c8d249c9e97b66c3e50fccbdf25f7340",
           "error": null,
           "etag": null,
-          "lastModified": "Wed, 11 Nov 2026 00:45:38 GMT",
+          "lastModified": "Wed, 11 Nov 2026 03:57:06 GMT",
           "retryAt": null
         }
       },
@@ -767,12 +767,12 @@
         "reviewSha256": "3f8e016d20805b92088e4b142f3365c4e2ba97b17a79a0cf1c39a735041b0efd",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:38.556Z",
-          "lastVerifiedAt": "2026-11-11T00:45:38.556Z",
+          "lastCheckedAt": "2026-11-11T03:57:06.014Z",
+          "lastVerifiedAt": "2026-11-11T03:57:06.014Z",
           "textSha256": "b2f5471dd13172fd71ce38f8a73a9eb12504393edaa9d2d0ace59ab0a0f10a27",
           "reviewSha256": "3f8e016d20805b92088e4b142f3365c4e2ba97b17a79a0cf1c39a735041b0efd",
           "error": null,
-          "etag": "\"n8QdjA\"",
+          "etag": "\"uXYhzg\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -805,12 +805,12 @@
         "reviewSha256": "1cfd2feb5326e7f300fa02df1d2ff6178a1f843182091f0ef8360a1e1bcfe2f7",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:39.046Z",
-          "lastVerifiedAt": "2026-11-11T00:45:39.046Z",
+          "lastCheckedAt": "2026-11-11T03:57:06.491Z",
+          "lastVerifiedAt": "2026-11-11T03:57:06.491Z",
           "textSha256": "2f1efd3aae01449b5b94498a839da5f8800a3308c927f1fb7a5bcf5f0cc2a608",
           "reviewSha256": "1cfd2feb5326e7f300fa02df1d2ff6178a1f843182091f0ef8360a1e1bcfe2f7",
           "error": null,
-          "etag": "\"n8QdjA\"",
+          "etag": "\"uXYhzg\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -843,8 +843,8 @@
         "reviewSha256": "ab6660a32818d3d62fa1846a1c28354198163ee64f681e6a336a12501c6a1fb8",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:40.428Z",
-          "lastVerifiedAt": "2026-11-11T00:45:40.428Z",
+          "lastCheckedAt": "2026-11-11T03:57:07.143Z",
+          "lastVerifiedAt": "2026-11-11T03:57:07.143Z",
           "textSha256": "ea26bcc3e8d804f9855b6cfe567d75c9a0eaf7a9a28d99ae9a5ec2cab16af0d2",
           "reviewSha256": "ab6660a32818d3d62fa1846a1c28354198163ee64f681e6a336a12501c6a1fb8",
           "error": null,
@@ -882,7 +882,7 @@
         "reviewSha256": "1736e0b652863ef45ae103dfdaf4165a92d578c9f9ac39d2e051b68bd214923c",
         "health": {
           "status": "unavailable",
-          "lastCheckedAt": "2026-11-11T00:45:40.710Z",
+          "lastCheckedAt": "2026-11-11T03:57:07.394Z",
           "lastVerifiedAt": "2026-10-19T20:03:40.274Z",
           "textSha256": "e1ca1fb511088306eda14c664a5ba1b0c3891c9df42e4f108b7993f840e0c10e",
           "reviewSha256": "1736e0b652863ef45ae103dfdaf4165a92d578c9f9ac39d2e051b68bd214923c",
@@ -920,8 +920,8 @@
         "reviewSha256": "cbf764f57fb8d5538ebb67e76146626b127eb601cfaa6a4053aede1148d3952e",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:41.028Z",
-          "lastVerifiedAt": "2026-11-11T00:45:41.028Z",
+          "lastCheckedAt": "2026-11-11T03:57:07.709Z",
+          "lastVerifiedAt": "2026-11-11T03:57:07.709Z",
           "textSha256": "3f392c54ec94c8108479a92b490a01d5d9742233a8dc13d4a3b595306210e230",
           "reviewSha256": "cbf764f57fb8d5538ebb67e76146626b127eb601cfaa6a4053aede1148d3952e",
           "error": null,
@@ -959,8 +959,8 @@
         "reviewSha256": "8b942709f2c7882f70bb651fd05816c237ae4157445f8edf3fd3cbf43120ad57",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:42.082Z",
-          "lastVerifiedAt": "2026-11-11T00:45:42.082Z",
+          "lastCheckedAt": "2026-11-11T03:57:08.712Z",
+          "lastVerifiedAt": "2026-11-11T03:57:08.712Z",
           "textSha256": "1483ce58d79e57e62d5a74a592d071412f439d25d5d64e4aad384e4c90bcd8c4",
           "reviewSha256": "8b942709f2c7882f70bb651fd05816c237ae4157445f8edf3fd3cbf43120ad57",
           "error": null,
@@ -999,12 +999,12 @@
         "reviewSha256": "af535bacec2d923c600292c4af52efd323c78de9a00d0425b1707cb0c70c0c34",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:42.503Z",
-          "lastVerifiedAt": "2026-11-11T00:45:42.503Z",
+          "lastCheckedAt": "2026-11-11T03:57:09.252Z",
+          "lastVerifiedAt": "2026-11-11T03:57:09.252Z",
           "textSha256": "4e1d410782f222c300965619b3f4dfd3b29bde1f6278a596822a423288a690d5",
           "reviewSha256": "af535bacec2d923c600292c4af52efd323c78de9a00d0425b1707cb0c70c0c34",
           "error": null,
-          "etag": "W/\"e747ca51628e1d68539db62a37c90dc2-ssl\"",
+          "etag": "W/\"fbc55bea59cca9529e283b832f773553-ssl\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -1037,8 +1037,8 @@
         "reviewSha256": "3a92704b4b2beb6615711146eac7f58450dd2ff23269e8b643f24e3831dc81a4",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:46.838Z",
-          "lastVerifiedAt": "2026-11-11T00:45:46.838Z",
+          "lastCheckedAt": "2026-11-11T03:57:14.322Z",
+          "lastVerifiedAt": "2026-11-11T03:57:14.322Z",
           "textSha256": "3bb5700152dac08c10dcf42ec9340352c6c3569fe2fc04c6c70bc87e96b465b1",
           "reviewSha256": "3a92704b4b2beb6615711146eac7f58450dd2ff23269e8b643f24e3831dc81a4",
           "error": null,
@@ -1072,15 +1072,15 @@
           }
         ],
         "identity": "096db4c551319fcfcccab5c36407d98c8cf70dfe871cc642008274642b7f1ef1",
-        "reviewSha256": "aab89873b3c2aaa3f3632cef42b42eb2a7afa5358ce6dcfe26fff307934609fb",
+        "reviewSha256": "91e9a117eda78db1679285ad178a0c74bcbd7bc06aec64ebcbfedc88317c9273",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:47.584Z",
-          "lastVerifiedAt": "2026-11-11T00:45:47.584Z",
+          "lastCheckedAt": "2026-11-11T03:57:15.084Z",
+          "lastVerifiedAt": "2026-11-11T03:57:15.084Z",
           "textSha256": "129ed2c4b8db89839562bc52e4f1d716e4d136fcd5f6cb78689cb6e78550810a",
-          "reviewSha256": "aab89873b3c2aaa3f3632cef42b42eb2a7afa5358ce6dcfe26fff307934609fb",
+          "reviewSha256": "91e9a117eda78db1679285ad178a0c74bcbd7bc06aec64ebcbfedc88317c9273",
           "error": null,
-          "etag": "\"n8QdjA\"",
+          "etag": "\"uXYhzg\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -1113,8 +1113,8 @@
         "reviewSha256": "b978f418241e44b9a650f67446faebe1dd9e11290e6a4876426ca22b4201444f",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:49.603Z",
-          "lastVerifiedAt": "2026-11-11T00:45:49.603Z",
+          "lastCheckedAt": "2026-11-11T03:57:17.221Z",
+          "lastVerifiedAt": "2026-11-11T03:57:17.221Z",
           "textSha256": "c24dce52439a8174a4b4e8e1fbd7dc803d0a6c948be135b96d44896575ecb6bd",
           "reviewSha256": "b978f418241e44b9a650f67446faebe1dd9e11290e6a4876426ca22b4201444f",
           "error": null,
@@ -1151,12 +1151,12 @@
         "reviewSha256": "6842bfe6a79b756fad7cee32f6e546b35c7be3c0001088e85d6dffcf5f355fe6",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:50.108Z",
-          "lastVerifiedAt": "2026-11-11T00:45:50.108Z",
+          "lastCheckedAt": "2026-11-11T03:57:17.732Z",
+          "lastVerifiedAt": "2026-11-11T03:57:17.732Z",
           "textSha256": "603fd055302bed0eb65572e1308b2dbb7f30e3a06d6b01941f254fb1989f3252",
           "reviewSha256": "6842bfe6a79b756fad7cee32f6e546b35c7be3c0001088e85d6dffcf5f355fe6",
           "error": null,
-          "etag": "\"n8QdjA\"",
+          "etag": "\"uXYhzg\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -1189,9 +1189,9 @@
         "reviewSha256": "c97c50567868a27023b2dec442cd6ea8782ecb95ed34e81c74e72863ff0832cb",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:50.542Z",
-          "lastVerifiedAt": "2026-11-11T00:45:50.542Z",
-          "textSha256": "bf09807ad966bac270ce37ee8cd12b142d64da47bab52d67e260b0c3b04a7587",
+          "lastCheckedAt": "2026-11-11T03:57:18.100Z",
+          "lastVerifiedAt": "2026-11-11T03:57:18.100Z",
+          "textSha256": "3447a161b26b559f729542d7dbb0efab258a353b9a21fb66c967b85ecd487646",
           "reviewSha256": "c97c50567868a27023b2dec442cd6ea8782ecb95ed34e81c74e72863ff0832cb",
           "error": null,
           "etag": null,
@@ -1228,8 +1228,8 @@
         "reviewSha256": "d3fea08afcd3477ba23c4db7ab0e142683c59cd0ab4c09e182e49e629fca53cc",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:50.877Z",
-          "lastVerifiedAt": "2026-11-11T00:45:50.877Z",
+          "lastCheckedAt": "2026-11-11T03:57:18.407Z",
+          "lastVerifiedAt": "2026-11-11T03:57:18.407Z",
           "textSha256": "70bbb85518bb865a51f498f2e421a5abf092fdf9f49b5b342bc916b0c8ce1f59",
           "reviewSha256": "d3fea08afcd3477ba23c4db7ab0e142683c59cd0ab4c09e182e49e629fca53cc",
           "error": null,
@@ -1266,8 +1266,8 @@
         "reviewSha256": "6ad6eb813d70900f28a39f78ccb0b48860b4a7034517c45564bec23e97239599",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:51.700Z",
-          "lastVerifiedAt": "2026-11-11T00:45:51.700Z",
+          "lastCheckedAt": "2026-11-11T03:57:18.677Z",
+          "lastVerifiedAt": "2026-11-11T03:57:18.677Z",
           "textSha256": "1de84e2f76de6843760d42e2e49da1cc0a8b58be61030b126d1b87ae89fe25fd",
           "reviewSha256": "6ad6eb813d70900f28a39f78ccb0b48860b4a7034517c45564bec23e97239599",
           "error": null,
@@ -1304,8 +1304,8 @@
         "reviewSha256": "67dcd02110906ac0fd392d398b5be5fe259f854d085376ba9e6b8b5aa0735c3e",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:51.997Z",
-          "lastVerifiedAt": "2026-11-11T00:45:51.997Z",
+          "lastCheckedAt": "2026-11-11T03:57:18.970Z",
+          "lastVerifiedAt": "2026-11-11T03:57:18.970Z",
           "textSha256": "8b6790d77fffd2d67d82ab713f3bd34cf3d523e857f8dbb496c476eecfd61e98",
           "reviewSha256": "67dcd02110906ac0fd392d398b5be5fe259f854d085376ba9e6b8b5aa0735c3e",
           "error": null,
@@ -1342,8 +1342,8 @@
         "reviewSha256": "7bb7bd105738f13aa80528db2a9ec0ef9013d82e2a16d1ac895c167cc4ae5a82",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:52.251Z",
-          "lastVerifiedAt": "2026-11-11T00:45:52.251Z",
+          "lastCheckedAt": "2026-11-11T03:57:19.270Z",
+          "lastVerifiedAt": "2026-11-11T03:57:19.270Z",
           "textSha256": "6d194ab225ef094455bf51483296dddba8039c4ed4e1c7cf7c2a02cf22682321",
           "reviewSha256": "7bb7bd105738f13aa80528db2a9ec0ef9013d82e2a16d1ac895c167cc4ae5a82",
           "error": null,
@@ -1380,8 +1380,8 @@
         "reviewSha256": "b846abacd1755d15d5a226e8e684e65caa2b877fcc21f68ce7dda1c7db8c617e",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:52.603Z",
-          "lastVerifiedAt": "2026-11-11T00:45:52.603Z",
+          "lastCheckedAt": "2026-11-11T03:57:19.566Z",
+          "lastVerifiedAt": "2026-11-11T03:57:19.566Z",
           "textSha256": "8a0d76cdc9baf8a418ee8339cc8aed463b4ba7339445613c2fb2fa824fe0f22f",
           "reviewSha256": "b846abacd1755d15d5a226e8e684e65caa2b877fcc21f68ce7dda1c7db8c617e",
           "error": null,
@@ -1418,12 +1418,12 @@
         "reviewSha256": "2a83994555f0776498aa01714a46cc4fde6d5303afb1274f80f0604bffa001f9",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:54.054Z",
-          "lastVerifiedAt": "2026-11-11T00:45:54.054Z",
+          "lastCheckedAt": "2026-11-11T03:57:20.361Z",
+          "lastVerifiedAt": "2026-11-11T03:57:20.361Z",
           "textSha256": "da0f66ca27c864c533dc42c8f5e205c697d2de4ed9441223b12c5d70c9fb2157",
           "reviewSha256": "2a83994555f0776498aa01714a46cc4fde6d5303afb1274f80f0604bffa001f9",
           "error": null,
-          "etag": "W/\"yks9sznnao4eme\"",
+          "etag": "W/\"17yw60spdnt4eme\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -1457,8 +1457,8 @@
         "reviewSha256": "a48599d46b6c61db850bfe2347f5d632e10e100ec68187867067ce9865107977",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:54.733Z",
-          "lastVerifiedAt": "2026-11-11T00:45:54.733Z",
+          "lastCheckedAt": "2026-11-11T03:57:22.566Z",
+          "lastVerifiedAt": "2026-11-11T03:57:22.566Z",
           "textSha256": "8388bd88596c7b4fcbbfc3b555db27817200ab000f6390eae5242966b53730c7",
           "reviewSha256": "a48599d46b6c61db850bfe2347f5d632e10e100ec68187867067ce9865107977",
           "error": null,
@@ -1495,7 +1495,7 @@
         "reviewSha256": "74913fdb9b1fd445356638efc50bbb20c55e0a94d345dcf055a8397ceb8f1115",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:56.669Z",
+          "lastCheckedAt": "2026-11-11T03:57:22.948Z",
           "lastVerifiedAt": "2026-11-11T00:45:56.669Z",
           "textSha256": "d450cdfc107a47f35c04f70db66f6a912ae801e5a65f29058248ee5ca91630ee",
           "reviewSha256": "74913fdb9b1fd445356638efc50bbb20c55e0a94d345dcf055a8397ceb8f1115",
@@ -1534,8 +1534,8 @@
         "reviewSha256": "2591ce26634f62c8bf99d73e473e4c55a813b000960350c3a6225155259a9440",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:57.175Z",
-          "lastVerifiedAt": "2026-11-11T00:45:57.175Z",
+          "lastCheckedAt": "2026-11-11T03:57:23.410Z",
+          "lastVerifiedAt": "2026-11-11T03:57:23.410Z",
           "textSha256": "59ad01f0a2e9555fd08efa3132078a407ee9c267a0f8eff5b6bfe64e2ac00c7f",
           "reviewSha256": "2591ce26634f62c8bf99d73e473e4c55a813b000960350c3a6225155259a9440",
           "error": null,
@@ -1572,8 +1572,8 @@
         "reviewSha256": "446621c7691b42ebec03220601609e66d0f42829126f531691eecc6a2a89b93b",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:59.329Z",
-          "lastVerifiedAt": "2026-11-11T00:45:59.329Z",
+          "lastCheckedAt": "2026-11-11T03:57:24.217Z",
+          "lastVerifiedAt": "2026-11-11T03:57:24.217Z",
           "textSha256": "d5c61b1cbbbd092721732fa5064c63e1a72d7355e5b68ad74b9ff55e3adc478e",
           "reviewSha256": "446621c7691b42ebec03220601609e66d0f42829126f531691eecc6a2a89b93b",
           "error": null,
@@ -1610,8 +1610,8 @@
         "reviewSha256": "512de728b647365467cf97606139508563c4805568317e72287085e45a83c0a4",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:45:59.681Z",
-          "lastVerifiedAt": "2026-11-11T00:45:59.681Z",
+          "lastCheckedAt": "2026-11-11T03:57:24.740Z",
+          "lastVerifiedAt": "2026-11-11T03:57:24.740Z",
           "textSha256": "303fae8f2239afeb6cc0ce0bacf60dda9395de83fc820420aa60877cc7542b28",
           "reviewSha256": "512de728b647365467cf97606139508563c4805568317e72287085e45a83c0a4",
           "error": null,
@@ -1648,13 +1648,13 @@
         "reviewSha256": "4abf8a36767504d8692a1a1c36cd6e6277d28fb81ec8944e843ee8f4e1f7bd66",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:01.165Z",
-          "lastVerifiedAt": "2026-11-11T00:46:01.165Z",
+          "lastCheckedAt": "2026-11-11T03:57:25.175Z",
+          "lastVerifiedAt": "2026-11-11T03:57:25.175Z",
           "textSha256": "c72f0a7dc0cef768d413cf7d59d7367afbe22963c93ddcf46e8659d6252062f3",
           "reviewSha256": "4abf8a36767504d8692a1a1c36cd6e6277d28fb81ec8944e843ee8f4e1f7bd66",
           "error": null,
           "etag": null,
-          "lastModified": "Wed, 11 Nov 2026 00:46:01 GMT",
+          "lastModified": "Wed, 11 Nov 2026 03:57:26 GMT",
           "retryAt": null
         }
       },
@@ -1686,8 +1686,8 @@
         "reviewSha256": "b7bc30137c551ba0b28f01e70590b61ee53322c74435624e9676fa00109639ac",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:01.803Z",
-          "lastVerifiedAt": "2026-11-11T00:46:01.803Z",
+          "lastCheckedAt": "2026-11-11T03:57:25.428Z",
+          "lastVerifiedAt": "2026-11-11T03:57:25.428Z",
           "textSha256": "c5db609dd500d39856f57428ee4e33b1dd7dbd5a5382a43095abe69b8dd37910",
           "reviewSha256": "b7bc30137c551ba0b28f01e70590b61ee53322c74435624e9676fa00109639ac",
           "error": null,
@@ -1724,7 +1724,7 @@
         "reviewSha256": "d2bc7de35704cbd6400936e5edecc27774fcb83ba79101ac06d9e8847cf2fa3d",
         "health": {
           "status": "unavailable",
-          "lastCheckedAt": "2026-11-11T00:46:02.053Z",
+          "lastCheckedAt": "2026-11-11T03:57:25.752Z",
           "lastVerifiedAt": "2026-10-19T20:03:59.976Z",
           "textSha256": "ef04191348dac0b14b638be615a2086c6c1f2cfe732d8a7cdc26248af64ce9d6",
           "reviewSha256": "d2bc7de35704cbd6400936e5edecc27774fcb83ba79101ac06d9e8847cf2fa3d",
@@ -1763,8 +1763,8 @@
         "reviewSha256": "a03fbc4afd49a45149981132ed58758e8522b1912fa5fc0268691b6942b3b1eb",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:02.377Z",
-          "lastVerifiedAt": "2026-11-11T00:46:02.377Z",
+          "lastCheckedAt": "2026-11-11T03:57:26.070Z",
+          "lastVerifiedAt": "2026-11-11T03:57:26.070Z",
           "textSha256": "ae7314b485050325a305a36023607ab52bac622169745d86afc64923353f8f07",
           "reviewSha256": "a03fbc4afd49a45149981132ed58758e8522b1912fa5fc0268691b6942b3b1eb",
           "error": null,
@@ -1802,8 +1802,8 @@
         "reviewSha256": "ebc8542cb109643727cd8f08f7bda7e7146de4c3837dcf8afd6f1faf400e06aa",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:05.628Z",
-          "lastVerifiedAt": "2026-11-11T00:46:05.628Z",
+          "lastCheckedAt": "2026-11-11T03:57:27.959Z",
+          "lastVerifiedAt": "2026-11-11T03:57:27.959Z",
           "textSha256": "eac26bd685f0a389a721f50c13d3182fc964ed79e4354030b7800344155224e9",
           "reviewSha256": "ebc8542cb109643727cd8f08f7bda7e7146de4c3837dcf8afd6f1faf400e06aa",
           "error": null,
@@ -1841,8 +1841,8 @@
         "reviewSha256": "217ad2ee568dcde07ed69df7234bbb8da07a628b094ff42843f8262d414b91a8",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:06.419Z",
-          "lastVerifiedAt": "2026-11-11T00:46:06.419Z",
+          "lastCheckedAt": "2026-11-11T03:57:28.765Z",
+          "lastVerifiedAt": "2026-11-11T03:57:28.765Z",
           "textSha256": "abd0e4d2f60fca3330334f2f263572a9943821d28876c653c88c34445027a1a9",
           "reviewSha256": "217ad2ee568dcde07ed69df7234bbb8da07a628b094ff42843f8262d414b91a8",
           "error": null,
@@ -1879,8 +1879,8 @@
         "reviewSha256": "142a3085b9b7557200540cf7bdcb566423ce8c64b19ac91bcf3676a4ca4730cf",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:07.165Z",
-          "lastVerifiedAt": "2026-11-11T00:46:07.165Z",
+          "lastCheckedAt": "2026-11-11T03:57:29.532Z",
+          "lastVerifiedAt": "2026-11-11T03:57:29.532Z",
           "textSha256": "5044fa64941e9cd7cd9dfca73fc3250e19f344d1681891c3d518c2cd17dbfc2f",
           "reviewSha256": "142a3085b9b7557200540cf7bdcb566423ce8c64b19ac91bcf3676a4ca4730cf",
           "error": null,
@@ -1919,8 +1919,8 @@
         "reviewSha256": "6180e8a01821773008abc3923eeaf577b85446edc5d46cbd6fba653f5618db7d",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:07.715Z",
-          "lastVerifiedAt": "2026-11-11T00:46:07.715Z",
+          "lastCheckedAt": "2026-11-11T03:57:30.018Z",
+          "lastVerifiedAt": "2026-11-11T03:57:30.018Z",
           "textSha256": "4bc8d3fabcd5ddb8c6630375f65d9f44e59e06511c6b864cc91c55a1e8aa8c91",
           "reviewSha256": "6180e8a01821773008abc3923eeaf577b85446edc5d46cbd6fba653f5618db7d",
           "error": null,
@@ -1958,8 +1958,8 @@
         "reviewSha256": "855eb25bce898ab10a3711da82642dbb170ed4938e3f290de7ef0c6e28177ba0",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:08.349Z",
-          "lastVerifiedAt": "2026-11-11T00:46:08.349Z",
+          "lastCheckedAt": "2026-11-11T03:57:30.644Z",
+          "lastVerifiedAt": "2026-11-11T03:57:30.644Z",
           "textSha256": "84f53979e0ef0a52f01b9c306131fbbf366dd2aea51c1c43d2d7e0d7ca4245b3",
           "reviewSha256": "855eb25bce898ab10a3711da82642dbb170ed4938e3f290de7ef0c6e28177ba0",
           "error": null,
@@ -1996,7 +1996,7 @@
         "reviewSha256": "8812605108358b770e60b92453494d9a6dad2a6d5f775b4535e890d6cadeea2e",
         "health": {
           "status": "unavailable",
-          "lastCheckedAt": "2026-11-11T00:46:08.831Z",
+          "lastCheckedAt": "2026-11-11T03:57:30.908Z",
           "lastVerifiedAt": "2026-10-21T20:03:57.453Z",
           "textSha256": "34f385e8dc1f6cf16bdfe388accdf017b2f2126cd0e95f3995b6643634917142",
           "reviewSha256": "8812605108358b770e60b92453494d9a6dad2a6d5f775b4535e890d6cadeea2e",
@@ -2034,8 +2034,8 @@
         "reviewSha256": "a220716a403bf74066c24f97eaae32233c03a6d18f16dc4be17f50a6e7679eff",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:09.150Z",
-          "lastVerifiedAt": "2026-11-11T00:46:09.150Z",
+          "lastCheckedAt": "2026-11-11T03:57:31.188Z",
+          "lastVerifiedAt": "2026-11-11T03:57:31.188Z",
           "textSha256": "89be77667762cf7eb25a602955a4c356e896cc910ff8baa030615d0f99b97b2e",
           "reviewSha256": "a220716a403bf74066c24f97eaae32233c03a6d18f16dc4be17f50a6e7679eff",
           "error": null,
@@ -2072,8 +2072,8 @@
         "reviewSha256": "45fc3985f3338a4264f2f7a06bac6826982231c13050c619bea348569fe2ca2a",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:10.716Z",
-          "lastVerifiedAt": "2026-11-11T00:46:10.716Z",
+          "lastCheckedAt": "2026-11-11T03:57:32.378Z",
+          "lastVerifiedAt": "2026-11-11T03:57:32.378Z",
           "textSha256": "44384088bdf8d91ea369b4ad32d59e63c68572236c16c87f4624d818df48bfef",
           "reviewSha256": "45fc3985f3338a4264f2f7a06bac6826982231c13050c619bea348569fe2ca2a",
           "error": null,
@@ -2110,7 +2110,7 @@
         "reviewSha256": "ee16cd82bbcb514f4ac557f9f9a652e20846ef6e78a91ce2617124fd84c37a3b",
         "health": {
           "status": "unavailable",
-          "lastCheckedAt": "2026-11-11T00:46:11.067Z",
+          "lastCheckedAt": "2026-11-11T03:57:32.632Z",
           "lastVerifiedAt": "2026-10-21T20:04:04.987Z",
           "textSha256": "5f0ee58aefeeadd49642275644aedf27f4b2705bbdecce061a432f76e50427b5",
           "reviewSha256": "ee16cd82bbcb514f4ac557f9f9a652e20846ef6e78a91ce2617124fd84c37a3b",
@@ -2148,8 +2148,8 @@
         "reviewSha256": "bebb230a4dfce4ee4222d2a52e203c465b15f74d15e66324daf0ce924b19afd5",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:12.178Z",
-          "lastVerifiedAt": "2026-11-11T00:46:12.178Z",
+          "lastCheckedAt": "2026-11-11T03:57:32.692Z",
+          "lastVerifiedAt": "2026-11-11T03:57:32.692Z",
           "textSha256": "1909e16a714009b2c0a08485f5364df4344791b9de50da803e4e631af8af7e70",
           "reviewSha256": "bebb230a4dfce4ee4222d2a52e203c465b15f74d15e66324daf0ce924b19afd5",
           "error": null,
@@ -2187,12 +2187,12 @@
         "reviewSha256": "77238162e5153a2a0e92a3e86d0174854c31a81e9178fc848b9c21dfde914a32",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:14.224Z",
-          "lastVerifiedAt": "2026-11-11T00:46:14.224Z",
+          "lastCheckedAt": "2026-11-11T03:57:34.661Z",
+          "lastVerifiedAt": "2026-11-11T03:57:34.661Z",
           "textSha256": "fdf65e5cbf58b9057efec218b211c9965620bef148fd80d8b339e4de2c31958a",
           "reviewSha256": "77238162e5153a2a0e92a3e86d0174854c31a81e9178fc848b9c21dfde914a32",
           "error": null,
-          "etag": "W/\"5d1a2fef0cdd6369048422485f011e05\"",
+          "etag": "W/\"307fb496cf3d906e59b670d021cb1365\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -2225,8 +2225,8 @@
         "reviewSha256": "1c013d75cd3711bcd3c2a1262f63927c3deafa2af72bd0393455b723b2958467",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:15.310Z",
-          "lastVerifiedAt": "2026-11-11T00:46:15.310Z",
+          "lastCheckedAt": "2026-11-11T03:57:35.476Z",
+          "lastVerifiedAt": "2026-11-11T03:57:35.476Z",
           "textSha256": "de5bfe1b6999b244710ba9a3d095a946c5f6965929a75f879f177cef84ab97c4",
           "reviewSha256": "1c013d75cd3711bcd3c2a1262f63927c3deafa2af72bd0393455b723b2958467",
           "error": null,
@@ -2263,8 +2263,8 @@
         "reviewSha256": "ac84674b6d55f58b9616015c6e39b9bac5e5a5d39475076b422898ed1234ab31",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:17.452Z",
-          "lastVerifiedAt": "2026-11-11T00:46:17.452Z",
+          "lastCheckedAt": "2026-11-11T03:57:37.893Z",
+          "lastVerifiedAt": "2026-11-11T03:57:37.893Z",
           "textSha256": "fc8a96207a2baa830facc25bf6a196d2d88b04f76d8f08ee64fa22e5853b52e5",
           "reviewSha256": "ac84674b6d55f58b9616015c6e39b9bac5e5a5d39475076b422898ed1234ab31",
           "error": null,
@@ -2302,7 +2302,7 @@
         "reviewSha256": "a7f8749f97e7c7e17ce932ceba9d1d9355268144fe3c531b40e5ef261bc0fd29",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:17.722Z",
+          "lastCheckedAt": "2026-11-11T03:57:37.928Z",
           "lastVerifiedAt": "2026-09-05T09:50:57.461Z",
           "textSha256": "5ad96afe01422d228a64b3a23eee580a85cca18cfe0757e0e39e8518042c4e09",
           "reviewSha256": "a7f8749f97e7c7e17ce932ceba9d1d9355268144fe3c531b40e5ef261bc0fd29",
@@ -2340,7 +2340,7 @@
         "reviewSha256": "8548bc1783cb549e5632c6c5f4b19d72dc28e17d9b636ab16d215abab1a9abef",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:18.150Z",
+          "lastCheckedAt": "2026-11-11T03:57:38.374Z",
           "lastVerifiedAt": "2026-10-05T22:47:44.460Z",
           "textSha256": "73a6ea393ef9812668b1d81877e99b5ab863a3d056a8158de65704285fc8e79d",
           "reviewSha256": "8548bc1783cb549e5632c6c5f4b19d72dc28e17d9b636ab16d215abab1a9abef",
@@ -2378,7 +2378,7 @@
         "reviewSha256": "7b61c410bdc4e0e5d1acc9cb781dff33920af5150c814e9bdc221e7cb92c0cb8",
         "health": {
           "status": "changed",
-          "lastCheckedAt": "2026-11-11T00:46:18.807Z",
+          "lastCheckedAt": "2026-11-11T03:57:38.815Z",
           "lastVerifiedAt": "2026-10-21T20:04:14.655Z",
           "textSha256": "10344906106d69b8cce66ec97e07d2ef33991ff819b872382f66db791e4f1413",
           "reviewSha256": "7b61c410bdc4e0e5d1acc9cb781dff33920af5150c814e9bdc221e7cb92c0cb8",
@@ -2416,8 +2416,8 @@
         "reviewSha256": "1fa0ce3392862059835db67be590d7a2c1a0a9638d8ff8e34e0d822d9aec0a4a",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:21.827Z",
-          "lastVerifiedAt": "2026-11-11T00:46:21.827Z",
+          "lastCheckedAt": "2026-11-11T03:57:41.691Z",
+          "lastVerifiedAt": "2026-11-11T03:57:41.691Z",
           "textSha256": "a064d4df6e0fb391c4d714bfee262effb74460c7e84c4a6996ef7536b9dcad7b",
           "reviewSha256": "1fa0ce3392862059835db67be590d7a2c1a0a9638d8ff8e34e0d822d9aec0a4a",
           "error": null,
@@ -2454,12 +2454,12 @@
         "reviewSha256": "817b93c3c691c7793d6900b1fe21a028c6873e5ddaaa7fe3007fd29fffda7eb5",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:23.298Z",
-          "lastVerifiedAt": "2026-11-11T00:46:23.298Z",
+          "lastCheckedAt": "2026-11-11T03:57:43.387Z",
+          "lastVerifiedAt": "2026-11-11T03:57:43.387Z",
           "textSha256": "25685c614d7ecafb22f5543981e0c668608bdb1f67c8749586b057b429a695aa",
           "reviewSha256": "817b93c3c691c7793d6900b1fe21a028c6873e5ddaaa7fe3007fd29fffda7eb5",
           "error": null,
-          "etag": "W/\"0819b87a14ac268b8f78694e6c47260f\"",
+          "etag": "W/\"6a11b1b6e5af249e9de63292461531a1\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -2492,8 +2492,8 @@
         "reviewSha256": "f31627f1d03742d4e0063af34b4e9b8056a7e848f10e14c4f7489c3556f48511",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:24.750Z",
-          "lastVerifiedAt": "2026-11-11T00:46:24.750Z",
+          "lastCheckedAt": "2026-11-11T03:57:43.870Z",
+          "lastVerifiedAt": "2026-11-11T03:57:43.870Z",
           "textSha256": "3b1cba481c99728e4f470f9552c4f7a35b02444a282a1ec84792658ee313cf3c",
           "reviewSha256": "f31627f1d03742d4e0063af34b4e9b8056a7e848f10e14c4f7489c3556f48511",
           "error": null,
@@ -2530,9 +2530,9 @@
         "reviewSha256": "40896d488e0180fcaf00ee41b655b5830996362dfd1f50bbcf703134ed761131",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:32.525Z",
-          "lastVerifiedAt": "2026-11-11T00:46:32.525Z",
-          "textSha256": "91398c909cfb3e1dbc71f51de926087999f6a6699dbce4e88e9110d2200af255",
+          "lastCheckedAt": "2026-11-11T03:57:52.782Z",
+          "lastVerifiedAt": "2026-11-11T03:57:52.782Z",
+          "textSha256": "2a41e7aef7ccfc57d20baa1f75b983ee58bf22fbc4fc4a623f64f53b4e9a480a",
           "reviewSha256": "40896d488e0180fcaf00ee41b655b5830996362dfd1f50bbcf703134ed761131",
           "error": null,
           "etag": null,
@@ -2568,12 +2568,12 @@
         "reviewSha256": "ad1cb801d3dfc6dd107484dd7be15030ec52132fed1f80ddaec7a78c5d40de38",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:34.169Z",
-          "lastVerifiedAt": "2026-11-11T00:46:34.169Z",
+          "lastCheckedAt": "2026-11-11T03:57:54.444Z",
+          "lastVerifiedAt": "2026-11-11T03:57:54.444Z",
           "textSha256": "e7892bf3df822ad5831530175dc56e0fbee74174b53e914c0784a5b567802c5f",
           "reviewSha256": "ad1cb801d3dfc6dd107484dd7be15030ec52132fed1f80ddaec7a78c5d40de38",
           "error": null,
-          "etag": "W/\"e8da9cff148be4ebe9af62d896a51801\"",
+          "etag": "W/\"bec4140623d4a01a8af3d013fdb175a6\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -2606,12 +2606,12 @@
         "reviewSha256": "ae5826d95b5e4882fa52a952cc061d8be46a610f7e03dd677fa87137f6a36a9a",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:36.163Z",
-          "lastVerifiedAt": "2026-11-11T00:46:36.163Z",
+          "lastCheckedAt": "2026-11-11T03:57:56.115Z",
+          "lastVerifiedAt": "2026-11-11T03:57:56.115Z",
           "textSha256": "aa5d781b851e3886b45ffb97b1b04a7ac796d3e7945388ea5564aba023a98dcd",
           "reviewSha256": "ae5826d95b5e4882fa52a952cc061d8be46a610f7e03dd677fa87137f6a36a9a",
           "error": null,
-          "etag": "W/\"515efe6e5bae3b56b1948e3afa696a4e\"",
+          "etag": "W/\"1f99dcad30ccc1182f3a959c471fcb58\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -2648,8 +2648,8 @@
         "reviewSha256": "4bde0494ddd251df48f9d900cd8c9d5869a37f38be38688b7f7a3ad168d8ea31",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:42.982Z",
-          "lastVerifiedAt": "2026-11-11T00:46:42.982Z",
+          "lastCheckedAt": "2026-11-11T03:58:02.373Z",
+          "lastVerifiedAt": "2026-11-11T03:58:02.373Z",
           "textSha256": "09f9f9a80471e6b711a44f4ebdc97d6c4fcfde5f69f3a4042330a4b2de2f51ad",
           "reviewSha256": "4bde0494ddd251df48f9d900cd8c9d5869a37f38be38688b7f7a3ad168d8ea31",
           "error": null,
@@ -2686,7 +2686,7 @@
         "reviewSha256": "7a96ba29cbc64e3239a0504f5191c7fdc750f61ed2182b8ea67ddb4ea4277a0c",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:43.601Z",
+          "lastCheckedAt": "2026-11-11T03:58:02.413Z",
           "lastVerifiedAt": "2026-09-05T09:51:14.995Z",
           "textSha256": "2ef412e5abcd5d9b904814811ca9fcf5d4ba26938ad22357bfecbd6ea7dbd953",
           "reviewSha256": "7a96ba29cbc64e3239a0504f5191c7fdc750f61ed2182b8ea67ddb4ea4277a0c",
@@ -2724,7 +2724,7 @@
         "reviewSha256": "e54753dc468ffea0e57ba831b66ff2b6fcaa2c3e46821519678c1caecfadbf92",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:44.008Z",
+          "lastCheckedAt": "2026-11-11T03:58:02.822Z",
           "lastVerifiedAt": "2026-09-05T01:11:08.571Z",
           "textSha256": "e53219dc4008ea3e4b407064d15a0c9e46d835ac1b4dfa1ddb001a7fe02414f6",
           "reviewSha256": "e54753dc468ffea0e57ba831b66ff2b6fcaa2c3e46821519678c1caecfadbf92",
@@ -2762,8 +2762,8 @@
         "reviewSha256": "3c7ae93b7bdba0ab7357d5a7a581dc7124fe5dbbcfbbefa825dd158fd1d89f2c",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:44.705Z",
-          "lastVerifiedAt": "2026-11-11T00:46:44.705Z",
+          "lastCheckedAt": "2026-11-11T03:58:03.490Z",
+          "lastVerifiedAt": "2026-11-11T03:58:03.490Z",
           "textSha256": "829457ecaeb449042ea9cc2c6bdfa21906835f06775bc935b6d97ada42f5d9f3",
           "reviewSha256": "3c7ae93b7bdba0ab7357d5a7a581dc7124fe5dbbcfbbefa825dd158fd1d89f2c",
           "error": null,
@@ -2809,7 +2809,7 @@
         "reviewSha256": "47817df9f49b748881024867c749238daff49fb1707b02dbc6966a6412c475f1",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:45.394Z",
+          "lastCheckedAt": "2026-11-11T03:58:04.207Z",
           "lastVerifiedAt": "2026-09-05T10:04:49.917Z",
           "textSha256": "e75fb3e5a5e7e4651179347965158999978ce5cac95703bba785cbf1dc51356c",
           "reviewSha256": "47817df9f49b748881024867c749238daff49fb1707b02dbc6966a6412c475f1",
@@ -2847,8 +2847,8 @@
         "reviewSha256": "64fa7343699e54759696dd88edfb2066da3a95ac8fd8465622a0da0f5770d955",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:46.883Z",
-          "lastVerifiedAt": "2026-11-11T00:46:46.883Z",
+          "lastCheckedAt": "2026-11-11T03:58:05.712Z",
+          "lastVerifiedAt": "2026-11-11T03:58:05.712Z",
           "textSha256": "7fd18775a171d47fcb8deed98c21c63e0301de0c704839b6760fc352505da577",
           "reviewSha256": "64fa7343699e54759696dd88edfb2066da3a95ac8fd8465622a0da0f5770d955",
           "error": null,
@@ -2886,7 +2886,7 @@
         "reviewSha256": "b2bd9191de651fe258b4baf3270d984276eb4017071ea8faf5fe2be204c2c1f6",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:49.097Z",
+          "lastCheckedAt": "2026-11-11T03:58:05.774Z",
           "lastVerifiedAt": "2026-11-11T00:46:49.097Z",
           "textSha256": "7a421f7af728e2793861d6d80fc8769000542ed65a8364700a02391fefc55e8c",
           "reviewSha256": "b2bd9191de651fe258b4baf3270d984276eb4017071ea8faf5fe2be204c2c1f6",
@@ -2924,12 +2924,12 @@
         "reviewSha256": "9beff25a0ec13b6fca53b1a636db6a89a231c397fb789292fdde8e3cd4f32105",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:51.048Z",
-          "lastVerifiedAt": "2026-11-11T00:46:51.048Z",
+          "lastCheckedAt": "2026-11-11T03:58:11.021Z",
+          "lastVerifiedAt": "2026-11-11T03:58:11.021Z",
           "textSha256": "8f86609cab2b57440a8f620b5c3bda2d993697792867750b46337b0a8f736578",
           "reviewSha256": "9beff25a0ec13b6fca53b1a636db6a89a231c397fb789292fdde8e3cd4f32105",
           "error": null,
-          "etag": "\"ede3aed3e0c5485ffe514aac2b3253fe-gzip\"",
+          "etag": "\"63372690931743e444a5f1dd9d35de25-gzip\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -2968,7 +2968,7 @@
         "reviewSha256": "8698ed439a6d4cae63d38ecc33569bf51df23c0ab27316d4b61d3e3e5b6e50a4",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:51.339Z",
+          "lastCheckedAt": "2026-11-11T03:58:11.394Z",
           "lastVerifiedAt": "2026-10-19T20:04:55.039Z",
           "textSha256": "d830ad40642bbc65ed30dda4339c71e3879c02e0c3c198ee5cabd42b01fc5954",
           "reviewSha256": "8698ed439a6d4cae63d38ecc33569bf51df23c0ab27316d4b61d3e3e5b6e50a4",
@@ -3006,8 +3006,8 @@
         "reviewSha256": "faf9ee98ff5b76220c393a578a59dcad16150f1ded71d9defd85723d89487d4b",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:52.713Z",
-          "lastVerifiedAt": "2026-11-11T00:46:52.713Z",
+          "lastCheckedAt": "2026-11-11T03:58:12.730Z",
+          "lastVerifiedAt": "2026-11-11T03:58:12.730Z",
           "textSha256": "828c7eb5ffceae500845642051d917c821f65d2496e48cadcbc49ee6a9687dc6",
           "reviewSha256": "faf9ee98ff5b76220c393a578a59dcad16150f1ded71d9defd85723d89487d4b",
           "error": null,
@@ -3044,7 +3044,7 @@
         "reviewSha256": "cfae1f67dbb72ed7bc8cdc8927ded2edf1e1f5d6364cbd091abcb2943a9df789",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:52.999Z",
+          "lastCheckedAt": "2026-11-11T03:58:12.764Z",
           "lastVerifiedAt": "2026-09-05T09:51:21.826Z",
           "textSha256": "c04bc9857ceecf3cbcec5a74a2343ed199df09fe36982bb958944062233414b8",
           "reviewSha256": "cfae1f67dbb72ed7bc8cdc8927ded2edf1e1f5d6364cbd091abcb2943a9df789",
@@ -3082,8 +3082,8 @@
         "reviewSha256": "de23de5d95b92d662bb7d7d3b66a647e1bf29e037a90844f2d4222ee6c607d17",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:53.458Z",
-          "lastVerifiedAt": "2026-11-11T00:46:53.458Z",
+          "lastCheckedAt": "2026-11-11T03:58:13.298Z",
+          "lastVerifiedAt": "2026-11-11T03:58:13.298Z",
           "textSha256": "7830383e5e2f0222a0b68e6204eb7e34f35ee946e722bdf41c4963fba7304c7e",
           "reviewSha256": "de23de5d95b92d662bb7d7d3b66a647e1bf29e037a90844f2d4222ee6c607d17",
           "error": null,
@@ -3120,8 +3120,8 @@
         "reviewSha256": "7e5c98bc833724ec66f9e12863f9843014d7a38d9f480cb3a15fc360bf02eb7d",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:53.785Z",
-          "lastVerifiedAt": "2026-11-11T00:46:53.785Z",
+          "lastCheckedAt": "2026-11-11T03:58:13.751Z",
+          "lastVerifiedAt": "2026-11-11T03:58:13.751Z",
           "textSha256": "6793d22e89f6f105c6abf084c75ac0e9397d6eca34a4162d083b67b476e57cd6",
           "reviewSha256": "7e5c98bc833724ec66f9e12863f9843014d7a38d9f480cb3a15fc360bf02eb7d",
           "error": null,
@@ -3158,12 +3158,12 @@
         "reviewSha256": "645d74016466919e4842b325964c27d8b348a8dbd5e2df5811cb37af4ad7d26c",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:55.623Z",
-          "lastVerifiedAt": "2026-11-11T00:46:55.623Z",
+          "lastCheckedAt": "2026-11-11T03:58:15.166Z",
+          "lastVerifiedAt": "2026-11-11T03:58:15.166Z",
           "textSha256": "af1449e285d4534e415ec8917050877113fc195e3a7d4d9c6f224a60b7e04cf1",
           "reviewSha256": "645d74016466919e4842b325964c27d8b348a8dbd5e2df5811cb37af4ad7d26c",
           "error": null,
-          "etag": "W/\"5e766e94a0b384eac6dd4efd4f3fffac\"",
+          "etag": "W/\"bdfce989df0ff1c940cd4a37ec20a183\"",
           "lastModified": null,
           "retryAt": null
         }
@@ -3196,7 +3196,7 @@
         "reviewSha256": "060fb8e3e4383bb260b08815cb3c0775c7dd4faeab54157d318f45f03a742f15",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:55.835Z",
+          "lastCheckedAt": "2026-11-11T03:58:15.173Z",
           "lastVerifiedAt": "2026-09-05T09:51:24.473Z",
           "textSha256": "5efd265782a8e637f3da1144cf6a49b7d0f6138fe7ed43ddb78945e0245cebf0",
           "reviewSha256": "060fb8e3e4383bb260b08815cb3c0775c7dd4faeab54157d318f45f03a742f15",
@@ -3234,8 +3234,8 @@
         "reviewSha256": "cc2540178274595858146f1cd5e1458719e04ece845ef1aea12175154adf8121",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:57.208Z",
-          "lastVerifiedAt": "2026-11-11T00:46:57.208Z",
+          "lastCheckedAt": "2026-11-11T03:58:16.117Z",
+          "lastVerifiedAt": "2026-11-11T03:58:16.117Z",
           "textSha256": "2ce6843bbd15f0ab82f09cf76ad74cc954d8cc4f8ccd0cc73f407c4dfb971f06",
           "reviewSha256": "cc2540178274595858146f1cd5e1458719e04ece845ef1aea12175154adf8121",
           "error": null,
@@ -3272,8 +3272,8 @@
         "reviewSha256": "2358a2166ec3c795ad6bb41d0a2f2e954bdc05b52904c72a1518ec02b6a313ec",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:59.035Z",
-          "lastVerifiedAt": "2026-11-11T00:46:59.035Z",
+          "lastCheckedAt": "2026-11-11T03:58:17.900Z",
+          "lastVerifiedAt": "2026-11-11T03:58:17.900Z",
           "textSha256": "a82e5e1024171b297d32afcebc82b3bdd178249d38f2f55b1269405660d8ed34",
           "reviewSha256": "2358a2166ec3c795ad6bb41d0a2f2e954bdc05b52904c72a1518ec02b6a313ec",
           "error": null,
@@ -3310,7 +3310,7 @@
         "reviewSha256": "498ac0c4ce38b7a656952616938fbf99720eeb74385ca60bf5ca08cca182724d",
         "health": {
           "status": "verified",
-          "lastCheckedAt": "2026-11-11T00:46:59.252Z",
+          "lastCheckedAt": "2026-11-11T03:58:17.908Z",
           "lastVerifiedAt": "2026-09-05T09:51:24.681Z",
           "textSha256": "9285b442204561833199fb7c4dda9e314dd30969e61543219bfd9e1f4e227902",
           "reviewSha256": "498ac0c4ce38b7a656952616938fbf99720eeb74385ca60bf5ca08cca182724d",
@@ -3809,7 +3809,7 @@
           "id": "2028-5",
           "sourceId": "ref-1b5c7b499756",
           "predictionText": "Superintelligence emerges and recursive self-improvement begins on my ungoverned 2028–2030 branch",
-          "predictionSha256": "22f68c1dd4e52d2f503e1eb6e89e5dcc9e65004bb432b7857f329f7528a58dd3",
+          "predictionSha256": "2b0a74b4ecba8e79fd58e0916e4132ebe4386ef8868eec39b29797e6f5a5705b",
           "predictionTextSha256": "14ec17ba0fb37e06fbb8f1b3e0f58e23eac1d86cf5113664c766cdf96dbc6766",
           "domain": "technology",
           "excerpt": "AlphaEvolve enhanced the efficiency of Google's data centers, chip design and AI training processes — including training the large language models underlying AlphaEvolve itself.",
@@ -3825,7 +3825,7 @@
             "evidence": "it sped up this vital kernel in Gemini’s architecture by 23%, leading to a 1% reduction in Gemini's training time."
           },
           "reuseFamily": "ai-generated-training-kernel-feedback",
-          "reviewedAt": "2026-11-11T00:42:39.471Z",
+          "reviewedAt": "2026-11-11T03:55:42.249Z",
           "reviewedBy": "Agent review under user authorization"
         }
       ],
@@ -6681,16 +6681,16 @@
       "context": {
         "id": "2026-0",
         "textSha256": "88410c0c14200538a49389293abf03e5d3412e0c5eb6f8a804cdb234f0a8cfd8",
-        "forecastSha256": "6b348c42c8bb97b89bbd29db8e3c1e89915a8ac482db68e652e9b837105641c1",
+        "forecastSha256": "a40446fe636d5b4a1595d093aca8909456fb0e0fb63c313123b71ff9b29f1735",
         "role": "Context only: software-task capability, not human-reviewed workflows, monitored runtime or safeguards. No forecast milestone is assessed."
       }
     }
   },
   "forecastVersion": {
     "schemaVersion": 1,
-    "sha256": "6b348c42c8bb97b89bbd29db8e3c1e89915a8ac482db68e652e9b837105641c1"
+    "sha256": "a40446fe636d5b4a1595d093aca8909456fb0e0fb63c313123b71ff9b29f1735"
   },
-  "updated": "2026-11-11T00:47:45.119Z",
+  "updated": "2026-11-11T03:58:47.336Z",
   "note": "0 predictions carry one reviewed item of direct evidence: an authoritative news article fetched and quote-checked at publication, labeled direct, scenario or leading-indicator, and recorded with what it does not establish. 43 predictions have no qualifying source published inside the 14-day window and are recorded as uncited rather than evidenced by something weaker. Reuse is restricted to reviewed compatible concept families; a source cited by more than one prediction is counted once.",
   "source": "news-verified",
   "sourceStatus": {
@@ -6723,7 +6723,7 @@
       "reason": "x-evidence-retired-2026-08-13"
     }
   ],
-  "sourceFetchedAt": "2026-11-11T00:47:13.577Z",
+  "sourceFetchedAt": "2026-11-11T03:58:18.728Z",
   "sourceFresh": true,
   "newestItemAt": null,
   "uncited": {
@@ -6734,301 +6734,301 @@
         "id": "2027-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.102Z",
+        "searchedAt": "2026-11-11T03:58:47.323Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2027-2": {
         "id": "2027-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.103Z",
+        "searchedAt": "2026-11-11T03:58:47.323Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2027-4": {
         "id": "2027-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.103Z",
+        "searchedAt": "2026-11-11T03:58:47.323Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2028-7": {
         "id": "2028-7",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.104Z",
+        "searchedAt": "2026-11-11T03:58:47.325Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2029-0": {
         "id": "2029-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.104Z",
+        "searchedAt": "2026-11-11T03:58:47.325Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2029-3": {
         "id": "2029-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.104Z",
+        "searchedAt": "2026-11-11T03:58:47.325Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2029-5": {
         "id": "2029-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.105Z",
+        "searchedAt": "2026-11-11T03:58:47.325Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2030-1": {
         "id": "2030-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.105Z",
+        "searchedAt": "2026-11-11T03:58:47.325Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2030-2": {
         "id": "2030-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.105Z",
+        "searchedAt": "2026-11-11T03:58:47.325Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2031-0": {
         "id": "2031-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.105Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2031-1": {
         "id": "2031-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.105Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2031-2": {
         "id": "2031-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.105Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-0": {
         "id": "2032-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.106Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-2": {
         "id": "2032-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.106Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-4": {
         "id": "2032-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.106Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-5": {
         "id": "2032-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.106Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-0": {
         "id": "2033-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.106Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-1": {
         "id": "2033-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.106Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-2": {
         "id": "2033-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.106Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-5": {
         "id": "2033-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.107Z",
+        "searchedAt": "2026-11-11T03:58:47.326Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2034-1": {
         "id": "2034-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.107Z",
+        "searchedAt": "2026-11-11T03:58:47.327Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2034-3": {
         "id": "2034-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.107Z",
+        "searchedAt": "2026-11-11T03:58:47.327Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2034-4": {
         "id": "2034-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.107Z",
+        "searchedAt": "2026-11-11T03:58:47.327Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2035-2": {
         "id": "2035-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2035-3": {
         "id": "2035-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2035-4": {
         "id": "2035-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-2": {
         "id": "2036-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-3": {
         "id": "2036-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-4": {
         "id": "2036-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-5": {
         "id": "2036-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2037-2": {
         "id": "2037-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.108Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2037-4": {
         "id": "2037-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2037-5": {
         "id": "2037-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2038-3": {
         "id": "2038-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2038-4": {
         "id": "2038-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-0": {
         "id": "2039-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-2": {
         "id": "2039-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-3": {
         "id": "2039-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.328Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-5": {
         "id": "2039-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.329Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2040-1": {
         "id": "2040-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.109Z",
+        "searchedAt": "2026-11-11T03:58:47.329Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "horizon-kardashev-energy-scaling": {
         "id": "horizon-kardashev-energy-scaling",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.110Z",
+        "searchedAt": "2026-11-11T03:58:47.329Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "horizon-transcension-hypothesis": {
         "id": "horizon-transcension-hypothesis",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.110Z",
+        "searchedAt": "2026-11-11T03:58:47.329Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "horizon-ruliad-testable-physics": {
         "id": "horizon-ruliad-testable-physics",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-11T00:47:45.110Z",
+        "searchedAt": "2026-11-11T03:58:47.329Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       }
     }
@@ -7104,7 +7104,7 @@
         "articleDate": "2026-09-24T14:08:38.298Z",
         "publishedAt": "2026-09-24T14:08:38.298Z",
         "publishedAtSource": "page",
-        "ageDays": 47,
+        "ageDays": 48,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "24 Sept 2026",
@@ -7135,7 +7135,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "c0b53b431635099f89ddf6bcf4640ab1d6ce27a24140c524a1f9493ece1eeddc"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 47 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 48 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-2": {
         "id": "news:cnbc-ai-lab-lobbying-gap",
@@ -7604,7 +7604,7 @@
         "articleDate": "2026-10-04T14:00:29.000Z",
         "publishedAt": "2026-10-04T14:00:29.000Z",
         "publishedAtSource": "page",
-        "ageDays": 37,
+        "ageDays": 38,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "04 Oct 2026",
@@ -7635,7 +7635,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "8775bbf24904881776333b7159df5e8e117ef125b5a5cebf4caa8186f13108ef"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 37 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 38 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-0": {
         "id": "news:guardian-georgia-ai-ballot-secrecy",
@@ -8354,7 +8354,7 @@
         "articleDate": "2026-08-15T13:00:01.000Z",
         "publishedAt": "2026-08-15T13:00:01.000Z",
         "publishedAtSource": "page",
-        "ageDays": 87,
+        "ageDays": 88,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "15 Aug 2026",
@@ -8385,7 +8385,7 @@
           "lastVerifiedAt": "2026-08-17",
           "textSha256": "b0195a2d1d47deb1abf8b1e3e091248ae5ce6902fef17393a5a6a640b3b0fa8b"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 87 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 88 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2031-3": {
         "id": "news:openai-third-party-assessment-principles",
@@ -8554,7 +8554,7 @@
         "articleDate": "2026-08-17T15:33:42.000Z",
         "publishedAt": "2026-08-17T15:33:42.000Z",
         "publishedAtSource": "page",
-        "ageDays": 85,
+        "ageDays": 86,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "17 Aug 2026",
@@ -8585,7 +8585,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "d736f4ab13bdabe558f2ffe2b5809509a8a1dae32e83cc53e2619455a17c5c2d"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 85 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 86 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2032-3": {
         "id": "news:ieee-agility-digit5-production-capital",
@@ -8604,7 +8604,7 @@
         "articleDate": "2026-09-15T15:22:30.000Z",
         "publishedAt": "2026-09-15T15:22:30.000Z",
         "publishedAtSource": "page",
-        "ageDays": 56,
+        "ageDays": 57,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "15 Sept 2026",
@@ -8635,7 +8635,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "9fe3ee6a5ad76ef136feae0a930ae5c955a27962dc254d01ce234167124c4dad"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 56 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 57 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2033-3": {
         "id": "news:guardian-uk-information-defence-centre",
@@ -8804,7 +8804,7 @@
         "articleDate": "2026-09-14T14:06:31.000Z",
         "publishedAt": "2026-09-14T14:06:31.000Z",
         "publishedAtSource": "page",
-        "ageDays": 57,
+        "ageDays": 58,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "14 Sept 2026",
@@ -8835,7 +8835,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "30c2eeb53fe512347df7c400975ed269ed2522a44a01ed6cfc849add70d784c2"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 57 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 58 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2034-2": {
         "id": "news:nvidia-800vdc-ai-factory-power",
@@ -8854,7 +8854,7 @@
         "articleDate": "2026-08-11T15:00:06.000Z",
         "publishedAt": "2026-08-11T15:00:06.000Z",
         "publishedAtSource": "page",
-        "ageDays": 91,
+        "ageDays": 92,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "11 Aug 2026",
@@ -8885,7 +8885,7 @@
           "lastVerifiedAt": "2026-08-25",
           "textSha256": "577b2742dd6ef873c504522236b5d726e966062b55b7bf351e1403bdf7ccbca9"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 91 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 92 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2034-5": {
         "id": "news:ars-ukraine-autonomous-drone-strike",
@@ -9054,7 +9054,7 @@
         "articleDate": "2024-11-11T15:51:54.000Z",
         "publishedAt": "2024-11-11T15:51:54.000Z",
         "publishedAtSource": "page",
-        "ageDays": 729,
+        "ageDays": 730,
         "ageBucket": ">1yr",
         "windowDays": 14,
         "date": "11 Nov 2024",
@@ -9085,7 +9085,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "231f1a5a64931ec8be6c41f90b2ce691ed15f0479b98b48406df9075508443f4"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 729 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 730 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2035-6": {
         "id": "news:techreview-mechanistic-interpretability-breakthrough",
@@ -9754,7 +9754,7 @@
         "articleDate": "2026-09-02T14:00:04.000Z",
         "publishedAt": "2026-09-02T14:00:04.000Z",
         "publishedAtSource": "page",
-        "ageDays": 69,
+        "ageDays": 70,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "02 Sept 2026",
@@ -9785,7 +9785,7 @@
           "lastVerifiedAt": "2026-09-03",
           "textSha256": "7981a318930b7390965bacee22db202233ae3c0f01d74ab2d5a0e2294d4fca6e"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 69 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 70 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2040-2": {
         "id": "news:nist-ai-critical-infrastructure-centers",
@@ -10004,7 +10004,7 @@
         "articleDate": "2026-08-20T13:59:50.000Z",
         "publishedAt": "2026-08-20T13:59:50.000Z",
         "publishedAtSource": "page",
-        "ageDays": 82,
+        "ageDays": 83,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "20 Aug 2026",
@@ -10035,7 +10035,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "95b0598cd9735dd3a3b41772cd7a09842e6c1dad1ddd907d37128eff8bfdfeb6"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 82 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 83 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       }
     }
   },
@@ -10146,7 +10146,7 @@
   },
   "actualsRefresh": {
     "schemaVersion": 1,
-    "checkedAt": "2026-11-11T00:47:45.119Z",
+    "checkedAt": "2026-11-11T03:58:47.336Z",
     "contentSha256": "12788a2e947b45258db89e7e3b9af9ca35acdc8b2167f23573e2fb3df463cf29",
     "contentChangedAt": "2026-11-11T00:44:45.091Z",
     "status": "checked",

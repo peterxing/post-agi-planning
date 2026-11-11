@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "rulesVersion": "coalition-1",
   "rulesSha256": "b5755555d635a75276f117d882ccaf6e1b53eb9d483e11ed640b2b58f38df12a",
-  "forecastSha256": "6b348c42c8bb97b89bbd29db8e3c1e89915a8ac482db68e652e9b837105641c1",
+  "forecastSha256": "a40446fe636d5b4a1595d093aca8909456fb0e0fb63c313123b71ff9b29f1735",
   "authorSha256": "f78ec42170db109e606d0cd11c4f1a56c89d573118c561e7448a7ddf973bcd68",
   "bookSha256": "309b67df150aa1cf9e5bb770638afdb4f9cb40e0b9a8a3488319d1c8c12e93fc",
   "toolsSha256": "34bfefacf44df312dbb9b63f0422a3028dd9cb4adcd615f94432677855fb859a",
-  "mappingSha256": "a58198f39df4d4abdba4f0a046cba79e9029fe1a2d942294e04862a926c1c976",
+  "mappingSha256": "69217fadf8a3fdec30b98198f1290c80ba634e6503fef63dadc0d4266ed02646",
   "sourceIndexSha256": "5981f2189ae52f7bd54fab82739d2c18135998422fcd0bc8b7474a9ee8ece4a9",
   "book": [
     {
@@ -4003,7 +4003,7 @@
     },
     {
       "forecastId": "2028-5",
-      "recordSha256": "22f68c1dd4e52d2f503e1eb6e89e5dcc9e65004bb432b7857f329f7528a58dd3",
+      "recordSha256": "2b0a74b4ecba8e79fd58e0916e4132ebe4386ef8868eec39b29797e6f5a5705b",
       "mission": "M08",
       "region": "civic",
       "task": "interlocks",

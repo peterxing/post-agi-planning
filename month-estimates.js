@@ -82,7 +82,7 @@ const MONTH_ESTIMATES = {
   '2028-2': { m: 5, basis: 'Training-data, expert-interview and environment programmes are disclosed alongside spring model generations, which is when the profession-by-profession structure becomes legible.' },
   '2028-3': { m: 10, basis: 'Concentration becomes measurable around annual national planning cycles and the post-election consolidation of export, procurement and licensing control.' },
   '2028-4': { m: 2, basis: 'Hyperscaler capital-expenditure guidance is set in Q4 results each January and February, which is the point it can be compared against the enacted defense topline.' },
-  '2028-5': { m: 9, basis: "Peter's ungoverned branch opens the 2028-2030 window; recursive self-improvement follows the automated-coding threshold rather than leading it, so the estimate sits late in the first year of the window." },
+  '2028-5': { m: 5, basis: "Peter's ungoverned branch opens the 2028-2030 window. In the AI Futures Project's November 2026 update, its five forecasters' medians for AI that beats top experts at virtually all tasks run from September 2027 to September 2028, with the middle one in April 2028, after a superhuman AI researcher most likely in 2027. May 2028 adds a month for this forecast's stricter bar and is the earliest month whose window stays inside the 2028-2030 branch." },
   '2028-6': { m: 11, basis: 'Multilateral AI negotiations attach to the autumn summit and General Assembly calendar rather than opening at arbitrary dates.' },
   '2028-7': { m: 6, basis: 'Connectome milestones publish on twelve-to-eighteen month peer-review cycles after acquisition, clustering in mid-year journal issues.' },
 
