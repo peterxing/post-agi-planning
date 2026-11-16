@@ -3,11 +3,11 @@
   "rulesVersion": "coalition-1",
   "rulesSha256": "b5755555d635a75276f117d882ccaf6e1b53eb9d483e11ed640b2b58f38df12a",
   "forecastSha256": "a40446fe636d5b4a1595d093aca8909456fb0e0fb63c313123b71ff9b29f1735",
-  "authorSha256": "f78ec42170db109e606d0cd11c4f1a56c89d573118c561e7448a7ddf973bcd68",
+  "authorSha256": "10d0cf5c0b55ce38f200e138cfd22d7fcf3856561b92c422bcaff63500f2b298",
   "bookSha256": "309b67df150aa1cf9e5bb770638afdb4f9cb40e0b9a8a3488319d1c8c12e93fc",
   "toolsSha256": "34bfefacf44df312dbb9b63f0422a3028dd9cb4adcd615f94432677855fb859a",
   "mappingSha256": "69217fadf8a3fdec30b98198f1290c80ba634e6503fef63dadc0d4266ed02646",
-  "sourceIndexSha256": "5981f2189ae52f7bd54fab82739d2c18135998422fcd0bc8b7474a9ee8ece4a9",
+  "sourceIndexSha256": "c386bf7190c43ccc76063a37cb4f9624c6729daee2f6cd8fc81c321e69ea68a7",
   "book": [
     {
       "index": 0,
@@ -3271,7 +3271,7 @@
     {
       "id": "book",
       "title": "Make room forthe bigger questions.",
-      "text": "03 / Read the guideMake room forthe bigger questions. Explore Peter’s original chapters, from the capability frontier to the choices that remain ours."
+      "text": "03 / Read the guideMake room forthe bigger questions. Explore Peter’s original chapters, from the capability frontier to the choices that remain ours. Prefer to read on a Kindle? The book is out now ↗"
     },
     {
       "id": "scenario-lab",
@@ -3326,7 +3326,7 @@
     {
       "id": "author",
       "title": "Peter Xing",
-      "text": "About the authorPeter XingFuturist, keynote speaker and technologist.About Peter ↗Biography & appearances The Hitchhiker’s GuideTo The SingularityForecasts are estimates. Sources are a curated record.The future is still a question worth asking.AI 2027 / AI 2040 companion timeline ↗Reported sources and authored forecasts remain separate."
+      "text": "About the authorPeter XingFuturist, keynote speaker and technologist.About Peter ↗Biography & appearances The Hitchhiker’s GuideTo The SingularityForecasts are estimates. Sources are a curated record.The future is still a question worth asking.The book is out now on Kindle ↗AI 2027 / AI 2040 companion timeline ↗Reported sources and authored forecasts remain separate."
     },
     {
       "id": "navigation",
@@ -3337,7 +3337,7 @@
     {
       "id": "hero",
       "title": "Original opening and observatory",
-      "text": "A field guide by Peter Xing The future isstill unwritten. A journey through artificial general intelligence, superintelligence, and the human choices in between. Explore the timeline ↗ What’s reported. What’s forecast.A clearer view of the difference. The human at the horizon An original illustration of a human profile meeting a network of machine connections, above an energy-grid horizon. This is conceptual artwork, not a photograph of a reported event. FIG. 01 Human ambition. Machine intelligence. An open horizon.",
+      "text": "A field guide by Peter Xing The future isstill unwritten. A journey through artificial general intelligence, superintelligence, and the human choices in between. Explore the timeline ↗ Buy the book on Kindle ↗ What’s reported. What’s forecast.A clearer view of the difference. The human at the horizon An original illustration of a human profile meeting a network of machine connections, above an energy-grid horizon. This is conceptual artwork, not a photograph of a reported event. FIG. 01 Human ambition. Machine intelligence. An open horizon.",
       "sourceHref": "/"
     },
     {
@@ -3355,7 +3355,7 @@
     {
       "id": "footer",
       "title": "Original footer and model-input disclaimers",
-      "text": "About the authorPeter XingFuturist, keynote speaker and technologist.About Peter ↗Biography & appearances The Hitchhiker’s GuideTo The SingularityForecasts are estimates. Sources are a curated record.The future is still a question worth asking.AI 2027 / AI 2040 companion timeline ↗Reported sources and authored forecasts remain separate.",
+      "text": "About the authorPeter XingFuturist, keynote speaker and technologist.About Peter ↗Biography & appearances The Hitchhiker’s GuideTo The SingularityForecasts are estimates. Sources are a curated record.The future is still a question worth asking.The book is out now on Kindle ↗AI 2027 / AI 2040 companion timeline ↗Reported sources and authored forecasts remain separate.",
       "sourceHref": "/"
     }
   ],
