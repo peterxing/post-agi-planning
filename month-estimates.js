@@ -19,13 +19,24 @@
 //     month field still carries early/mid/late-year information; the band states how much
 //     of that information to trust.
 //
-//  4. THE SEVEN POST-SUPERINTELLIGENCE HORIZON ITEMS CARRY NO MONTH, EVER. They are
-//     deliberately undated. Assigning a month to the Transcension or ruliad horizon would
-//     be fabrication. The UI says so explicitly rather than rendering a blank.
+//  4. THE SEVEN POST-SUPERINTELLIGENCE HORIZON ITEMS CARRY A CONDITIONAL BEST-GUESS YEAR
+//     (the owner's instruction of 22 November 2026; until then they were deliberately
+//     undated). The date answers "when, if aligned superintelligence and every listed
+//     prerequisite arrive first", never "when, unconditionally". It is a year-level estimate
+//     with a band of several years (horizonBandForYear), it must fall after the ungoverned
+//     superintelligence anchor, and its basis states the pace evidence and the assumption.
+//     HORIZON_ESTIMATES below is its canonical table.
 //
 //  5. MONTHS NEVER MOVE `prob`. A pace finding that genuinely warrants a probability change
 //     goes through the existing anti-churn reassessment with revisedAt + changeNote,
 //     separately and visibly.
+//
+//  6. A DATE MAY LEAVE THE YEAR A FORECAST IS FILED UNDER. Its id (`<year>-<index>`) is the
+//     binding key for evidence, references, the game and the Daily's scorecard, so a forecast
+//     whose best guess moves to another year keeps its id and records the new year as `y`
+//     here and `mYear` in predictions.json; the band then follows the new year. Forecasts
+//     whose wording names a year ("by 2030", "through 2026") and the simulator anchors never
+//     leave their year. A date never moves into a month that has already passed.
 
 /*
  * Band schedule. Distance is measured in whole years from the forecast's own base year.
@@ -52,6 +63,16 @@ function precisionForBand(band) {
 }
 
 /*
+ * Horizon band schedule, in months: at least three years either side, and a year more for
+ * every four years of distance from the base year (2035: ±3 years, 2040: ±4, 2050: ±6,
+ * 2060: ±9). Conditional, post-superintelligence dates deserve wider bands than the dated
+ * timeline, and the band still only widens with distance.
+ */
+function horizonBandForYear(year) {
+  return 12 * Math.max(3, Math.round((Number(year) - BASE_YEAR) / 4));
+}
+
+/*
  * The estimates. Keyed by the same `<year>-<index>` prediction id used by the evidence
  * ledger, so a drift between this table and predictions.json is a hard validation failure
  * rather than a silent mismatch. `m` is 1-12. `basis` is the pace signal, stated plainly.
@@ -69,7 +90,7 @@ const MONTH_ESTIMATES = {
   '2026-8': { m: 12, basis: 'This is a through-year negative: it can only resolve when the annual operator disclosure window closes at year end, so no earlier month is meaningful.' },
 
   // ---- 2027 · band +/-3 · displayed as a quarter -----------------------------------
-  '2027-0': { m: 6, basis: 'Paid-agent run-rates surface in mid-year lab revenue disclosures and Q2 cloud earnings, which is the first point a monthly figure can be evidenced rather than projected.' },
+  '2027-0': { m: 3, basis: "Anthropic's amended IPO filing put its run-rate revenue at about $81 billion at the end of October 2026, up $10 billion in a single month. At that pace, fourth-quarter 2026 results and filings, published around March 2027, are the first point that can show paid agent work above $10 billion a month across the leading labs." },
   '2027-1': { m: 9, basis: 'The share of code written end-to-end by AI is measured by annual developer-ecosystem surveys and repository telemetry, both published in the second half.' },
   '2027-2': { m: 6, basis: 'Tracks the frontier release cadence of roughly two to three major model generations per year; the mid-year generation is the one that would show acceleration without full automation.' },
   '2027-3': { m: 9, basis: 'Operational disruption is forced through enterprise budget and workforce planning cycles, which conclude in Q3 for the following year.' },
@@ -175,7 +196,7 @@ const MONTH_ESTIMATES = {
   '2039-1': { m: 8, basis: 'Independent safety cases publish on annual external-review cycles concluding in Q3.' },
   '2039-2': { m: 9, basis: 'Delegating final authority requires statutory or charter change adopted on annual legislative cycles.' },
   '2039-3': { m: 4, basis: 'Transfer levels are set in annual budgets and commence at fiscal-year boundaries.' },
-  '2039-4': { m: 6, basis: 'The milestone requires a 90-day continuous run, so disclosure trails the enabling launch by at least two quarters; launch cadence and radiator qualification set the pace, not compute supply.' },
+  '2039-4': { y: 2030, m: 9, basis: 'SpaceX plans to launch its first Starmind AI1 orbital data-centre satellites, each designed to sustain about 120 kW of compute with liquid radiators, in the fourth quarter of 2027 and to scale up in 2028, and Google flew a four-TPU prototype in October 2026. Allowing for launch slips, a 90-day continuous run and disclosure of power, radiators and a named external workload, the first 1 MW platform is most likely in the second half of 2030.' },
   '2039-5': { m: 11, basis: 'Cap-revision talks open at year-end summit rounds.' },
 
   // ---- 2040 · band +/-16 · displayed as a year -------------------------------------
@@ -216,11 +237,30 @@ const PREREQUISITES = [
   { after: '2036-2', before: '2035-2', why: 'employment falling below half follows an 85% AI-and-robot labour share' },
 ];
 
+/*
+ * Conditional best-guess dates for the post-superintelligence horizon, keyed by horizon id.
+ * `y` is the year, `m` the month the year-level window is centred on (mid-year), and
+ * `basis` the pace evidence plus the assumption that aligned superintelligence and every
+ * listed prerequisite arrive first. predictions.json carries the same values as
+ * mYear, m, mBand (horizonBandForYear), mPrecision and mBasis, and must match exactly.
+ */
+const HORIZON_ESTIMATES = {
+  'implantable-neural-symbiosis': { y: 2035, m: 6, basis: 'In 2026 implanted BCIs are still in early-feasibility safety trials, with single-participant home-use records and no pivotal trial or approval. Pivotal trials and approval for chronic home use take years more, and bidirectional sensory restoration follows communication; aligned superintelligence after 2028–2030 can speed materials and decoding but not years of clinical follow-up, so if every prerequisite is met the best guess is the mid-2030s.' },
+  'non-invasive-neural-symbiosis': { y: 2040, m: 6, basis: 'Genuinely non-invasive interfaces remain far below implanted bandwidth in 2026, with laboratory demonstrations rather than reproduced home use. They need better external sensing (wearable MEG, ultrasound or optical) and multi-site validation, so even with aligned superintelligence speeding sensing and decoding, the conditional best guess sits about five years after the implanted path, around 2040.' },
+  'whole-brain-emulation-and-uploading': { y: 2050, m: 6, basis: 'The largest synapse-resolution maps in 2026 cover a fly brain and a cubic millimetre of mouse cortex, and no functional emulation of a whole brain exists; a survey of 312 neuroscientists published in 2025 put human whole-brain emulation no earlier than 2125 at human research pace. If aligned superintelligence speeds scanning, preservation and modelling research several-fold from the 2030s, the conditional best guess is around 2050, with identity continuity still unresolved.' },
+  'orbital-compute-to-proto-dyson': { y: 2046, m: 6, basis: 'SpaceX plans its first orbital data-centre satellites for late 2027 and this timeline now expects the first 1 MW orbital platform around 2030, but a self-growing network also needs autonomous off-world mining, refining and manufacturing, which in 2026 remain at the experiment stage. If aligned superintelligence and those industries mature, growth that uses a measured share of off-world material is a conditional best guess for the mid-2040s.' },
+  'kardashev-energy-scaling': { y: 2050, m: 6, basis: "World energy supply grows by about 2% a year in 2026, so a tenfold rise would take more than a century at today's pace. If aligned superintelligence brings the explosive growth that later forecasts on this timeline describe, and power, storage and heat rejection scale with it, the first sustained order-of-magnitude rise in measured energy use is a conditional best guess for around 2050; Type I and Type II remain long-horizon reference points." },
+  'transcension-hypothesis': { y: 2060, m: 6, basis: 'This is a speculative hypothesis with no empirical confirmation, so its date is the least certain on the site. It needs superintelligence first and then a deliberate choice of density over expansion once outward infrastructure is possible, so the conditional best guess sits after the outward branch of the mid-2040s, around 2060, with about nine years either side.' },
+  'ruliad-testable-physics': { y: 2040, m: 6, basis: 'Six years after the Wolfram Physics Project began, the ruliad has produced no accepted quantitative prediction that differs from established physics. If aligned superintelligence speeds up theoretical physics the way this timeline expects science to accelerate in the late 2030s, a discriminating, testable result is a conditional best guess for around 2040, if the framework yields one at all.' },
+};
+
 module.exports = {
   BASE_YEAR,
   BASE_BAND,
   MONTH_ESTIMATES,
+  HORIZON_ESTIMATES,
   PREREQUISITES,
   bandForYear,
+  horizonBandForYear,
   precisionForBand,
 };

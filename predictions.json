@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-11T03:55:42.249Z",
-  "basis": "The 11 Nov 2026 reassessment, made at the author's request, responds to the AI Futures Project's Q3.5 timelines update (Eli Lifland, Brendan Halstead, Daniel Kokotajlo, Romeo Dean, Thomas Larsen and Lukas Finnveden, 10 November 2026: \"Looks Like the Intelligence Explosion Will Happen in 2027 After All\") and the METR assessment behind it (5 November 2026). After high-access work at Anthropic from 12 August to 29 October, METR judges that Anthropic is likely improving its models on well-specified tasks at about twice its March 2024–October 2025 rate (it would not be surprised by 1.3x or 3x) and guesses that perhaps about 80% of the current acceleration is due to AI, while noting that Anthropic redacted most of the evidence it found most informative. On that basis the AI 2027 and AI 2040 authors now forecast a superhuman AI researcher most likely in 2027 and give a 35–65% chance of top-expert-dominating AI before 2028, absent a substantial deliberate slowdown, and they call for an industry-wide pause. Three forecasts move up: full automation of frontier AI R&D by 2030 absent a sustained slowdown (50 to 80), superintelligence and recursive self-improvement on the ungoverned 2028–2030 branch (42 to 50, with its best-guess month brought forward from September to May 2028, a month after the middle of the authors' medians for top-expert-dominating AI and the earliest month whose window stays inside the author's 2028–2030 window, which moves peterxing.com's countdown to the singularity), and a roughly tenfold research speed-up on the unpaused branch (62 to 70); the 2030 framing now notes that the AI 2040 authors expect that automation earlier than their own default path. Deliberately unchanged: incomplete automation with materially faster model research by September 2027 stays at 58, because METR now shows the speed-up it needs while the authors' 2027 medians make full automation inside its window more likely, and the two roughly cancel; the AI 2040 default branch's roughly one-year step from automated coding to top-expert AI stays at 45, because the authors split between a faster takeoff and a wider gap from more uneven capabilities; the author's own end-of-2026 human-level AGI call stays at 55%, his call to make, although the authors' top-expert medians run from September 2027 to September 2028; and the economy-wide labour and deployment forecasts hold, because the update measures AI research at one lab, not its diffusion. Apart from that one month estimate, there are no wording, date, branch, addition or retirement changes, so every evidence binding keyed on forecast text stays intact; the three revised records' reference and game bindings were re-reviewed and re-pinned. X discussion stays withheld under its named, reviewed state.",
+  "updated": "2026-11-21T20:49:13.992Z",
+  "basis": "The 22 Nov 2026 date review, made at the author's request, checked every forecast's best-guess date against verified reporting up to 21 November 2026 and gave the seven post-superintelligence horizons conditional dates. Two dates move. Paid AI-agent work of $10 billion a month comes forward from June to March 2027, because Anthropic's amended IPO filing (10 November) put its run-rate revenue at about $81 billion at the end of October, up $10 billion in a month. The first sustained 1 MW orbital-compute platform comes forward from mid-2039 to the second half of 2030, because SpaceX now targets the fourth quarter of 2027 for its first Starmind AI1 orbital data-centre satellites, each designed to sustain about 120 kW of compute, and scale in 2028 (Nvidia and SpaceX, 24–25 August 2026); it keeps its id and its 20% odds. One forecast has already come true ahead of its date: datacentre power became a US national priority when the President's Ratepayer Protection Pledge, announced in his State of the Union address, was signed by the leading AI companies at the White House in March 2026, so the Daily's scorecard records it as right early instead of moving its date into the past. Every other date still fits the evidence; for example, Amazon, Alphabet, Meta, Microsoft and SpaceX's capital spending of about $803–828 billion in 2026, against a US defence request of $1.5 trillion for 2027, keeps datacentre commitments overtaking the defence budget on its 2028 date, and JetBrains' mid-2026 survey, in which agents fully wrote about 47% of developers' code, keeps most production code written end to end by AI on its 2027 date. Forecasts whose wording names a year keep it, and the author's anchors (human-level AGI by the end of 2026, disruption across every industry in 2027, and superintelligence on the ungoverned 2028–2030 branch, which still sets the countdown to May 2028) are unchanged. The horizons are now dated on the assumption that aligned superintelligence and every listed prerequisite arrive first: implantable neural symbiosis around 2035, genuinely non-invasive interfaces and testable ruliad physics around 2040, a proto-Dyson orbital-compute trajectory around 2046, whole-brain emulation and the first order-of-magnitude rise in civilizational energy use around 2050, and an inward transcension branch around 2060, each with three to nine years either side. Probabilities, wording, branches and evidence bindings are unchanged; the changed records' reference and game bindings were re-reviewed and re-pinned. X discussion stays withheld under its named, reviewed state.",
   "domains": {
     "individual": "Individual",
     "social": "Social",
@@ -148,10 +148,12 @@
           "d": "economic",
           "high": true,
           "prob": 72,
-          "m": 6,
+          "revisedAt": "2026-11-21T20:49:13.992Z",
+          "changeNote": "Moved from June to March 2027: Anthropic's amended IPO filing (10 November 2026) put its run-rate revenue at about $81 billion at the end of October, up $10 billion in a month, so the first results that can show $10 billion a month of paid agent work arrive in early 2027.",
+          "m": 3,
           "mBand": 3,
           "mPrecision": "quarter",
-          "mBasis": "Paid-agent run-rates surface in mid-year lab revenue disclosures and Q2 cloud earnings, which is the first point a monthly figure can be evidenced rather than projected."
+          "mBasis": "Anthropic's amended IPO filing put its run-rate revenue at about $81 billion at the end of October 2026, up $10 billion in a single month. At that pace, fourth-quarter 2026 results and filings, published around March 2027, are the first point that can show paid agent work above $10 billion a month across the leading labs."
         },
         {
           "t": "Most production software is written end-to-end by AI, with humans specifying goals and reviewing exceptions",
@@ -1360,10 +1362,13 @@
           "d": "technology",
           "high": false,
           "prob": 20,
-          "m": 6,
-          "mBand": 15,
-          "mPrecision": "year",
-          "mBasis": "The milestone requires a 90-day continuous run, so disclosure trails the enabling launch by at least two quarters; launch cadence and radiator qualification set the pace, not compute supply."
+          "revisedAt": "2026-11-21T20:49:13.992Z",
+          "changeNote": "Moved from mid-2039 to the second half of 2030: SpaceX now plans to launch its first Starmind AI1 orbital data-centre satellites, each designed to sustain about 120 kW of compute, in the fourth quarter of 2027 and to scale up in 2028 (Nvidia and SpaceX, 24–25 August 2026), which brings a sustained 1 MW platform about nine years forward.",
+          "mYear": 2030,
+          "m": 9,
+          "mBand": 6,
+          "mPrecision": "half",
+          "mBasis": "SpaceX plans to launch its first Starmind AI1 orbital data-centre satellites, each designed to sustain about 120 kW of compute with liquid radiators, in the fourth quarter of 2027 and to scale up in 2028, and Google flew a four-TPU prototype in October 2026. Allowing for launch slips, a 90-day continuous run and disclosure of power, radiators and a named external workload, the first 1 MW platform is most likely in the second half of 2030."
         },
         {
           "t": "International negotiations begin to loosen AI, compute and robot caps ahead of a controlled handoff",
@@ -1467,7 +1472,7 @@
   ],
   "postSuperintelligence": {
     "title": "Post-superintelligence horizon",
-    "summary": "Undated, dependency-gated possibilities rather than calendar forecasts. conditionalProb is conditional on aligned superintelligence and every listed prerequisite, not a probability by 2040; mutually exclusive outward-expansion and inward-transcension branches can coexist here without being forced into the dated timeline.",
+    "summary": "Dependency-gated possibilities beyond the dated timeline. Each carries a conditional best-guess date: when it could arrive if aligned superintelligence and every listed prerequisite arrive first, with a window of several years either side. conditionalProb is conditional on aligned superintelligence and every listed prerequisite, not a probability by 2040; mutually exclusive outward-expansion and inward-transcension branches can coexist here without being forced into the dated timeline.",
     "items": [
       {
         "id": "implantable-neural-symbiosis",
@@ -1510,7 +1515,12 @@
             "neural",
             "prosthetic"
           ]
-        }
+        },
+        "mYear": 2035,
+        "m": 6,
+        "mBand": 36,
+        "mPrecision": "year",
+        "mBasis": "In 2026 implanted BCIs are still in early-feasibility safety trials, with single-participant home-use records and no pivotal trial or approval. Pivotal trials and approval for chronic home use take years more, and bidirectional sensory restoration follows communication; aligned superintelligence after 2028–2030 can speed materials and decoding but not years of clinical follow-up, so if every prerequisite is met the best guess is the mid-2030s."
       },
       {
         "id": "non-invasive-neural-symbiosis",
@@ -1553,7 +1563,12 @@
             "neural",
             "interface"
           ]
-        }
+        },
+        "mYear": 2040,
+        "m": 6,
+        "mBand": 48,
+        "mPrecision": "year",
+        "mBasis": "Genuinely non-invasive interfaces remain far below implanted bandwidth in 2026, with laboratory demonstrations rather than reproduced home use. They need better external sensing (wearable MEG, ultrasound or optical) and multi-site validation, so even with aligned superintelligence speeding sensing and decoding, the conditional best guess sits about five years after the implanted path, around 2040."
       },
       {
         "id": "whole-brain-emulation-and-uploading",
@@ -1596,7 +1611,12 @@
             "simulation",
             "identity"
           ]
-        }
+        },
+        "mYear": 2050,
+        "m": 6,
+        "mBand": 72,
+        "mPrecision": "year",
+        "mBasis": "The largest synapse-resolution maps in 2026 cover a fly brain and a cubic millimetre of mouse cortex, and no functional emulation of a whole brain exists; a survey of 312 neuroscientists published in 2025 put human whole-brain emulation no earlier than 2125 at human research pace. If aligned superintelligence speeds scanning, preservation and modelling research several-fold from the 2030s, the conditional best guess is around 2050, with identity continuity still unresolved."
       },
       {
         "id": "orbital-compute-to-proto-dyson",
@@ -1639,7 +1659,12 @@
             "solar",
             "compute"
           ]
-        }
+        },
+        "mYear": 2046,
+        "m": 6,
+        "mBand": 60,
+        "mPrecision": "year",
+        "mBasis": "SpaceX plans its first orbital data-centre satellites for late 2027 and this timeline now expects the first 1 MW orbital platform around 2030, but a self-growing network also needs autonomous off-world mining, refining and manufacturing, which in 2026 remain at the experiment stage. If aligned superintelligence and those industries mature, growth that uses a measured share of off-world material is a conditional best guess for the mid-2040s."
       },
       {
         "id": "kardashev-energy-scaling",
@@ -1681,7 +1706,12 @@
             "power",
             "civilization"
           ]
-        }
+        },
+        "mYear": 2050,
+        "m": 6,
+        "mBand": 72,
+        "mPrecision": "year",
+        "mBasis": "World energy supply grows by about 2% a year in 2026, so a tenfold rise would take more than a century at today's pace. If aligned superintelligence brings the explosive growth that later forecasts on this timeline describe, and power, storage and heat rejection scale with it, the first sustained order-of-magnitude rise in measured energy use is a conditional best guess for around 2050; Type I and Type II remain long-horizon reference points."
       },
       {
         "id": "transcension-hypothesis",
@@ -1722,7 +1752,12 @@
             "compression",
             "inward"
           ]
-        }
+        },
+        "mYear": 2060,
+        "m": 6,
+        "mBand": 108,
+        "mPrecision": "year",
+        "mBasis": "This is a speculative hypothesis with no empirical confirmation, so its date is the least certain on the site. It needs superintelligence first and then a deliberate choice of density over expansion once outward infrastructure is possible, so the conditional best guess sits after the outward branch of the mid-2040s, around 2060, with about nine years either side."
       },
       {
         "id": "ruliad-testable-physics",
@@ -1763,7 +1798,12 @@
             "computation",
             "formalism"
           ]
-        }
+        },
+        "mYear": 2040,
+        "m": 6,
+        "mBand": 48,
+        "mPrecision": "year",
+        "mBasis": "Six years after the Wolfram Physics Project began, the ruliad has produced no accepted quantitative prediction that differs from established physics. If aligned superintelligence speeds up theoretical physics the way this timeline expects science to accelerate in the late 2030s, a discriminating, testable result is a conditional best guess for around 2040, if the framework yields one at all."
       }
     ]
   }

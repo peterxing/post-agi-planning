@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "reviewedBy": "Game adaptation under user-approved scope",
-  "reviewedAt": "2026-11-11T03:55:42.249Z",
-  "source": "Explicit 103-record semantic reconciliation against the implemented stations and decisions; imperative unimplemented proposal actions removed. Original record hashes retained. Re-reviewed 2026-10-05 for the owner-approved October 2026 update: seven changed records (probability and revision-note changes only; every mission, choice and chapter binding is probability-independent and still matches) and one dated note added to Chapter 07 (no chapter added, removed or retitled; chapter-to-mission bindings unchanged). Re-reviewed 2026-11-01 for the owner's correction to his family history (his father taught English and drove taxis and then Uber; his parents washed dishes and worked in a travel agency; tax advisory was his own): first-person wording changed in Chapters 01, 02, 03 and 07 and in the Chapter 01 summary card only; no forecast record, mission, choice, chapter or chapter-to-mission binding changed. Re-reviewed 2026-11-11 for the owner-requested November 2026 reassessment: three changed records (2028-5, 2030-0 and 2031-0; probability and revision-note changes only; every mission, choice and chapter binding is probability-independent and still matches) and a reworded 2030 year summary, which no game binding uses; no chapter, mission, choice or chapter-to-mission binding changed. Re-reviewed again on 2026-11-11 when 2028-5's best-guess month moved from September to May 2028 (month, month-basis and revision-note changes only; the mission, choices and chapter bindings are timing-independent and still match).",
+  "reviewedAt": "2026-11-21T20:49:13.992Z",
+  "source": "Explicit 103-record semantic reconciliation against the implemented stations and decisions; imperative unimplemented proposal actions removed. Original record hashes retained. Re-reviewed 2026-10-05 for the owner-approved October 2026 update: seven changed records (probability and revision-note changes only; every mission, choice and chapter binding is probability-independent and still matches) and one dated note added to Chapter 07 (no chapter added, removed or retitled; chapter-to-mission bindings unchanged). Re-reviewed 2026-11-01 for the owner's correction to his family history (his father taught English and drove taxis and then Uber; his parents washed dishes and worked in a travel agency; tax advisory was his own): first-person wording changed in Chapters 01, 02, 03 and 07 and in the Chapter 01 summary card only; no forecast record, mission, choice, chapter or chapter-to-mission binding changed. Re-reviewed 2026-11-11 for the owner-requested November 2026 reassessment: three changed records (2028-5, 2030-0 and 2031-0; probability and revision-note changes only; every mission, choice and chapter binding is probability-independent and still matches) and a reworded 2030 year summary, which no game binding uses; no chapter, mission, choice or chapter-to-mission binding changed. Re-reviewed again on 2026-11-11 when 2028-5's best-guess month moved from September to May 2028 (month, month-basis and revision-note changes only; the mission, choices and chapter bindings are timing-independent and still match). Re-reviewed 2026-11-22 for the owner-requested date review: nine changed records (2027-0's best-guess month moved from June to March 2027; 2039-4's best guess moved to the second half of 2030 with a new mYear field; the seven horizon items gained conditional best-guess dates), all date, date-basis and revision-note changes only; every mission, choice and chapter binding is timing-independent and still matches.",
   "recordHashAlgorithm": "SHA-256 of JSON.stringify(the complete authored forecast record), distinct from the whole-forecast version.",
   "bookSha256": "309b67df150aa1cf9e5bb770638afdb4f9cb40e0b9a8a3488319d1c8c12e93fc",
   "toolsSha256": "34bfefacf44df312dbb9b63f0422a3028dd9cb4adcd615f94432677855fb859a",
@@ -228,7 +228,7 @@
     },
     {
       "forecastId": "2027-0",
-      "recordSha256": "94b2e6c24edc2a4663f6ecd0cba7a545bcd123900dea54e9629741039f5e8e24",
+      "recordSha256": "965577cc2406312845259777110516e3e22ce9b4340f00c29d219f30474a7949",
       "mission": "M06",
       "region": "work",
       "task": "routing",
@@ -2252,7 +2252,7 @@
     },
     {
       "forecastId": "2039-4",
-      "recordSha256": "3c30609972477126b772a43b6025749d003c0e30311d27821ae90abbd3f12132",
+      "recordSha256": "2f901cd39c289cac4165c3ed410774b13b92f24540653e33e8b304d8ba724c97",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -2385,7 +2385,7 @@
     },
     {
       "forecastId": "horizon-implantable-neural-symbiosis",
-      "recordSha256": "b81c7e1ae686efea0e8485b602429b21fa10b8ceb0d67ead2a7ca31dcb1fe708",
+      "recordSha256": "e785ab465519483298ef1a2eda81f5f5fd9662dc472237dd5d9c82ccc5f26832",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -2411,7 +2411,7 @@
     },
     {
       "forecastId": "horizon-non-invasive-neural-symbiosis",
-      "recordSha256": "577b366aac979e3d545aca125f44656f50df1298bc29d7f04a0bb5eda1bc4218",
+      "recordSha256": "575b02d4c354089560e8a2d9c06c71c062131d7800ab10a5bc19a9d5ac732c4c",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -2436,7 +2436,7 @@
     },
     {
       "forecastId": "horizon-whole-brain-emulation-and-uploading",
-      "recordSha256": "8356c0748a5a658b4607766dad33e964fa6eb677dea52e126dd14fac66e71e24",
+      "recordSha256": "4bdc4a939bf18cb103e3a3fc278f1b6022c797764ddeeb4dfbb0d18d7fccc6a2",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -2462,7 +2462,7 @@
     },
     {
       "forecastId": "horizon-orbital-compute-to-proto-dyson",
-      "recordSha256": "2de044e2b939503f499fadfbfe9c3e4c1b52b9c0b290b440227a91071a1b89c7",
+      "recordSha256": "0aac8418bec5d6d8afd99d92f8f685a02d15ea5fa2cbe1ca3e7c94ac0cfcbce4",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -2488,7 +2488,7 @@
     },
     {
       "forecastId": "horizon-kardashev-energy-scaling",
-      "recordSha256": "07415c2c821ec2aee85bf51e60813246d03505d1d018679b05545d1e81045725",
+      "recordSha256": "b5b8ad13fda89fa25654c80d86f916bb0cb483b043408468cd57d6298370a74f",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -2515,7 +2515,7 @@
     },
     {
       "forecastId": "horizon-transcension-hypothesis",
-      "recordSha256": "89bf1dcc67a302e919be95b240ee24bedc2f154d34728d5b511a2ea991be76eb",
+      "recordSha256": "2ce71333d510fdb5445dc6ff99bf4f172053fef3a0e851a4ed061b9797083ff2",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -2540,7 +2540,7 @@
     },
     {
       "forecastId": "horizon-ruliad-testable-physics",
-      "recordSha256": "3a0f3dd7a8bcbf163fea3c62a7b1d0557a1e8ea7403d9bf7911ada80ce94ce35",
+      "recordSha256": "2f22f774b23c46227d2decc083f304388c03e6bd5a6baf17b3d70df4671285b3",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",

@@ -1,7 +1,7 @@
 # REVISE-PREDICTIONS.md — daily evolution of the REHOBOAM timeline
 
 `predictions.json` (in `C:\Users\peterxing\pap-deploy`, mirrored to `pap-site` and the session
-`files/`) is the **single source of truth** for the dated timeline and undated
+`files/`) is the **single source of truth** for the dated timeline and the conditionally dated
 post-superintelligence horizon shown on the Post-AGI Planning site.
 Both `index.html` (display) and `refresh-signals.js` (post matching) read it at runtime. The daily
 job REVISES it — **adds new predictions, updates existing ones, and removes outdated ones** — from
@@ -76,7 +76,7 @@ claims.
   ],
   "postSuperintelligence": {
     "title": "Post-superintelligence horizon",
-    "summary": "Undated, dependency-gated possibilities rather than calendar forecasts.",
+    "summary": "Dependency-gated possibilities beyond the dated timeline. Each carries a conditional best-guess date: ...",
     "items": [{
       "id": "stable-kebab-case-id",
       "t": "Concise conditional scenario",
@@ -100,19 +100,28 @@ If a newly-added year/prediction has no curated `match` terms, `refresh-signals.
 weak keywords from its `summary`/`headline`/event titles, so it can still match his posts — but
 **curating `phrases`/`strong`/`weak` gives far better matches**, so add them when you can.
 
-## Undated post-superintelligence horizon
+## Conditionally dated post-superintelligence horizon
 
 The dated forecast stops at 2040. Developments that require aligned superintelligence plus several
 unvalidated prerequisite technologies belong in `postSuperintelligence`, never in a year beyond
 2040. `conditionalProb` is the item's plausibility **conditional on aligned superintelligence and
 every listed dependency**. It is not a probability by 2040, and the site must say so.
 
+Since 22 November 2026 (the owner's instruction: "allocate dates to undated forecasts") every
+horizon item also carries a **conditional best-guess date**: `mYear`, `m` (mid-year), `mBand`
+(`horizonBandForYear`, at least ±3 years and wider with distance), `mPrecision` and `mBasis`, all
+matching `HORIZON_ESTIMATES` in `month-estimates.js`. The date answers "when, if aligned
+superintelligence and every listed prerequisite arrive first" — never "when, unconditionally" — so
+it must fall after the ungoverned superintelligence anchor, its basis must state both the pace
+evidence and that assumption, and the site must present it as conditional. Move it only when the
+evidence for a prerequisite or the anchor changes materially, never for daily novelty.
+
 Every item follows an evidence ladder:
 
 1. **Observed precursor** — a real, accurately described result, registration, launch or measurement.
 2. **Demonstrated subsystem** — a reproducible component result with disclosed limitations.
 3. **Scalable system** — validated integration, economics, safety and deployment at useful scale.
-4. **Conditional ASI-enabled outcome** — the undated possibility, reached only if the prior gates hold.
+4. **Conditional ASI-enabled outcome** — the conditionally dated possibility, reached only if the prior gates hold.
 
 Dependencies and indicators must make those stages auditable. A company announcement can be an
 indicator, but cannot substitute for a clinical result, deployment, measured engineering result or
@@ -292,9 +301,10 @@ Rules that make this reach rather than dilution:
    samples and guard rejections. **Never weaken a freshness or facet guard to increase the count**:
    fix the data, or accept the uncited record. An unsupported claim is published as **uncited** with
    its reason stated — that is a correct outcome, not a gap to be filled. Nothing self-approves.
-12. **Keep the horizon dependency-gated and undated.** Do not add years after 2040. Every horizon
-   item needs a stable ID, epistemic label, conditional plausibility, 2-4 dependencies, 2-4
-   indicators, a caveat and a curated topic-term match definition. Run the same unique-source-first
+12. **Keep the horizon dependency-gated and conditionally dated.** Do not add years after 2040 to
+   the dated timeline. Every horizon item needs a stable ID, epistemic label, conditional
+   plausibility, 2-4 dependencies, 2-4 indicators, a caveat, a curated topic-term match definition
+   and a conditional best-guess date (see above). Run the same unique-source-first
    allocation across dated and horizon items; horizon keys are `horizon-STABLE-ID`.
 13. **Preserve the five probability-simulator anchors.** Exactly one dated event must retain each
    stable `simAnchor`: `agi` in 2026, `ungoverned` in 2028, `managed` in 2029, `default` in 2030,

@@ -7,7 +7,7 @@ if (require.main === module) require('./pipeline-lock').guard('validate');
 const fs = require('fs');
 const path = require('path');
 const { validateFamilyCoverage } = require('./evidence-families');
-const { MONTH_ESTIMATES, PREREQUISITES, bandForYear, precisionForBand } = require('./month-estimates');
+const { MONTH_ESTIMATES, HORIZON_ESTIMATES, PREREQUISITES, bandForYear, horizonBandForYear, precisionForBand } = require('./month-estimates');
 const FILE = process.argv[2] || path.join(__dirname, 'predictions.json');
 const DOMAINS = ['individual', 'social', 'technology', 'economic', 'geopolitical', 'governance'];
 const EPISTEMIC_LABELS = new Set(['conditional', 'speculative']);
@@ -22,6 +22,7 @@ const SIMULATOR_ANCHORS = new Map([
 const problems = [];
 const eventRows = [];
 const monthRows = new Map();
+const horizonRows = new Map();
 let d;
 try { d = JSON.parse(fs.readFileSync(FILE, 'utf8').replace(/^\uFEFF/, '')); }
 catch (e) { console.log('FAIL: not valid JSON — ' + e.message); process.exit(1); }
@@ -71,15 +72,29 @@ for (const y of d.years) {
       }
     }
     // Additive month estimate. It never replaces or edits `t`, which is the sticky binding
-    // key every evidence approval is keyed on, and it may never move `prob`.
+    // key every evidence approval is keyed on, and it may never move `prob`. `mYear` moves the
+    // best guess out of the year the forecast is filed under (its id stays the same); the band
+    // then follows the year the best guess sits in.
     if (e) {
       const id = `${y.year}-${i}`;
-      const expectedBand = bandForYear(y.year);
+      let effectiveYear = y.year;
+      if (e.mYear != null) {
+        if (!Number.isInteger(e.mYear) || e.mYear < 2026 || e.mYear > 2040) {
+          problems.push(tag + ': event "' + e.t + '" mYear must be an integer year within 2026–2040');
+        } else if (e.mYear === y.year) {
+          problems.push(tag + ': event "' + e.t + '" mYear repeats the year it is filed under; drop it');
+        } else {
+          effectiveYear = e.mYear;
+        }
+        if (e.simAnchor != null) problems.push(tag + ': simAnchor "' + e.simAnchor + '" must keep its date in its own year (no mYear)');
+        if (/\b20\d{2}\b/.test(String(e.t || ''))) problems.push(tag + ': event "' + e.t + '" names a year in its wording, so its date cannot leave that year (no mYear)');
+      }
+      const expectedBand = bandForYear(effectiveYear);
       if (!Number.isInteger(e.m) || e.m < 1 || e.m > 12) {
         problems.push(tag + ': event "' + e.t + '" needs an integer month estimate m in 1–12');
       }
       if (e.mBand !== expectedBand) {
-        problems.push(tag + ': event "' + e.t + '" mBand must be ' + expectedBand + ' for ' + y.year + ', not ' + e.mBand);
+        problems.push(tag + ': event "' + e.t + '" mBand must be ' + expectedBand + ' for ' + effectiveYear + ', not ' + e.mBand);
       }
       if (e.mPrecision !== precisionForBand(expectedBand)) {
         problems.push(tag + ': event "' + e.t + '" mPrecision must be ' + precisionForBand(expectedBand) + ' for a ±' + expectedBand + '-month band');
@@ -89,10 +104,10 @@ for (const y of d.years) {
       }
       const table = MONTH_ESTIMATES[id];
       if (!table) problems.push(tag + ': event ' + id + ' has no entry in month-estimates.js');
-      else if (table.m !== e.m || table.basis !== e.mBasis) {
+      else if (table.m !== e.m || table.basis !== e.mBasis || (table.y ?? null) !== (e.mYear ?? null)) {
         problems.push(tag + ': event ' + id + ' month data does not match month-estimates.js');
       }
-      monthRows.set(id, { year: y.year, month: e.m, band: e.mBand, text: e.t });
+      monthRows.set(id, { year: effectiveYear, month: e.m, band: e.mBand, text: e.t });
     }
     if (e && typeof e.t === 'string' && e.t.trim()) eventRows.push({ id: `${y.year}-${i}`, year: y.year, text: e.t.trim() });
   }
@@ -129,12 +144,12 @@ if (!horizon || typeof horizon !== 'object' || Array.isArray(horizon)) {
   if (!nonEmptyString(horizon.title)) problems.push('postSuperintelligence.title missing/empty');
   if (!nonEmptyString(horizon.summary)) problems.push('postSuperintelligence.summary missing/empty');
   const summary = String(horizon.summary || '').toLowerCase();
-  if (!/\bundated\b/.test(summary)
+  if (!/\bconditional best-guess date\b/.test(summary)
       || !/\bconditionalprob\b/.test(summary)
       || !/\baligned superintelligence\b/.test(summary)
       || !/\bnot a probability by 2040\b/.test(summary)
       || !/\bmutually exclusive\b/.test(summary)) {
-    problems.push('postSuperintelligence.summary must explain the undated conditionalProb meaning and mutually exclusive branches');
+    problems.push('postSuperintelligence.summary must explain the conditional best-guess date, the conditionalProb meaning and mutually exclusive branches');
   }
   if (!Array.isArray(horizon.items) || !horizon.items.length) {
     problems.push('postSuperintelligence.items missing/empty');
@@ -152,11 +167,25 @@ if (!horizon || typeof horizon !== 'object' || Array.isArray(horizon)) {
       else horizonIds.add(item.id);
       if (!nonEmptyString(item.t)) problems.push(`${tag}: t missing/empty`);
       if (/\b20(?:2[6-9]|3\d|40)\b/.test(String(item.t || ''))) problems.push(`${tag}: t must remain undated`);
-      // The seven horizon items are deliberately undated. Assigning a month to the
-      // Transcension or ruliad horizon would be fabrication, so the fields must be absent
-      // rather than blank — the UI states the absence as a deliberate epistemic choice.
-      for (const field of ['m', 'mBand', 'mPrecision', 'mBasis']) {
-        if (item[field] != null) problems.push(`${tag}: carries ${field}; horizon items must never be dated`);
+      // Horizon items carry a conditional best-guess date (the owner's instruction of 22 November
+      // 2026): a year-level estimate of when the item could arrive if aligned superintelligence and
+      // every listed prerequisite arrive first. The date lives in its own fields, never in `t`.
+      if (!Number.isInteger(item.mYear) || item.mYear < 2028 || item.mYear > 2100) {
+        problems.push(`${tag}: mYear must be the conditional best-guess year (an integer within 2028–2100)`);
+      } else {
+        const expectedBand = horizonBandForYear(item.mYear);
+        if (!Number.isInteger(item.m) || item.m < 1 || item.m > 12) problems.push(`${tag}: m must be an integer month in 1–12`);
+        if (item.mBand !== expectedBand) problems.push(`${tag}: mBand must be ${expectedBand} for ${item.mYear}, not ${item.mBand}`);
+        if (item.mPrecision !== precisionForBand(expectedBand)) problems.push(`${tag}: mPrecision must be ${precisionForBand(expectedBand)}`);
+        horizonRows.set(item.id, { year: item.mYear, month: item.m });
+      }
+      if (typeof item.mBasis !== 'string' || item.mBasis.trim().length < 40) {
+        problems.push(`${tag}: mBasis must state the pace evidence and the conditional assumption behind its date`);
+      }
+      const estimate = HORIZON_ESTIMATES[item.id];
+      if (!estimate) problems.push(`${tag}: ${item.id} has no entry in month-estimates.js HORIZON_ESTIMATES`);
+      else if (estimate.y !== item.mYear || estimate.m !== item.m || estimate.basis !== item.mBasis) {
+        problems.push(`${tag}: ${item.id} date does not match month-estimates.js HORIZON_ESTIMATES`);
       }
       if (!DOMAINS.includes(item.d)) problems.push(`${tag}: invalid domain d=${item.d}`);
       if (!EPISTEMIC_LABELS.has(item.epistemic)) problems.push(`${tag}: epistemic must be conditional or speculative`);
@@ -293,6 +322,23 @@ for (const edge of PREREQUISITES) {
     const a = monthRows.get(edge.after);
     const b = monthRows.get(edge.before);
     problems.push(`${edge.after} (${a.year}-${String(a.month).padStart(2, '0')}) is scheduled before its prerequisite ${edge.before} (${b.year}-${String(b.month).padStart(2, '0')}): ${edge.why}`);
+  }
+}
+/*
+ * Horizon dates are conditional on superintelligence, so none may fall before the ungoverned
+ * superintelligence anchor, and no orphan horizon estimate may exist.
+ */
+const ungovernedAnchor = d.years.flatMap(y => (y.events || []).map((e, i) => ({ e, id: `${y.year}-${i}` })))
+  .find(row => row.e && row.e.simAnchor === 'ungoverned');
+const anchorOrdinal = ungovernedAnchor ? monthOrdinal(ungovernedAnchor.id) : null;
+for (const [id, row] of horizonRows) {
+  if (anchorOrdinal != null && row.year * 12 + row.month <= anchorOrdinal) {
+    problems.push(`horizon-${id} (${row.year}-${String(row.month).padStart(2, '0')}) is dated before the ungoverned superintelligence anchor ${ungovernedAnchor.id}; horizon dates assume superintelligence arrives first`);
+  }
+}
+for (const id of Object.keys(HORIZON_ESTIMATES)) {
+  if (!(horizon && Array.isArray(horizon.items) && horizon.items.some(item => item && item.id === id))) {
+    problems.push(`month-estimates.js has a horizon estimate for ${id}, which is not a horizon item`);
   }
 }
 

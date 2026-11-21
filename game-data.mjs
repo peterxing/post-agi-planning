@@ -42,7 +42,7 @@ export function displayTime(value) {
 
 export function forecastRows(predictions) {
   need(Array.isArray(predictions?.years) && predictions.years.length > 0 && predictions.years.length <= 100,'Forecast year schema is invalid.');
-  need(Array.isArray(predictions.postSuperintelligence?.items),'The undated horizon is missing.');
+  need(Array.isArray(predictions.postSuperintelligence?.items),'The conditional horizon is missing.');
   const rows = predictions.years.flatMap(year => {
     need(Number.isInteger(year.year) && year.year >= 2000 && year.year <= 2200 && Array.isArray(year.events),'Forecast year is invalid.');
     return year.events.map((data,index) => ({id:`${year.year}-${index}`,data,year:year.year,kind:'dated',yearSummary:year.summary}));
@@ -284,15 +284,21 @@ export function trajectory(bundle,id) {
 }
 
 export function forecastTiming(row, tools) {
-  if(row.kind === 'horizon') return 'Deliberately undated; conditional on aligned superintelligence and every stated prerequisite.';
   const data = row.data, month = data.m;
+  const year = Number.isInteger(data.mYear) ? data.mYear : row.year;
+  if (row.kind === 'horizon') {
+    if (!Number.isInteger(year) || !Number.isFinite(data.mBand))
+      return 'Conditional on aligned superintelligence and every stated prerequisite; no timing estimate is recorded.';
+    const span = Math.max(1, Math.round(data.mBand / 12));
+    return `Around ${year} (${year - span}–${year + span}), conditional on aligned superintelligence and every stated prerequisite arriving first.`;
+  }
   if (!Number.isInteger(month) || month < 1 || month > 12 || !Number.isFinite(data.mBand))
     return 'Estimated timing unavailable; inspect the original forecast parameters.';
   const names = tools.MONTH_NAMES;
-  const main = data.mPrecision === 'month' && Array.isArray(names) ? `${names[month-1]} ${row.year}`
-    : data.mPrecision === 'quarter' ? `Q${Math.ceil(month/3)} ${row.year}`
-    : data.mPrecision === 'half' ? `H${month<=6?1:2} ${row.year}`
-    : `${month<=4?'Early':month<=8?'Mid':'Late'} ${row.year}`;
+  const main = data.mPrecision === 'month' && Array.isArray(names) ? `${names[month-1]} ${year}`
+    : data.mPrecision === 'quarter' ? `Q${Math.ceil(month/3)} ${year}`
+    : data.mPrecision === 'half' ? `H${month<=6?1:2} ${year}`
+    : `${month<=4?'Early':month<=8?'Mid':'Late'} ${year}`;
   return `${main}; author-estimated timing band +/- ${data.mBand} months (${data.mPrecision} precision).`;
 }
 

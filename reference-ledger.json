@@ -2397,7 +2397,7 @@
       "id": "2027-0",
       "sourceId": "ref-a06d967a4287",
       "predictionText": "Millions of AI-agent copies work continuously, generating at least $10B per month in paid digital labor",
-      "predictionSha256": "94b2e6c24edc2a4663f6ecd0cba7a545bcd123900dea54e9629741039f5e8e24",
+      "predictionSha256": "965577cc2406312845259777110516e3e22ce9b4340f00c29d219f30474a7949",
       "predictionTextSha256": "1456a017d6e92d7c4a0128aa23d00d0e8cec276538310111b0396ea60a22731c",
       "domain": "economic",
       "excerpt": "Agentforce ARR reached $800 million, up 169% year-over-year, and we’ve closed 29,000 deals, up 50% quarter-over-quarter.",
@@ -2413,7 +2413,7 @@
         "evidence": "Agentforce ARR reached $800 million, up 169% year-over-year, and we’ve closed 29,000 deals, up 50% quarter-over-quarter."
       },
       "reuseFamily": "salesforce-commercial-agent-work-deployment",
-      "reviewedAt": "2026-09-05T00:38:20.8351962Z",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
@@ -4108,7 +4108,7 @@
       "id": "2039-4",
       "sourceId": "ref-7a6cee9db61a",
       "predictionText": "At least one orbital-compute platform sustains 1 MW of disclosed electrical power with matched radiators and a named external workload for 90 days",
-      "predictionSha256": "3c30609972477126b772a43b6025749d003c0e30311d27821ae90abbd3f12132",
+      "predictionSha256": "2f901cd39c289cac4165c3ed410774b13b92f24540653e33e8b304d8ba724c97",
       "predictionTextSha256": "a668b95aef2f222f3948a7ae5abf96ee19b9d88784ee0d89c1876c6fa18bbce0",
       "domain": "technology",
       "excerpt": "No hard failures were attributable to TID up to the maximum tested dose of 15 krad(Si) on a single chip, indicating that Trillium TPUs are surprisingly radiation-hard for space applications.",
@@ -4124,7 +4124,7 @@
         "evidence": "No hard failures were attributable to TID up to the maximum tested dose of 15 krad(Si) on a single chip"
       },
       "reuseFamily": "orbital-ai-accelerator-radiation-feasibility",
-      "reviewedAt": "2026-09-05T00:33:34.768Z",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
@@ -4203,7 +4203,7 @@
       "id": "horizon-implantable-neural-symbiosis",
       "sourceId": "ref-b5286382df13",
       "predictionText": "Implantable neural interfaces could support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration",
-      "predictionSha256": "b81c7e1ae686efea0e8485b602429b21fa10b8ceb0d67ead2a7ca31dcb1fe708",
+      "predictionSha256": "e785ab465519483298ef1a2eda81f5f5fd9662dc472237dd5d9c82ccc5f26832",
       "predictionTextSha256": "6ca40361592646197692f32799219ddb32c47609439b16947088f0a1bfe8033f",
       "domain": "technology",
       "excerpt": "After almost 23 months, he had used it for more than 3,800 hours of in-person conversations, video calls, email, and text messaging.",
@@ -4220,14 +4220,14 @@
         "evidence": "After almost 23 months, he had used it for more than 3,800 hours of in-person conversations, video calls, email, and text messaging."
       },
       "reuseFamily": "implantable-neural-communication",
-      "reviewedAt": "2026-09-05",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
       "id": "horizon-kardashev-energy-scaling",
       "sourceId": "ref-37625c812bb6",
       "predictionText": "Civilizational energy use could climb by measurable orders of magnitude toward Kardashev-scale thresholds",
-      "predictionSha256": "07415c2c821ec2aee85bf51e60813246d03505d1d018679b05545d1e81045725",
+      "predictionSha256": "b5b8ad13fda89fa25654c80d86f916bb0cb483b043408468cd57d6298370a74f",
       "predictionTextSha256": "142f6648eecc9782c6535f31980ad7d621b7cfcab6044676c5cec4c4656a83d5",
       "domain": "technology",
       "excerpt": "Total energy supply (TES) rose 1.7%, with all major energy sources rising to all-time highs for the second consecutive year.",
@@ -4243,14 +4243,14 @@
         "evidence": "Total energy supply (TES) rose 1.7%, with all major energy sources rising to all-time highs for the second consecutive year."
       },
       "reuseFamily": "civilizational-energy-baseline",
-      "reviewedAt": "2026-09-05",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
       "id": "horizon-non-invasive-neural-symbiosis",
       "sourceId": "ref-47e27d029551",
       "predictionText": "Genuinely non-invasive neural interfaces could become a separate, lower-risk path to communication and augmentation",
-      "predictionSha256": "577b366aac979e3d545aca125f44656f50df1298bc29d7f04a0bb5eda1bc4218",
+      "predictionSha256": "575b02d4c354089560e8a2d9c06c71c062131d7800ab10a5bc19a9d5ac732c4c",
       "predictionTextSha256": "49b2e691d22ef115350817056d6955c438aa962da306521f2885c5a715093120",
       "domain": "technology",
       "excerpt": "Unlike other language decoding systems in development, this system does not require subjects to have surgical implants, making the process noninvasive.",
@@ -4261,14 +4261,14 @@
       "doesNotEstablish": "It needs a large laboratory scanner, extensive person-specific training and cooperation; it does not establish portable daily use, exact thought transcription, safe stimulation, cognitive augmentation or a lower overall clinical-risk profile.",
       "metric": null,
       "reuseFamily": "noninvasive-neural-communication",
-      "reviewedAt": "2026-09-05",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
       "id": "horizon-orbital-compute-to-proto-dyson",
       "sourceId": "ref-fdc33c23511b",
       "predictionText": "Orbital data centres could expand into self-growing solar-powered compute networks on a proto-Dyson trajectory",
-      "predictionSha256": "2de044e2b939503f499fadfbfe9c3e4c1b52b9c0b290b440227a91071a1b89c7",
+      "predictionSha256": "0aac8418bec5d6d8afd99d92f8f685a02d15ea5fa2cbe1ca3e7c94ac0cfcbce4",
       "predictionTextSha256": "4e12d5a07ee8ae685fd138342f805ab246fa0110615ba1d6bed3c009efca88d7",
       "domain": "technology",
       "excerpt": "MAPLE experiments continued for eight months after the initial demonstrations, and in this subsequent work, the team pushed MAPLE to its limits to expose and understand its potential weaknesses so that lessons learned could be applied to future design.",
@@ -4279,14 +4279,14 @@
       "doesNotEstablish": "A small orbital technology demonstrator is not utility-scale compute, economical commercial power, extraterrestrial manufacturing, self-repair or governed self-replication. The report's failures make this a mixed engineering reference, not an inevitable Dyson trajectory.",
       "metric": null,
       "reuseFamily": "orbital-power-infrastructure",
-      "reviewedAt": "2026-09-05",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
       "id": "horizon-ruliad-testable-physics",
       "sourceId": "ref-a114147745ae",
       "predictionText": "Ruliad research could become forecast-relevant only if it yields discriminating, testable physical predictions or engineering consequences",
-      "predictionSha256": "3a0f3dd7a8bcbf163fea3c62a7b1d0557a1e8ea7403d9bf7911ada80ce94ce35",
+      "predictionSha256": "2f22f774b23c46227d2decc083f304388c03e6bd5a6baf17b3d70df4671285b3",
       "predictionTextSha256": "c1c13658a8fefb2338f78aeaf0d86040df3dfee4e0637c3ccba27ac8c06f4751",
       "domain": "technology",
       "excerpt": "The full ruliad involves taking the infinite limits of all possible rules, all possible initial conditions and all possible steps.",
@@ -4297,14 +4297,14 @@
       "doesNotEstablish": "An author's theoretical essay is not independent empirical corroboration. This reference does not meet the forecast's discriminating-test, independent-replication or engineering-consequence conditions and must not be labelled evidence that they have been achieved.",
       "metric": null,
       "reuseFamily": "ruliad-formalism-and-testability",
-      "reviewedAt": "2026-09-05",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
       "id": "horizon-transcension-hypothesis",
       "sourceId": "ref-b5102ffbbc87",
       "predictionText": "An inward transcension branch could favor extreme STEM compression, miniaturization and computational density over outward expansion",
-      "predictionSha256": "89bf1dcc67a302e919be95b240ee24bedc2f154d34728d5b511a2ea991be76eb",
+      "predictionSha256": "2ce71333d510fdb5445dc6ff99bf4f172053fef3a0e851a4ed061b9797083ff2",
       "predictionTextSha256": "485ca4d9af009a51412aca147d50ed2f0ac1d19dbdb97911a8543d3f3190f83b",
       "domain": "technology",
       "excerpt": "In particular, the speed with which a physical device can process information is limited by its energy and the amount of information that it can process is limited by the number of degrees of freedom it possesses.",
@@ -4315,14 +4315,14 @@
       "doesNotEstablish": "A theoretical upper bound is not an achievable engineering design and does not show that civilizations prefer inward compression, migrate minds to dense substrates or disappear from astronomical view. It supplies no observational confirmation of transcension.",
       "metric": null,
       "reuseFamily": "physical-computation-bounds",
-      "reviewedAt": "2026-09-05",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
       "id": "horizon-whole-brain-emulation-and-uploading",
       "sourceId": "ref-98d256433085",
       "predictionText": "Whole-brain emulation could enable digital minds, but mind uploading and digital immortality would still leave identity continuity unresolved",
-      "predictionSha256": "8356c0748a5a658b4607766dad33e964fa6eb677dea52e126dd14fac66e71e24",
+      "predictionSha256": "4bdc4a939bf18cb103e3a3fc278f1b6022c797764ddeeb4dfbb0d18d7fccc6a2",
       "predictionTextSha256": "8442779d9966e1a6dda986c6460400c5d9cdf12bc251c25f81441b743cb17e0c",
       "domain": "individual",
       "excerpt": "wiring diagram of an adult brain, has been published in Nature, which includes 139,255 proofread neurons",
@@ -4338,7 +4338,7 @@
         "evidence": "wiring diagram of an adult brain, has been published in Nature, which includes 139,255 proofread neurons"
       },
       "reuseFamily": "brain-structure-reconstruction",
-      "reviewedAt": "2026-09-05",
+      "reviewedAt": "2026-11-21T20:49:13.992Z",
       "reviewedBy": "Agent review under user authorization"
     }
   ]

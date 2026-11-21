@@ -183,14 +183,23 @@ function recordsFor(data){
   if (!Array.isArray(data?.years) || !Array.isArray(data?.postSuperintelligence?.items)) throw new Error('Forecast structure is unavailable.');
   return [
     ...data.years.flatMap(year => year.events.map((data, index) => ({
-      id:`${year.year}-${index}`, title:data.t, data, timing:String(year.year),
+      id:`${year.year}-${index}`, title:data.t, data, timing:String(Number.isInteger(data.mYear) ? data.mYear : year.year),
       probability:`${data.prob}% stated probability`, href:`#event-${year.year}-${index}`,
     }))),
     ...data.postSuperintelligence.items.map(data => ({
-      id:`horizon-${data.id}`, title:data.t, data, timing:'Dependency-gated / undated',
+      id:`horizon-${data.id}`, title:data.t, data, timing:horizonTiming(data)?.short || 'Dependency-gated / undated',
       probability:`${data.conditionalProb}% conditional plausibility`, href:`#horizon-${data.id}`,
     })),
   ];
+}
+/* A horizon's date is conditional: when it could arrive if aligned superintelligence and every
+   listed prerequisite arrive first. It is year-level, with a band of several years. */
+function horizonTiming(e){
+  const year = Number(e?.mYear), band = Number(e?.mBand);
+  if (!Number.isInteger(year) || !Number.isFinite(band)) return null;
+  const years = Math.max(1, Math.round(band / 12));
+  return { short:`Around ${year} (conditional)`, label:`Around ${year}`, span:`±${years} years (${year - years}–${year + years})`,
+    basis:e.mBasis || '' };
 }
 async function fingerprint(data){
   const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(data)));
@@ -466,6 +475,8 @@ function renderForecast(row){
   summary.append(illustration(illustrationFor([row.title, row.data.caveat], row.data.d)));
   const timing = !row.id.startsWith('horizon-') && estimatedTiming(row.data, Number(row.timing));
   if (timing) summary.append(node('span', 'month-label', `${timing.label} ${timing.bandText} / Forecast`));
+  const conditional = row.id.startsWith('horizon-') && horizonTiming(row.data);
+  if (conditional) summary.append(node('span', 'month-label', `${conditional.label} ${conditional.span.split(' (')[0]} / Conditional forecast`));
   summary.append(node('span', 'forecast-title', row.title));
   details.append(summary);
   details.addEventListener('toggle', () => {
@@ -476,7 +487,11 @@ function renderForecast(row){
       document.createTextNode('Peter’s estimate, not an observed outcome or a market price.'));
     body.append(probability);
     if (row.id.startsWith('horizon-')) {
-      body.append(node('p', '', 'Dependency-gated / undated'));
+      const when = horizonTiming(row.data);
+      body.append(node('p', '', when
+        ? `Conditional timing estimate: ${when.label}, ${when.span}. It assumes aligned superintelligence and every prerequisite below arrive first; it is not an unconditional date.`
+        : 'Dependency-gated / undated'));
+      if (when?.basis) body.append(node('p', '', when.basis));
       body.append(node('p', '', `Epistemic status: ${row.data.epistemic}.`));
       const list = node('ul');
       for (const dependency of row.data.dependencies || []) list.append(node('li', '', dependency));
@@ -573,7 +588,8 @@ function renderYear(){
     next.id = 'loadMoreMonths'; fragment.append(next);
   }
   yearHost.replaceChildren(fragment);
-  const broader = model.records.filter(row => !row.id.startsWith('horizon-') && !forecastMonth(row) && matches(row));
+  const broader = model.records.filter(row => !row.id.startsWith('horizon-') && !forecastMonth(row) && matches(row))
+    .sort((a, b) => Number(a.timing) - Number(b.timing));
   byId('notMonthDatedForecasts').replaceChildren(...broader.map(renderForecast));
   for (const id of openIds) { const element = byId(id); if (element) element.open = true; }
   byId('notMonthDated').querySelector('summary').textContent = `Not month-dated: ${broader.length} broader forecast windows`;
@@ -2129,7 +2145,7 @@ sm.innerHTML = smHtml;
       previous.disabled = cataloguePage === 0; next.disabled = (cataloguePage + 1) * 12 >= total;
       pages.append(previous, node('span', '', `${cataloguePage + 1} / ${Math.ceil(total / 12)}`), next); host.append(pages);
     }
-    setText('filterResultCount', model ? `${matched.length} dated forecasts and ${horizons.length} undated horizons match.` : 'Forecast catalogue unavailable.');
+    setText('filterResultCount', model ? `${matched.length} dated forecasts and ${horizons.length} conditional horizons match.` : 'Forecast catalogue unavailable.');
     byId('filterResultCount').tabIndex = -1;
     byId('atlasSearch').value = filters.query;
     byId('branchFilter').value = filters.branch;

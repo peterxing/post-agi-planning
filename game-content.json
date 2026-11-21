@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "rulesVersion": "coalition-1",
   "rulesSha256": "b5755555d635a75276f117d882ccaf6e1b53eb9d483e11ed640b2b58f38df12a",
-  "forecastSha256": "a40446fe636d5b4a1595d093aca8909456fb0e0fb63c313123b71ff9b29f1735",
+  "forecastSha256": "261cab8ab38a2358988f823d61eaec68ba0f31ed02b180114f5a2223ce5dec8b",
   "authorSha256": "10d0cf5c0b55ce38f200e138cfd22d7fcf3856561b92c422bcaff63500f2b298",
   "bookSha256": "309b67df150aa1cf9e5bb770638afdb4f9cb40e0b9a8a3488319d1c8c12e93fc",
   "toolsSha256": "34bfefacf44df312dbb9b63f0422a3028dd9cb4adcd615f94432677855fb859a",
-  "mappingSha256": "69217fadf8a3fdec30b98198f1290c80ba634e6503fef63dadc0d4266ed02646",
-  "sourceIndexSha256": "c386bf7190c43ccc76063a37cb4f9624c6729daee2f6cd8fc81c321e69ea68a7",
+  "mappingSha256": "1cbd8399718113ac9a5fc552366c92668229812f0778581e805444a0723324e0",
+  "sourceIndexSha256": "60204ec0b4da8b8fa0cde0c18590773119735d373d97e1aa8953137d9261713a",
   "book": [
     {
       "index": 0,
@@ -3265,8 +3265,8 @@
     },
     {
       "id": "post-superintelligence",
-      "title": "Some futuresdon’t have a date.",
-      "text": "02 / Beyond the timelineSome futuresdon’t have a date. Dependency-gated horizons are possibilities to examine, not events assigned an invented year."
+      "title": "Futures that waiton superintelligence.",
+      "text": "02 / Beyond the timelineFutures that waiton superintelligence. Each horizon is conditional: its date is a best guess for when it could arrive if aligned superintelligence and every prerequisite listed with it arrive first, with a window of several years either side."
     },
     {
       "id": "book",
@@ -3732,7 +3732,7 @@
     },
     {
       "forecastId": "2027-0",
-      "recordSha256": "94b2e6c24edc2a4663f6ecd0cba7a545bcd123900dea54e9629741039f5e8e24",
+      "recordSha256": "965577cc2406312845259777110516e3e22ce9b4340f00c29d219f30474a7949",
       "mission": "M06",
       "region": "work",
       "task": "routing",
@@ -5756,7 +5756,7 @@
     },
     {
       "forecastId": "2039-4",
-      "recordSha256": "3c30609972477126b772a43b6025749d003c0e30311d27821ae90abbd3f12132",
+      "recordSha256": "2f901cd39c289cac4165c3ed410774b13b92f24540653e33e8b304d8ba724c97",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -5889,7 +5889,7 @@
     },
     {
       "forecastId": "horizon-implantable-neural-symbiosis",
-      "recordSha256": "b81c7e1ae686efea0e8485b602429b21fa10b8ceb0d67ead2a7ca31dcb1fe708",
+      "recordSha256": "e785ab465519483298ef1a2eda81f5f5fd9662dc472237dd5d9c82ccc5f26832",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -5915,7 +5915,7 @@
     },
     {
       "forecastId": "horizon-non-invasive-neural-symbiosis",
-      "recordSha256": "577b366aac979e3d545aca125f44656f50df1298bc29d7f04a0bb5eda1bc4218",
+      "recordSha256": "575b02d4c354089560e8a2d9c06c71c062131d7800ab10a5bc19a9d5ac732c4c",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -5940,7 +5940,7 @@
     },
     {
       "forecastId": "horizon-whole-brain-emulation-and-uploading",
-      "recordSha256": "8356c0748a5a658b4607766dad33e964fa6eb677dea52e126dd14fac66e71e24",
+      "recordSha256": "4bdc4a939bf18cb103e3a3fc278f1b6022c797764ddeeb4dfbb0d18d7fccc6a2",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -5966,7 +5966,7 @@
     },
     {
       "forecastId": "horizon-orbital-compute-to-proto-dyson",
-      "recordSha256": "2de044e2b939503f499fadfbfe9c3e4c1b52b9c0b290b440227a91071a1b89c7",
+      "recordSha256": "0aac8418bec5d6d8afd99d92f8f685a02d15ea5fa2cbe1ca3e7c94ac0cfcbce4",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -5992,7 +5992,7 @@
     },
     {
       "forecastId": "horizon-kardashev-energy-scaling",
-      "recordSha256": "07415c2c821ec2aee85bf51e60813246d03505d1d018679b05545d1e81045725",
+      "recordSha256": "b5b8ad13fda89fa25654c80d86f916bb0cb483b043408468cd57d6298370a74f",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -6019,7 +6019,7 @@
     },
     {
       "forecastId": "horizon-transcension-hypothesis",
-      "recordSha256": "89bf1dcc67a302e919be95b240ee24bedc2f154d34728d5b511a2ea991be76eb",
+      "recordSha256": "2ce71333d510fdb5445dc6ff99bf4f172053fef3a0e851a4ed061b9797083ff2",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -6044,7 +6044,7 @@
     },
     {
       "forecastId": "horizon-ruliad-testable-physics",
-      "recordSha256": "3a0f3dd7a8bcbf163fea3c62a7b1d0557a1e8ea7403d9bf7911ada80ce94ce35",
+      "recordSha256": "2f22f774b23c46227d2decc083f304388c03e6bd5a6baf17b3d70df4671285b3",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",

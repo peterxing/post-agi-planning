@@ -1,8 +1,9 @@
 # Post-AGI Planning
 
 A living, data-driven civilization forecast and long-form guide to the post-AGI transition. The
-REHOBOAM timeline spans **2026–2040** across six domains, plus an undated, dependency-gated
-post-superintelligence horizon, and is published at [peterxing.com](https://peterxing.com).
+REHOBOAM timeline spans **2026–2040** across six domains, plus a dependency-gated
+post-superintelligence horizon whose items carry conditional best-guess dates (since 22 Nov 2026),
+and is published at [peterxing.com](https://peterxing.com).
 
 ## Evidence contract
 
@@ -144,7 +145,10 @@ index.html ──loads──> styles.css + app.js
 browse-evidence.js ──browses──> publishers' own search pages ──> proposals ──human review──> news-evidence.js
 ```
 
-- **`predictions.json`** contains the probabilistic 2026–2040 forecast and the undated horizon.
+- **`predictions.json`** contains the probabilistic 2026–2040 forecast and the conditionally dated
+  horizon. Every best guess (`m`, `mBand`, `mPrecision`, `mBasis`, and `mYear` when a dated
+  forecast's best guess sits outside the year it is filed under, or always for a horizon item)
+  must match `month-estimates.js` exactly.
 - **`validate-predictions.js`** enforces schema plus portfolio coherence: exact/near duplicates,
   repeated valuation/science/AI-R&D endpoints, conventional career milestones after full automation,
   and unlabelled top-expert milestones after an earlier ungoverned ASI branch all fail publication.
@@ -294,7 +298,7 @@ retrieves only the latest published artifact.
 `reference-ledger.json` is a public review input, not a generated news match score.
 `npm run refresh:references` checks its canonical sources before the ordinary producer in
 `DAILY-RUN.md`, publishing only the sibling `signals.referencePoints` layer. Every dated and
-undated forecast is individually bound to its exact text AND full content SHA-256. Changing
+horizon forecast is individually bound to its exact text AND full content SHA-256. Changing
 wording, probabilities, domains or other forecast content invalidates the old mapping and
 requires renewed review; removed IDs remain explicit review debt rather than silently reused.
 
