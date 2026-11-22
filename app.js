@@ -380,7 +380,7 @@ function applyRecord(candidate, predictions){
   yearHost.dataset.forecastSha256 = candidate.fingerprint;
   yearHost.dataset.loaded = 'true';
   if (!saved.id) revealHash();
-  loadMusk();
+  loadForecasters();
 }
 function renderProvenance(connection){
   const details = node('details', 'source-provenance');
@@ -577,8 +577,8 @@ function renderYear(){
     const rows = model.records.filter(row => forecastMonth(row) === key && matches(row));
     for (const row of rows) forecasts.append(renderForecast(row));
     if (!rows.length) forecasts.append(node('p', '', 'No matching month-precision forecast. No date has been inferred from a broader timing window.'));
-    const musk = muskForMonth(key);
-    if (musk.length) forecasts.append(node('h4', 'column-label musk-label', 'Elon Musk / predictions he dated to this month'), ...musk.map(item => renderMusk(item, false)));
+    const musk = fcForMonth(key);
+    if (musk.length) forecasts.append(node('h4', 'column-label musk-label', 'Leading forecasters / predictions dated to this month'), ...musk.map(item => renderForecaster(item, false)));
     const columns = node('div', 'year-columns'); columns.append(reports, forecasts);
     section.append(heading, columns); fragment.append(section);
   }
@@ -616,66 +616,72 @@ function renderEarlier(){
 function renderHorizons(){
   byId('horizonReading').replaceChildren(...model.records.filter(row => row.id.startsWith('horizon-')).map(renderForecast));
 }
-/* Elon Musk's dated predictions, kept and judged by the Singularity Daily's site sync and published with the Daily at
-   /daily/data/musk.json (the same domain proxies it). An attributed, separate record: never Peter's forecasts and never
-   reviewed NEWS. It loads only on the production domains, after the curated record, and a failure leaves the timeline
-   exactly as it was. */
-const MUSK_HOSTS = /^(?:www\.)?peterxing\.com$|^post-agi-planning\.vercel\.app$/;
-const MUSK_VERDICTS = { right:'Right', partly:'Partly right', wrong:'Wrong', open:'Not settled yet', pending:'Awaiting a verdict' };
-const muskDayFormat = new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' });
-let muskRecord = null, muskRequest = null;
-const muskDay = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '') ? muskDayFormat.format(new Date(`${value}T12:00:00Z`)) : '';
-const muskOk = item => item && typeof item.id === 'string' && /^\d{4}-(?:0[1-9]|1[0-2])$/.test(item.by || '') && item.source;
-const muskSpan = item => `By the end of ${monthTitle(item.by)}${item.until ? `, and no later than the end of ${monthTitle(item.until)}` : ''}`;
-function muskForMonth(key){
-  return muskRecord ? muskRecord.items.filter(item => item.by === key && (!query || item.claim.toLowerCase().includes(query.toLowerCase()))) : [];
+/* Leading forecasters' dated predictions (Elon Musk, the AI 2027 team one by one, Kurzweil, Amodei, Altman and others),
+   kept and judged by the Singularity Daily's site sync and published with the Daily at /daily/data/forecasters.json, with
+   its map of which path we appear to be on at /daily/data/paths.json (the same domain proxies both). An attributed,
+   separate record: never Peter's forecasts and never reviewed NEWS. It loads only on the production domains, after the
+   curated record, and a failure leaves the timeline exactly as it was. */
+const FC_HOSTS = /^(?:www\.)?peterxing\.com$|^post-agi-planning\.vercel\.app$/;
+const FC_VERDICTS = { right:'Right', partly:'Partly right', wrong:'Wrong', open:'Not settled yet', pending:'Awaiting a verdict' };
+const FC_CONFIDENCE = { low:'low confidence', medium:'medium confidence', high:'high confidence' };
+const fcDayFormat = new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' });
+let fcRecord = null, fcPaths = null, fcRequest = null;
+const fcDay = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '') ? fcDayFormat.format(new Date(`${value}T12:00:00Z`)) : '';
+const fcOk = item => item && typeof item.id === 'string' && typeof item.who === 'string' && /^\d{4}-(?:0[1-9]|1[0-2])$/.test(item.by || '') && item.source;
+const fcSpan = item => `By the end of ${monthTitle(item.by)}${item.until ? `, and no later than the end of ${monthTitle(item.until)}` : ''}`;
+const fcPerson = id => fcRecord?.people?.find(person => person.id === id) || { name:id };
+function fcForMonth(key){
+  return fcRecord ? fcRecord.items.filter(item => item.by === key
+    && (!query || `${item.claim} ${fcPerson(item.who).name}`.toLowerCase().includes(query.toLowerCase()))) : [];
 }
-function loadMusk(){
-  if (muskRequest || muskRecord || !MUSK_HOSTS.test(location.hostname)) return;
-  muskRequest = readJson('/daily/data/musk.json').then(data => {
-    if (!Array.isArray(data?.items)) throw new Error('No predictions.');
-    muskRecord = { ...data, items:data.items.filter(muskOk) };
+function loadForecasters(){
+  if (fcRequest || fcRecord || !FC_HOSTS.test(location.hostname)) return;
+  fcRequest = Promise.all([readJson('/daily/data/forecasters.json'), readJson('/daily/data/paths.json').catch(() => null)]).then(([data, paths]) => {
+    if (!Array.isArray(data?.items) || !Array.isArray(data?.people)) throw new Error('No predictions.');
+    fcRecord = { ...data, items:data.items.filter(fcOk) };
+    fcPaths = Array.isArray(paths?.paths) && paths.paths.length && Array.isArray(paths.dimensions) ? paths : null;
     if (model) renderYear();
-    renderMuskLane();
-    if (location.hash.startsWith('#musk-')) revealHash();
-  }).catch(() => { muskRequest = null; });
+    renderForecasterLane();
+    if (/^#(?:musk|fc)-/.test(location.hash)) revealHash();
+  }).catch(() => { fcRequest = null; });
 }
-function renderMusk(item, withId){
+function renderForecaster(item, withId){
+  const person = fcPerson(item.who);
   const details = node('details', 'musk-card');
-  if (withId) details.id = `musk-${item.id}`;
+  if (withId) details.id = `fc-${item.id}`;
   const summary = node('summary');
-  summary.append(node('span', 'month-label', `${monthTitle(item.by)} / Elon Musk${item.verdict ? ` / ${MUSK_VERDICTS[item.verdict] || item.verdict}` : ''}`),
+  summary.append(node('span', 'month-label', `${monthTitle(item.by)} / ${person.name}${item.prob ? ` / ${item.prob}%` : ''}${item.verdict ? ` / ${FC_VERDICTS[item.verdict] || item.verdict}` : ''}`),
     node('span', 'musk-title', item.claim));
   details.append(summary);
   details.addEventListener('toggle', () => {
     if (!details.open || details.dataset.rendered) return;
     const body = node('div', 'musk-facts');
     body.append(node('blockquote', 'musk-quote', `\u201c${item.quote}\u201d`));
-    const said = node('p', '', `Said ${muskDay(item.said)}, ${item.where}. `);
-    said.append(link(`${item.source.outlet}, ${muskDay(item.source.date)}`, item.source.url, true));
+    const said = node('p', '', `${person.name}${person.role ? `, ${person.role}` : ''}. Said ${fcDay(item.said)}, ${item.where}. `);
+    said.append(link(`${item.source.outlet}, ${fcDay(item.source.date)}`, item.source.url, true));
     if (item.primary) said.append(document.createTextNode(' · '), link('The original', item.primary, true));
-    body.append(said, node('p', '', `${muskSpan(item)}. In his words: \u201c${item.when}\u201d.`));
+    body.append(said, node('p', '', `${fcSpan(item)}. In their words: \u201c${item.when}\u201d.${item.prob ? ` They put ${item.prob}% on it.` : ''}`));
     const test = node('p');
     test.append(node('strong', '', 'The test, written when it was added'), document.createTextNode(item.test));
     body.append(test);
     if (item.verdict) {
       const verdict = node('p');
       verdict.append(node('strong', '', item.verdict === 'pending' ? 'Awaiting a verdict'
-        : `${MUSK_VERDICTS[item.verdict] || item.verdict}, judged ${muskDay(item.on)}`),
-        document.createTextNode(item.verdict === 'pending' ? 'The date he gave has passed. The verdict is written against the test, from the evidence.' : item.finding));
+        : `${FC_VERDICTS[item.verdict] || item.verdict}, judged ${fcDay(item.on)}`),
+        document.createTextNode(item.verdict === 'pending' ? 'The date they gave has passed. The verdict is written against the test, from the evidence.' : item.finding));
       body.append(verdict);
       const sources = node('ul');
       for (const source of item.evidence || []) {
         const entry = node('li');
         const href = source.story ? `https://peterxing.com/#/ep/${source.on}/${source.story}` : source.url;
-        entry.append(link(source.title, href, true), document.createTextNode(` · ${source.story ? 'The Singularity Daily' : source.outlet}${source.date ? `, ${muskDay(source.date)}` : ''}`));
+        entry.append(link(source.title, href, true), document.createTextNode(` · ${source.story ? 'The Singularity Daily' : source.outlet}${source.date ? `, ${fcDay(source.date)}` : ''}`));
         sources.append(entry);
       }
       if (sources.childElementCount) body.append(sources);
     }
     if (item.latest) {
       const latest = node('p');
-      latest.append(node('strong', '', `Latest, ${muskDay(item.latest.date)}`), document.createTextNode(`${item.latest.text} `),
+      latest.append(node('strong', '', `Latest, ${fcDay(item.latest.date)}`), document.createTextNode(`${item.latest.text} `),
         link(item.latest.outlet, item.latest.url, true));
       body.append(latest);
     }
@@ -685,25 +691,45 @@ function renderMusk(item, withId){
       compare.append(node('strong', '', 'The Guide\u2019s comparable forecast'), link(row.title, row.href));
       body.append(compare);
     }
-    const note = node('p', 'dossier-note', 'His own words, quoted from a public source with the date he gave. Not Peter\u2019s forecast and not reviewed NEWS; including it is not an endorsement. ');
-    note.append(link('All of them, judged, on peterxing.com', 'https://peterxing.com/#/musk', true));
+    const note = node('p', 'dossier-note', 'Their own words, quoted from a public source with the date they gave. Not Peter\u2019s forecast and not reviewed NEWS; including it is not an endorsement. ');
+    note.append(link('All of them, judged, on peterxing.com', 'https://peterxing.com/#/forecasters', true));
     body.append(note);
     details.append(body); details.dataset.rendered = 'true';
   });
   return details;
 }
-function renderMuskLane(){
-  const lane = byId('muskTimeline'), host = byId('muskPredictions');
-  if (!lane || !host || !muskRecord) return;
-  const items = [...muskRecord.items].sort((a, b) => a.by.localeCompare(b.by) || a.id.localeCompare(b.id));
+function renderPathsBrief(){
+  const box = node('section', 'paths-brief');
+  const top = fcPaths.paths[0];
+  box.append(node('h4', 'column-label musk-label', 'Which path are we on?'));
+  const lead = node('p', 'paths-brief-top');
+  lead.append(node('strong', '', top.name), document.createTextNode(`: ${top.share_posterior}% of the named paths once the evidence is weighed, against ${top.share_prior}% on the forecasters\u2019 odds alone.`));
+  box.append(lead);
+  const others = node('ul');
+  for (const path of fcPaths.paths.slice(1, 4)) others.append(node('li', '', `${path.name}: ${path.share_posterior}%`));
+  box.append(others);
+  const readings = node('p', 'dossier-note', `The evidence now: ${fcPaths.dimensions.map(dimension => {
+    const state = dimension.states.find(item => item.id === dimension.reading.state);
+    return `${dimension.name}: ${state ? `${state.name.toLowerCase()} (${FC_CONFIDENCE[dimension.reading.confidence] || ''})` : 'not yet readable'}`;
+  }).join('; ')}. An illustration of what the forecasters\u2019 stated odds and the evidence imply, not a measurement. `);
+  readings.append(link('The full map on peterxing.com', 'https://peterxing.com/#/paths', true));
+  box.append(readings);
+  return box;
+}
+function renderForecasterLane(){
+  const lane = byId('forecastersTimeline'), host = byId('forecasterPredictions');
+  if (!lane || !host || !fcRecord) return;
+  const items = [...fcRecord.items].sort((a, b) => a.by.localeCompare(b.by) || a.who.localeCompare(b.who) || a.id.localeCompare(b.id));
   const fragment = document.createDocumentFragment();
+  if (fcPaths) fragment.append(renderPathsBrief());
   let year = '';
   for (const item of items) {
     if (item.by.slice(0, 4) !== year) { year = item.by.slice(0, 4); fragment.append(node('h4', 'column-label musk-year', year)); }
-    fragment.append(renderMusk(item, true));
+    fragment.append(renderForecaster(item, true));
   }
   host.replaceChildren(fragment);
-  lane.querySelector('summary').textContent = `Elon Musk\u2019s predictions on the same timeline: ${items.length}, ${items.filter(item => item.verdict).length} fallen due`;
+  const people = new Set(items.map(item => item.who)).size;
+  lane.querySelector('summary').textContent = `Leading forecasters on the same timeline: ${items.length} predictions from ${people} people, ${items.filter(item => item.verdict).length} fallen due`;
   lane.hidden = !items.length;
 }
 function refreshPublishedObservations(){ return loadRecord(); }
@@ -719,7 +745,7 @@ function revealHash(){
   const hash = location.hash;
   if (/^#chapter-\d+$/.test(hash)) { openReader(Number(hash.slice(9))); return; }
   if (!model) {
-    if (/^#(?:timeline|month-|year-|event-|article-|horizon-|post-superintelligence|news-timeline|signals|musk-)/.test(hash)) loadRecord();
+    if (/^#(?:timeline|month-|year-|event-|article-|horizon-|post-superintelligence|news-timeline|signals|musk-|fc-)/.test(hash)) loadRecord();
     else {
       const section = byId(hash.slice(1));
       if (section && !section.closest('#explore')) {
@@ -764,10 +790,10 @@ function revealHash(){
     target = byId(sourceId(article));
     target.querySelector('details').open = true;
   } else if (hash.startsWith('#horizon-')) target = byId(hash.slice(1));
-  else if (hash.startsWith('#musk-')) {
-    const lane = byId('muskTimeline');
+  else if (/^#(?:musk|fc)-/.test(hash)) {
+    const lane = byId('forecastersTimeline');
     if (lane && !lane.hidden) lane.open = true;
-    target = byId(hash.slice(1));
+    target = byId(`fc-${hash.replace(/^#(?:musk|fc)-/, '')}`);
   }
   else if (hash === '#news-timeline') target = byId('timeline');
   else target = byId(hash.slice(1));

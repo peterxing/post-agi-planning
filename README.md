@@ -192,16 +192,20 @@ browse-evidence.js ──browses──> publishers' own search pages ──> pro
 - **`index.html`**, **`styles.css`** and **`app.js`** are the cacheable static shell. Forecast data is
   never duplicated inline; a missing sidecar produces an explicit unavailable state.
 - **`author.json`** drives the daily-refreshed About the Author section.
-- **Elon Musk's predictions** (since 23 November 2026, at the owner's request) are not a file of this
-  tree. On the production domains only, after the curated record loads, `app.js` reads
-  `/daily/data/musk.json`, which vercel.json proxies to the Singularity Daily's site, where its daily
-  site sync keeps them: his own dated predictions on this guide's subjects, quoted verbatim from a
-  checked public source, each with a test written when it was added and, once his date has passed, a
-  verdict (rules in the Daily's `engine/build/musk.py`). The timeline shows the ones he dated to a
-  month in that month's forecast column and all of them in the hidden-until-loaded **Elon Musk's
-  predictions on the same timeline** lane, in the link colour and labelled as his. They are never
-  Peter's forecasts or reviewed NEWS, and a failed load leaves the timeline as it was (local previews
-  and the gates never request it).
+- **Leading forecasters' predictions and the path map** (since 23 November 2026, at the owner's
+  request: Elon Musk first, then the AI 2027 team one by one, Ray Kurzweil, Dario Amodei, Jakub Pachocki,
+  Noam Brown, Eliezer Yudkowsky, Sam Altman, Demis Hassabis, Shane Legg, Geoffrey Hinton, Yann LeCun and
+  Leopold Aschenbrenner) are not files of this tree. On the production domains only, after the curated
+  record loads, `app.js` reads `/daily/data/forecasters.json` and `/daily/data/paths.json`, which
+  vercel.json proxies to the Singularity Daily's site, where its daily site sync keeps them: each
+  person's own dated predictions on this guide's subjects, quoted verbatim from a checked public source,
+  each with a test written when it was added and, once its date has passed, a verdict; and a map of
+  which path the evidence suggests we are on (rules and method in the Daily's
+  `engine/build/forecasters.py`). The timeline shows the ones dated to a month in that month's forecast
+  column, and all of them, with a brief of the path map, in the hidden-until-loaded **Leading
+  forecasters on the same timeline** lane, in the link colour and labelled with each person's name.
+  They are never Peter's forecasts or reviewed NEWS, and a failed load leaves the timeline as it was
+  (local previews and the gates never request them).
 
 ## Boundaries
 

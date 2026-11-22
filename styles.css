@@ -132,6 +132,11 @@ button:disabled { cursor: default; color: var(--cp-text-soft); }
 .musk-quote { margin: 0; padding-left: 14px; border-left: 2px solid var(--cp-link); font-size: 14px; font-style: italic; line-height: 1.55; }
 .column-label.musk-label { margin-top: 24px; color: var(--cp-link); }
 .column-label.musk-year { margin-top: 28px; padding-bottom: 8px; }
+.paths-brief { margin-top: 16px; padding: 16px 18px; border: 1px solid var(--cp-border); border-left: 3px solid var(--cp-link); border-radius: 12px; background: var(--cp-bg-elevated); font-size: 13px; }
+.paths-brief .column-label { margin-top: 0; }
+.paths-brief-top { margin-top: 12px; font-size: 15px; line-height: 1.5; }
+.paths-brief ul { margin-top: 8px; padding-left: 20px; color: var(--cp-text-muted); }
+.paths-brief .dossier-note { margin-top: 10px; }
 .beyond-section { background: var(--cp-bg-elevated); padding-block: 80px; border-block: 1px solid var(--cp-border); }
 .horizon-reading { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
 .horizon-reading .forecast-card { min-width: 0; }
