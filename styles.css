@@ -119,6 +119,19 @@ button:disabled { cursor: default; color: var(--cp-text-soft); }
 .earlier-background { padding-top: 28px; margin-top: 48px; border-top: 1px solid var(--cp-border-strong); }
 .earlier-background > summary { font-size: 14px; }
 .earlier-background > p { margin-top: 16px; color: var(--cp-text-soft); font-size: 13px; }
+/* Elon Musk's predictions: an attributed, separate record, in the link blue so it never reads as Peter's own */
+.musk-card { border-top: 1px solid var(--cp-border); border-left: 3px solid var(--cp-link); padding: 14px 0 14px 14px; }
+.musk-card > summary { font-size: 14px; font-weight: 550; line-height: 1.55; }
+.musk-card > summary::marker { color: var(--cp-link); }
+.musk-card > summary .month-label { display: inline; margin: 0; text-transform: none; color: var(--cp-link); }
+.musk-card > summary .musk-title { display: block; margin-top: 6px; }
+.musk-facts { margin-top: 14px; font-size: 12px; }
+.musk-facts p, .musk-facts ul { margin-top: 12px; }
+.musk-facts ul { padding-left: 18px; }
+.musk-facts strong { display: block; color: var(--cp-link); font-size: 12px; font-weight: 650; }
+.musk-quote { margin: 0; padding-left: 14px; border-left: 2px solid var(--cp-link); font-size: 14px; font-style: italic; line-height: 1.55; }
+.column-label.musk-label { margin-top: 24px; color: var(--cp-link); }
+.column-label.musk-year { margin-top: 28px; padding-bottom: 8px; }
 .beyond-section { background: var(--cp-bg-elevated); padding-block: 80px; border-block: 1px solid var(--cp-border); }
 .horizon-reading { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
 .horizon-reading .forecast-card { min-width: 0; }

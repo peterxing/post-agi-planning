@@ -380,6 +380,7 @@ function applyRecord(candidate, predictions){
   yearHost.dataset.forecastSha256 = candidate.fingerprint;
   yearHost.dataset.loaded = 'true';
   if (!saved.id) revealHash();
+  loadMusk();
 }
 function renderProvenance(connection){
   const details = node('details', 'source-provenance');
@@ -576,6 +577,8 @@ function renderYear(){
     const rows = model.records.filter(row => forecastMonth(row) === key && matches(row));
     for (const row of rows) forecasts.append(renderForecast(row));
     if (!rows.length) forecasts.append(node('p', '', 'No matching month-precision forecast. No date has been inferred from a broader timing window.'));
+    const musk = muskForMonth(key);
+    if (musk.length) forecasts.append(node('h4', 'column-label musk-label', 'Elon Musk / predictions he dated to this month'), ...musk.map(item => renderMusk(item, false)));
     const columns = node('div', 'year-columns'); columns.append(reports, forecasts);
     section.append(heading, columns); fragment.append(section);
   }
@@ -613,6 +616,96 @@ function renderEarlier(){
 function renderHorizons(){
   byId('horizonReading').replaceChildren(...model.records.filter(row => row.id.startsWith('horizon-')).map(renderForecast));
 }
+/* Elon Musk's dated predictions, kept and judged by the Singularity Daily's site sync and published with the Daily at
+   /daily/data/musk.json (the same domain proxies it). An attributed, separate record: never Peter's forecasts and never
+   reviewed NEWS. It loads only on the production domains, after the curated record, and a failure leaves the timeline
+   exactly as it was. */
+const MUSK_HOSTS = /^(?:www\.)?peterxing\.com$|^post-agi-planning\.vercel\.app$/;
+const MUSK_VERDICTS = { right:'Right', partly:'Partly right', wrong:'Wrong', open:'Not settled yet', pending:'Awaiting a verdict' };
+const muskDayFormat = new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'long', year:'numeric', timeZone:'UTC' });
+let muskRecord = null, muskRequest = null;
+const muskDay = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '') ? muskDayFormat.format(new Date(`${value}T12:00:00Z`)) : '';
+const muskOk = item => item && typeof item.id === 'string' && /^\d{4}-(?:0[1-9]|1[0-2])$/.test(item.by || '') && item.source;
+const muskSpan = item => `By the end of ${monthTitle(item.by)}${item.until ? `, and no later than the end of ${monthTitle(item.until)}` : ''}`;
+function muskForMonth(key){
+  return muskRecord ? muskRecord.items.filter(item => item.by === key && (!query || item.claim.toLowerCase().includes(query.toLowerCase()))) : [];
+}
+function loadMusk(){
+  if (muskRequest || muskRecord || !MUSK_HOSTS.test(location.hostname)) return;
+  muskRequest = readJson('/daily/data/musk.json').then(data => {
+    if (!Array.isArray(data?.items)) throw new Error('No predictions.');
+    muskRecord = { ...data, items:data.items.filter(muskOk) };
+    if (model) renderYear();
+    renderMuskLane();
+    if (location.hash.startsWith('#musk-')) revealHash();
+  }).catch(() => { muskRequest = null; });
+}
+function renderMusk(item, withId){
+  const details = node('details', 'musk-card');
+  if (withId) details.id = `musk-${item.id}`;
+  const summary = node('summary');
+  summary.append(node('span', 'month-label', `${monthTitle(item.by)} / Elon Musk${item.verdict ? ` / ${MUSK_VERDICTS[item.verdict] || item.verdict}` : ''}`),
+    node('span', 'musk-title', item.claim));
+  details.append(summary);
+  details.addEventListener('toggle', () => {
+    if (!details.open || details.dataset.rendered) return;
+    const body = node('div', 'musk-facts');
+    body.append(node('blockquote', 'musk-quote', `\u201c${item.quote}\u201d`));
+    const said = node('p', '', `Said ${muskDay(item.said)}, ${item.where}. `);
+    said.append(link(`${item.source.outlet}, ${muskDay(item.source.date)}`, item.source.url, true));
+    if (item.primary) said.append(document.createTextNode(' · '), link('The original', item.primary, true));
+    body.append(said, node('p', '', `${muskSpan(item)}. In his words: \u201c${item.when}\u201d.`));
+    const test = node('p');
+    test.append(node('strong', '', 'The test, written when it was added'), document.createTextNode(item.test));
+    body.append(test);
+    if (item.verdict) {
+      const verdict = node('p');
+      verdict.append(node('strong', '', item.verdict === 'pending' ? 'Awaiting a verdict'
+        : `${MUSK_VERDICTS[item.verdict] || item.verdict}, judged ${muskDay(item.on)}`),
+        document.createTextNode(item.verdict === 'pending' ? 'The date he gave has passed. The verdict is written against the test, from the evidence.' : item.finding));
+      body.append(verdict);
+      const sources = node('ul');
+      for (const source of item.evidence || []) {
+        const entry = node('li');
+        const href = source.story ? `https://peterxing.com/#/ep/${source.on}/${source.story}` : source.url;
+        entry.append(link(source.title, href, true), document.createTextNode(` · ${source.story ? 'The Singularity Daily' : source.outlet}${source.date ? `, ${muskDay(source.date)}` : ''}`));
+        sources.append(entry);
+      }
+      if (sources.childElementCount) body.append(sources);
+    }
+    if (item.latest) {
+      const latest = node('p');
+      latest.append(node('strong', '', `Latest, ${muskDay(item.latest.date)}`), document.createTextNode(`${item.latest.text} `),
+        link(item.latest.outlet, item.latest.url, true));
+      body.append(latest);
+    }
+    const row = item.forecast && model?.records.find(record => record.id === item.forecast);
+    if (row) {
+      const compare = node('p');
+      compare.append(node('strong', '', 'The Guide\u2019s comparable forecast'), link(row.title, row.href));
+      body.append(compare);
+    }
+    const note = node('p', 'dossier-note', 'His own words, quoted from a public source with the date he gave. Not Peter\u2019s forecast and not reviewed NEWS; including it is not an endorsement. ');
+    note.append(link('All of them, judged, on peterxing.com', 'https://peterxing.com/#/musk', true));
+    body.append(note);
+    details.append(body); details.dataset.rendered = 'true';
+  });
+  return details;
+}
+function renderMuskLane(){
+  const lane = byId('muskTimeline'), host = byId('muskPredictions');
+  if (!lane || !host || !muskRecord) return;
+  const items = [...muskRecord.items].sort((a, b) => a.by.localeCompare(b.by) || a.id.localeCompare(b.id));
+  const fragment = document.createDocumentFragment();
+  let year = '';
+  for (const item of items) {
+    if (item.by.slice(0, 4) !== year) { year = item.by.slice(0, 4); fragment.append(node('h4', 'column-label musk-year', year)); }
+    fragment.append(renderMusk(item, true));
+  }
+  host.replaceChildren(fragment);
+  lane.querySelector('summary').textContent = `Elon Musk\u2019s predictions on the same timeline: ${items.length}, ${items.filter(item => item.verdict).length} fallen due`;
+  lane.hidden = !items.length;
+}
 function refreshPublishedObservations(){ return loadRecord(); }
 function applySignalBundle(data){
   if (!model || !forecastData) throw new Error('No coherent forecast is loaded.');
@@ -626,7 +719,7 @@ function revealHash(){
   const hash = location.hash;
   if (/^#chapter-\d+$/.test(hash)) { openReader(Number(hash.slice(9))); return; }
   if (!model) {
-    if (/^#(?:timeline|month-|year-|event-|article-|horizon-|post-superintelligence|news-timeline|signals)/.test(hash)) loadRecord();
+    if (/^#(?:timeline|month-|year-|event-|article-|horizon-|post-superintelligence|news-timeline|signals|musk-)/.test(hash)) loadRecord();
     else {
       const section = byId(hash.slice(1));
       if (section && !section.closest('#explore')) {
@@ -671,6 +764,11 @@ function revealHash(){
     target = byId(sourceId(article));
     target.querySelector('details').open = true;
   } else if (hash.startsWith('#horizon-')) target = byId(hash.slice(1));
+  else if (hash.startsWith('#musk-')) {
+    const lane = byId('muskTimeline');
+    if (lane && !lane.hidden) lane.open = true;
+    target = byId(hash.slice(1));
+  }
   else if (hash === '#news-timeline') target = byId('timeline');
   else target = byId(hash.slice(1));
   if (target?.closest('#explore')) { revealExploreHash(); return; }
