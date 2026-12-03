@@ -443,6 +443,9 @@ An existing published NEWS item blocked only by a recognised publisher bot chall
 may be kept for at most 14 days after its last real live verification. It is shown
 as "Couldn't recheck today" (publisher bot protection) with that date, and is never
 counted as re-verified. The rules are in `TIMELINE-DAILY-RUN.md`.
+A plain HTTP 403 (no bot-protection marker of any kind) is requested once more,
+immediately and unchanged, because one publisher's edge refuses only the first request
+on a fresh connection; a repeated 403 still fails, and nothing else is re-requested.
 A quiet fortnight in which every reviewed NEWS mapping has aged into dated context
 publishes as an explicit EMPTY-CURRENT warning (exit 70), never a pass. The homepage
 then shows "No news from the last 14 days is linked yet — last linked news: <date>".

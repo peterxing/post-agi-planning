@@ -187,6 +187,7 @@ const PROOF_FEEDS = [
 const PROOF_ROSTER = [
   'aggregator, shortener and press-release mill rejected before fetch',
   'X source redirects are refused while independent reporting may mention X',
+  'a plain 403 is re-requested once; nothing else is re-requested',
   'an apostrophe in a headline or publisher is not read as a delimiter',
   "a neighbouring post's <time> cannot supply this article's publication date",
   'academic publication dates require an explicit calendar day',
@@ -209,6 +210,7 @@ const PROOF_ROSTER = [
 const PROOF_CAPABILITY = {
   'aggregator, shortener and press-release mill rejected before fetch': 'aggregators',
   'X source redirects are refused while independent reporting may mention X': 'X source isolation',
+  'a plain 403 is re-requested once; nothing else is re-requested': 'plain-403 re-request bounds',
   'an apostrophe in a headline or publisher is not read as a delimiter': 'metadata truncation',
   "a neighbouring post's <time> cannot supply this article's publication date": 'date provenance',
   'academic publication dates require an explicit calendar day': 'academic date precision',
@@ -351,6 +353,43 @@ async function runProofs(log) {
   record('X source redirects are refused while independent reporting may mention X',
     refusedRedirects === 6 && report.ok && report.body.includes('Twitter'),
     `${refusedRedirects}/6 redirected hosts refused before contact; independent body text retained`);
+
+  /* Proof 4a: ONE re-request after a plain 403, and nothing else (owner-approved 2026-12-03). Offline:
+     only the HTTP exchange is scripted; fetchArticle and the challenge classifier are production code. */
+  const httpAnswer = (status, headers = {}, body = '') => ({ ok: true, status, headers, body });
+  const readable = httpAnswer(200, {}, '<html><body><p>A readable article.</p></body></html>');
+  const reCases = [];
+  const reCase = async (name, answers, expected) => {
+    let calls = 0;
+    const result = await fetchArticle('https://example.org/2026/12/story', { requestImpl: async () => {
+      const answer = answers[Math.min(calls, answers.length - 1)];
+      calls++;
+      return answer;
+    } });
+    reCases.push([name, expected(result, calls)]);
+  };
+  const notReRequested = (result, calls) => !result.ok && calls === 1 && !result.reRequested;
+  await reCase('plain 403 then 200 reads and records the re-request', [httpAnswer(403), readable],
+    (result, calls) => result.ok && calls === 2 && !!result.reRequested && result.reRequested.firstStatus === 403);
+  await reCase('plain 403 twice fails after exactly one re-request', [httpAnswer(403), httpAnswer(403), readable],
+    (result, calls) => !result.ok && calls === 2 && result.status === 403 && /repeated on its one re-request/.test(result.reason));
+  await reCase('Cloudflare-challenged 403', [httpAnswer(403, { 'cf-mitigated': 'challenge' }), readable],
+    (result, calls) => notReRequested(result, calls) && !!result.challenge);
+  await reCase('AWS WAF captcha on a 403', [httpAnswer(403, { 'x-amzn-waf-action': 'captcha' }), readable],
+    (result, calls) => notReRequested(result, calls) && !!result.challenge);
+  await reCase('AWS WAF block on a 403', [httpAnswer(403, { 'x-amzn-waf-action': 'block' }), readable],
+    (result, calls) => notReRequested(result, calls) && !result.challenge);
+  for (const status of [401, 404, 405, 410, 429, 503]) {
+    await reCase(`plain ${status}`, [httpAnswer(status), readable], notReRequested);
+  }
+  await reCase('timeout', [{ ok: false, reason: 'timeout after 20000ms', code: 'ETIMEDOUT' }, readable], notReRequested);
+  await reCase('one re-request per fetch, across a redirect',
+    [httpAnswer(403), httpAnswer(302, { location: '/2026/12/moved' }), httpAnswer(403), readable],
+    (result, calls) => !result.ok && calls === 3 && result.reason === 'HTTP 403' && !!result.reRequested);
+  const reFailed = reCases.filter(([, passed]) => !passed).map(([name]) => name);
+  record('a plain 403 is re-requested once; nothing else is re-requested',
+    reFailed.length === 0,
+    reFailed.length ? `unexpected: ${reFailed.join('; ')}` : `${reCases.length}/${reCases.length} offline controls`);
 
   /* Proof 4b: an apostrophe in a headline is not a delimiter. This is a REGRESSION PROOF, pinned to
      the two live articles it was measured on. The meta-attribute pattern excluded both quote
@@ -546,6 +585,7 @@ async function runProofs(log) {
     ['Cloudflare cf-mitigated challenge', expectWarn(await lgRun({ request: answer(403, { 'cf-mitigated': 'challenge' }) }), within)],
     ['day 15', expectFail(await lgRun({ now: Date.parse('2026-10-07T00:00:00Z') }))],
     ['plain 405', expectFail(await lgRun({ request: answer(405) }))],
+    ['plain 403, repeated on its one re-request', expectFail(await lgRun({ request: answer(403) }))],
     ['plain 404', expectFail(await lgRun({ request: answer(404) }))],
     ['plain 410', expectFail(await lgRun({ request: answer(410) }))],
     ['plain 503', expectFail(await lgRun({ request: answer(503) }))],
@@ -913,7 +953,8 @@ if (process.argv.includes('--academic-dates-only')) {
         + `last verified ${result.lastGood.lastVerifiedAt} (${result.lastGood.verifiedBy.slice(0, 12)}); `
         + `retained until ${result.lastGood.retainedUntil}; not verified this run`);
     } else if (!result.problems.length) {
-      log(`  live OK ${key} — ${source.publisher} · ${String(source.publishedAt).slice(0, 10)}${result.textDrift ? ' (boilerplate text drift; headline, date and quote unchanged)' : ''}`);
+      log(`  live OK ${key} — ${source.publisher} · ${String(source.publishedAt).slice(0, 10)}${result.textDrift ? ' (boilerplate text drift; headline, date and quote unchanged)' : ''}`
+        + `${result.fetched && result.fetched.reRequested ? ' (read on its one re-request after a plain HTTP 403)' : ''}`);
     }
   }
 

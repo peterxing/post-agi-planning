@@ -163,19 +163,29 @@ const NEWS_SOURCES = {
     quote: "Agents often struggle with the same challenging UI elements, like date pickers and nested filters.",
     textSha256: "48e66aedf1cfdbc65d5bca30a827e6ca6e59544261abeda33c6a0511e93f272d",
   },
-  "guardian-hollywood-ai-training-agencies": {
-    url: "https://www.theguardian.com/technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs",
-    resolvedUrl: "https://www.theguardian.com/technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs",
-    publisher: "the Guardian",
-    publisherHost: "theguardian.com",
-    author: null,
-    headline: "‘Digging the grave of my profession’: the Hollywood creatives training AI to do their jobs",
-    publishedAt: "2026-08-22T06:00:55.000Z",
+  /* REPLACED 2026-12-01 — "guardian-hollywood-ai-training-agencies"
+     (https://www.theguardian.com/technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs,
+     the Guardian, 2026-08-22) was the reviewed source for 2028-2. The Guardian now refuses this article
+     to the publishing machine (HTTP 403). It therefore could not be re-verified before publication,
+     which fails the deploy preflight closed, and it blocked Guide publishing in late November 2026. At
+     the owner's instruction of 2026-12-01 ("fix these issues") it is REPLACED by
+     "techreview-dead-startup-data-rl-gyms" (2026-10-13), which is newer, was verified live from the
+     publishing machine and is at least as relevant to this prediction. The record is removed rather
+     than left in place because an unmapped source fails verify-news-evidence as an "unused news
+     source", and it is NOT relocated to another prediction. */
+  "techreview-dead-startup-data-rl-gyms": {
+    url: "https://www.technologyreview.com/2026/10/13/1145755/ai-labs-buying-data-from-dead-startups-to-train-models/",
+    resolvedUrl: "https://www.technologyreview.com/2026/10/13/1145755/ai-labs-buying-data-from-dead-startups-to-train-models/",
+    publisher: "MIT Technology Review",
+    publisherHost: "technologyreview.com",
+    author: "Matthew King",
+    headline: "AI labs are buying data from dead startups to train their models",
+    publishedAt: "2026-10-13T09:00:00.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-08-24",
+    retrievedAt: "2026-12-01",
     sourceQuality: "primary-news-organization",
-    quote: "With feelings ranging from fatalism to guilt, the creatives have signed up with some of the booming training agencies, which have contracts with the biggest AI companies including Anthropic and OpenAI, to pass on hard-won human skills in industries such as finance, health, law and social work.",
-    textSha256: "2749302f202fec3c51aa385182d14497448757e55b47daa4615eb21a8b87c6c2",
+    quote: "Surge AI, for example, buys data to build “reinforcement-learning gyms” where clients’ AI agents practice tasks—think debugging a complex IT architecture or drafting appellate briefs.",
+    textSha256: "6b67933bfe46facbf766e9e20ce0dc88733b2c39fc1c7d489d350d407719e7d0",
   },
   "nist-ai-consortium-expansion": {
     url: "https://www.nist.gov/news-events/news/2026/05/nist-expands-ai-consortiums-scope-calls-new-members",
@@ -261,33 +271,53 @@ const NEWS_SOURCES = {
     quote: "Following Trump's visit, China's foreign ministry confirmed the two nations had agreed to establish intergovernmental AI talks, but Beijing has not commented publicly since.",
     textSha256: "5cd38d689c422602feec6ba363474cfbe3c5e5469b91fe57b674841ccb20083e",
   },
-"ars-coding-agents-burnout-limits": {
-    url: "https://arstechnica.com/information-technology/2026/01/10-things-i-learned-from-burning-myself-out-with-ai-coding-agents/",
-    resolvedUrl: "https://arstechnica.com/information-technology/2026/01/10-things-i-learned-from-burning-myself-out-with-ai-coding-agents/",
-    publisher: "Ars Technica",
-    publisherHost: "arstechnica.com",
-    author: "Benj Edwards",
-    headline: "10 things I learned from burning myself out with AI coding agents",
-    publishedAt: "2026-01-19T12:00:45.000Z",
+  /* REPLACED 2026-12-01 — "ars-coding-agents-burnout-limits"
+     (https://arstechnica.com/information-technology/2026/01/10-things-i-learned-from-burning-myself-out-with-ai-coding-agents/,
+     Ars Technica, 2026-01-19) was the reviewed source for 2027-1. Ars Technica now answers every
+     request from the publishing machine, a real browser included, with an AWS WAF captcha (HTTP 405).
+     It therefore could not be re-verified before publication, which fails the deploy preflight closed,
+     and it blocked Guide publishing in late November 2026. At the owner's instruction of 2026-12-01
+     ("fix these issues") it is REPLACED by "anthropic-messages-api-rust-migration" (2026-11-25), which
+     is newer, was verified live from the publishing machine and is at least as relevant to this
+     prediction. The record is removed rather than left in place because an unmapped source fails
+     verify-news-evidence as an "unused news source", and it is NOT relocated to another prediction. */
+  "anthropic-messages-api-rust-migration": {
+    url: "https://www.anthropic.com/research/migrating-api-to-rust",
+    resolvedUrl: "https://www.anthropic.com/research/migrating-api-to-rust",
+    publisher: "Anthropic",
+    publisherHost: "anthropic.com",
+    author: "Anthropic",
+    headline: "Migrating our Messages API to Rust",
+    publishedAt: "2026-11-25T00:00:00.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-08-24",
-    sourceQuality: "primary-news-organization",
-    quote: "Even with that impression, though, I know these are hobby projects, and the limitations of coding agents lead me to believe that veteran software developers probably shouldn’t fear losing their jobs to these tools any time soon.",
-    textSha256: "72dec099aa537b94a2e6a42cb101f0a2b0ee637c934aead263c7d690736dbe80",
+    retrievedAt: "2026-12-01",
+    sourceQuality: "official-company",
+    quote: "The effort required to undertake the project was dropping fast: by May 2026, Claude was writing more than 80% of the code Anthropic merged.",
+    textSha256: "d8aae17c2374a912125bade7bec7c6bea9948e37351bf57fbfd7cda62b7edb72",
   },
-  "ars-anthropic-ai-welfare-researcher": {
-    url: "https://arstechnica.com/ai/2024/11/anthropic-hires-its-first-ai-welfare-researcher/",
-    resolvedUrl: "https://arstechnica.com/ai/2024/11/anthropic-hires-its-first-ai-welfare-researcher/",
-    publisher: "Ars Technica",
-    publisherHost: "arstechnica.com",
-    author: "Benj Edwards",
-    headline: "Anthropic hires its first “AI welfare” researcher",
-    publishedAt: "2024-11-11T15:51:54.000Z",
+  /* REPLACED 2026-12-01 — "ars-anthropic-ai-welfare-researcher"
+     (https://arstechnica.com/ai/2024/11/anthropic-hires-its-first-ai-welfare-researcher/, Ars Technica,
+     2024-11-11) was the reviewed source for 2035-5. Ars Technica now answers every request from the
+     publishing machine, a real browser included, with an AWS WAF captcha (HTTP 405). It therefore could
+     not be re-verified before publication, which fails the deploy preflight closed, and it blocked
+     Guide publishing in late November 2026. At the owner's instruction of 2026-12-01 ("fix these
+     issues") it is REPLACED by "verge-anthropic-model-cruelty-ban" (2026-10-08), which is newer, was
+     verified live from the publishing machine and is at least as relevant to this prediction. The
+     record is removed rather than left in place because an unmapped source fails verify-news-evidence
+     as an "unused news source", and it is NOT relocated to another prediction. */
+  "verge-anthropic-model-cruelty-ban": {
+    url: "https://www.theverge.com/ai-artificial-intelligence/1008100/anthropic-new-usage-policy-abuse-claude",
+    resolvedUrl: "https://www.theverge.com/ai-artificial-intelligence/1008100/anthropic-new-usage-policy-abuse-claude",
+    publisher: "The Verge",
+    publisherHost: "theverge.com",
+    author: "Hayden Field",
+    headline: "Anthropic bans ‘abusive or cruel behavior’ toward Claude",
+    publishedAt: "2026-10-08T17:00:00.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-08-24",
+    retrievedAt: "2026-12-01",
     sourceQuality: "primary-news-organization",
-    quote: "Titled “Taking AI Welfare Seriously,” the paper warns that AI models could soon develop consciousness or agency—traits that some might consider requirements for moral consideration.",
-    textSha256: "231f1a5a64931ec8be6c41f90b2ce691ed15f0479b98b48406df9075508443f4",
+    quote: "But one of the most significant changes prohibits “sustained and needless abusive or cruel behavior” toward Claude.",
+    textSha256: "b41a5bd8c08c606714a5008dd535ffed4a3aa7cc4bf97f62d4296eb8f40c2607",
   },
   "techreview-ai-lie-detection": {
     url: "https://www.technologyreview.com/2024/07/05/1094703/ai-lie-detectors-are-better-than-humans-at-spotting-lies/",
@@ -344,19 +374,29 @@ const NEWS_SOURCES = {
     quote: "The AI intern will be the precursor to a fully automated multi-agent research system that the company plans to debut in 2028.",
     textSha256: "85c4f28aa9b80db3aa471b0e19c571a6cf5194397aafc84b66b1e78610697c0f",
   },
-  "ars-ukraine-autonomous-drone-strike": {
-    url: "https://arstechnica.com/ai/2026/06/ukraines-one-time-test-used-fully-autonomous-drones-to-kill-russian-soldiers/",
-    resolvedUrl: "https://arstechnica.com/ai/2026/06/ukraines-one-time-test-used-fully-autonomous-drones-to-kill-russian-soldiers/",
-    publisher: "Ars Technica",
-    publisherHost: "arstechnica.com",
-    author: "Jeremy Hsu",
-    headline: "Ukraine's one-time test used fully autonomous drones to kill Russian soldiers",
-    publishedAt: "2026-06-12T18:03:29.000Z",
+  /* REPLACED 2026-12-01 — "ars-ukraine-autonomous-drone-strike"
+     (https://arstechnica.com/ai/2026/06/ukraines-one-time-test-used-fully-autonomous-drones-to-kill-russian-soldiers/,
+     Ars Technica, 2026-06-12) was the reviewed source for 2034-5. Ars Technica now answers every
+     request from the publishing machine, a real browser included, with an AWS WAF captcha (HTTP 405).
+     It therefore could not be re-verified before publication, which fails the deploy preflight closed,
+     and it blocked Guide publishing in late November 2026. At the owner's instruction of 2026-12-01
+     ("fix these issues") it is REPLACED by "npr-un-autonomous-weapons-talks" (2026-11-21), which is
+     newer, was verified live from the publishing machine and is at least as relevant to this
+     prediction. The record is removed rather than left in place because an unmapped source fails
+     verify-news-evidence as an "unused news source", and it is NOT relocated to another prediction. */
+  "npr-un-autonomous-weapons-talks": {
+    url: "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones",
+    resolvedUrl: "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones",
+    publisher: "NPR",
+    publisherHost: "npr.org",
+    author: "Imogen Foulkes",
+    headline: "Killer robots: U.N. talks fall short of hopes for legally binding rules",
+    publishedAt: "2026-11-21T00:00:00.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-08-24",
+    retrievedAt: "2026-12-01",
     sourceQuality: "primary-news-organization",
-    quote: "But Kokhanovskyy told New Scientist that human-piloted drones sent to check out the aftermath found “a couple” of dead Russian soldiers, which led to the conclusion that the fully autonomous drones had killed them.",
-    textSha256: "df60e79a18fa5fcf0138a5e700b58c9bb215d9d1a8549808322d74ff25896136",
+    quote: "Although most U.N. member states do agree there should be some controls over autonomous weapons, the compromise in Geneva means that, for the next two years at least, weapons that can use artificial intelligence to make life-and-death decisions will remain unregulated.",
+    textSha256: "41d9a460d62e88861d6e2e29e29300001c2922ef0ebc7249f6d49bf6c9452be5",
   },
   "techreview-mechanistic-interpretability-breakthrough": {
     url: "https://www.technologyreview.com/2026/01/12/1130003/mechanistic-interpretability-ai-research-models-2026-breakthrough-technologies/",
@@ -506,19 +546,29 @@ const NEWS_SOURCES = {
      deployment date, against a general explainer of the engineering constraints. The record is removed
      rather than left in place because an unmapped source fails verify-news-evidence as an "unused news
      source", and it is NOT relocated to another prediction. */
-  "ars-orbital-datacenter-constraints-2": {
-    url: "https://arstechnica.com/space/2026/07/how-hard-is-it-to-build-orbital-data-centers-actually/",
-    resolvedUrl: "https://arstechnica.com/space/2026/07/how-hard-is-it-to-build-orbital-data-centers-actually/",
-    publisher: "Ars Technica",
-    publisherHost: "arstechnica.com",
-    author: "Eric Berger",
-    headline: "How hard is it to build orbital data centers, actually?",
-    publishedAt: "2026-07-15T11:00:09.000Z",
+  /* REPLACED 2026-12-01 — "ars-orbital-datacenter-constraints-2"
+     (https://arstechnica.com/space/2026/07/how-hard-is-it-to-build-orbital-data-centers-actually/, Ars
+     Technica, 2026-07-15) was the reviewed source for 2039-4. Ars Technica now answers every request
+     from the publishing machine, a real browser included, with an AWS WAF captcha (HTTP 405). It
+     therefore could not be re-verified before publication, which fails the deploy preflight closed, and
+     it blocked Guide publishing in late November 2026. At the owner's instruction of 2026-12-01 ("fix
+     these issues") it is REPLACED by "google-suncatcher-radiator-cooling" (2026-09-24), which is newer,
+     was verified live from the publishing machine and is at least as relevant to this prediction. The
+     record is removed rather than left in place because an unmapped source fails verify-news-evidence
+     as an "unused news source", and it is NOT relocated to another prediction. */
+  "google-suncatcher-radiator-cooling": {
+    url: "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
+    resolvedUrl: "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
+    publisher: "Google",
+    publisherHost: "blog.google",
+    author: "Travis Beals",
+    headline: "Behind Project Suncatcher, our moonshot to put AI in space",
+    publishedAt: "2026-09-24T00:00:00.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-08-17",
-    sourceQuality: "primary-news-organization",
-    quote: "The six radiators on the International Space Station, which use ammonia as a coolant, have a combined mass of just over 6 metric tons.",
-    textSha256: "a2decd2e64052479bc0e9c6a647fff54a847d230cb63649be05c3b0054969762",
+    retrievedAt: "2026-12-01",
+    sourceQuality: "official-company",
+    quote: "In a vacuum, you can only diffuse heat via radiators, which requires a totally different approach to cooling electronics.",
+    textSha256: "7a8066a55636d876a9ef0ec2e8b7b83db9925507f7fbf2283622e4114a8ce7fa",
   },
   "nature-noninvasive-mi-bci": {
     url: "https://www.nature.com/articles/s41467-026-75435-5",
@@ -581,19 +631,30 @@ const NEWS_SOURCES = {
     quote: "The researchers behind it found that AI agents are not yet capable of conducting open-ended AI research—free-form investigations that have no clear-cut answers and require judgment and taste, which may be integral to building self-improving AI.",
     textSha256: "c59e1b1f5980d3b725de4b86d3171eb0b8207c8cc127b87935777caee40fdc59",
   },
-  "ars-spacex-orbital-datacenter-scale": {
-    url: "https://arstechnica.com/science/2026/08/spacexs-orbital-data-centers-would-create-a-new-category-of-e-waste/",
-    resolvedUrl: "https://arstechnica.com/science/2026/08/spacexs-orbital-data-centers-would-create-a-new-category-of-e-waste/",
-    publisher: "Ars Technica",
-    publisherHost: "arstechnica.com",
-    author: "Scott K. Johnson",
-    headline: "SpaceX’s orbital data centers would create a new category of e-waste",
-    publishedAt: "2026-08-20T13:59:50.000Z",
+  /* REPLACED 2026-12-01 — "ars-spacex-orbital-datacenter-scale"
+     (https://arstechnica.com/science/2026/08/spacexs-orbital-data-centers-would-create-a-new-category-of-e-waste/,
+     Ars Technica, 2026-08-20) was the reviewed source for horizon-orbital-compute-to-proto-dyson. Ars
+     Technica now answers every request from the publishing machine, a real browser included, with an
+     AWS WAF captcha (HTTP 405). It therefore could not be re-verified before publication, which fails
+     the deploy preflight closed, and it blocked Guide publishing in late November 2026. At the owner's
+     instruction of 2026-12-01 ("fix these issues") it is REPLACED by
+     "cnbc-fcc-spacex-orbital-datacentre-approval" (2026-11-25), which is newer, was verified live from
+     the publishing machine and is at least as relevant to this prediction. The record is removed rather
+     than left in place because an unmapped source fails verify-news-evidence as an "unused news
+     source", and it is NOT relocated to another prediction. */
+  "cnbc-fcc-spacex-orbital-datacentre-approval": {
+    url: "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+    resolvedUrl: "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+    publisher: "CNBC",
+    publisherHost: "cnbc.com",
+    author: null,
+    headline: "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
+    publishedAt: "2026-11-25T18:22:59.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-08-24",
+    retrievedAt: "2026-12-01",
     sourceQuality: "primary-news-organization",
-    quote: "Given the roughly five-year expected lifetime for data center GPUs, about 200,000 of the 1 million proposed SpaceX AI1 satellites would be decommissioned each year.",
-    textSha256: "95b0598cd9735dd3a3b41772cd7a09842e6c1dad1ddd907d37128eff8bfdfeb6",
+    quote: "Carr said in a post on X, the social network owned by SpaceX, that the company's Starmind constellation, and \"competitor constellations will use solar power to extend America's lead\" in AI.",
+    textSha256: "5649a2462c271c609accd5939a269fbcd48cac1baefe2ff1e0300dc4a98da49b",
   },
   /* REPLACED 2026-10-05 — "wired-openai-agent-sandbox-escapes"
      (https://www.wired.com/story/openai-overhauls-safety-protocols-after-its-ai-agents-went-rogue/,
@@ -614,19 +675,29 @@ const NEWS_SOURCES = {
      elections, against pre-election positioning on AI law in Australia. The record is removed rather
      than left in place because an unmapped source fails verify-news-evidence as an "unused news
      source", and it is NOT relocated to another prediction. */
-  "fda-genai-device-postmarket-framework": {
-    url: "http://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices",
-    resolvedUrl: "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices",
-    publisher: "U.S. Food and Drug Administration",
-    publisherHost: "fda.gov",
-    author: "Office of the Commissioner",
-    headline: "FDA Seeks Public Feedback to Inform Regulatory Approach for Generative AI-Enabled Medical Devices",
-    publishedAt: "2026-08-18T00:00:00.000Z",
+  /* REPLACED 2026-12-01 — "fda-genai-device-postmarket-framework"
+     (http://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices,
+     U.S. Food and Drug Administration, 2026-08-18) was the reviewed source for 2031-5. The FDA now
+     redirects the publishing machine to its Akamai abuse-detection page (HTTP 302). It therefore could
+     not be re-verified before publication, which fails the deploy preflight closed, and it blocked
+     Guide publishing in late November 2026. At the owner's instruction of 2026-12-01 ("fix these
+     issues") it is REPLACED by "npj-adaptive-medical-ai-postmarket-governance" (2026-10-13), which is
+     newer, was verified live from the publishing machine and is at least as relevant to this
+     prediction. The record is removed rather than left in place because an unmapped source fails
+     verify-news-evidence as an "unused news source", and it is NOT relocated to another prediction. */
+  "npj-adaptive-medical-ai-postmarket-governance": {
+    url: "https://www.nature.com/articles/s41746-026-03290-1",
+    resolvedUrl: "https://www.nature.com/articles/s41746-026-03290-1",
+    publisher: "Nature",
+    publisherHost: "nature.com",
+    author: "Afdideh, Fardin",
+    headline: "AEGIS: an operational infrastructure for post-market governance of adaptive medical AI under US and EU regulatory frameworks - npj Digital Medicine",
+    publishedAt: "2026-10-13T00:00:00.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-08-25",
-    sourceQuality: "government",
-    quote: "The paper also describes several potential approaches to risk-proportionate postmarket monitoring and discusses considerations around foundation models and agentic AI systems.",
-    textSha256: "2376abeff15d7a954e88a6b399e325d53d221d182084229f1990a7f130fd9088",
+    retrievedAt: "2026-12-01",
+    sourceQuality: "peer-reviewed-journal",
+    quote: "Yet the regulatory infrastructure designed for static devices struggles to accommodate algorithms that improve through real-world use.",
+    textSha256: "a0c3e48b38a7ec1b10ad895f7860a3636a5903d76a1000e68fececb213b2bee9",
   },
   "nvidia-800vdc-ai-factory-power": {
     url: "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
@@ -702,19 +773,29 @@ const NEWS_SOURCES = {
     quote: "Because no human can sift through thousands of XRD patterns a day, the company is developing machine learning algorithms to use XRD and measure the magnetic properties of materials to speed detection of new superconductors.",
     textSha256: "7981a318930b7390965bacee22db202233ae3c0f01d74ab2d5a0e2294d4fca6e",
   },
-  "ars-meta-ai-native-workforce-redesign": {
-    url: "https://arstechnica.com/ai/2026/08/metas-scrapped-plans-to-go-ai-native-included-slashing-teams-by-60-percent/",
-    resolvedUrl: "https://arstechnica.com/ai/2026/08/metas-scrapped-plans-to-go-ai-native-included-slashing-teams-by-60-percent/",
-    publisher: "Ars Technica",
-    publisherHost: "arstechnica.com",
-    author: "Scharon Harding",
-    headline: "AI agents meant to replace Meta workers made “large-scale, disruptive actions”",
-    publishedAt: "2026-08-26T21:25:27.000Z",
+  /* REPLACED 2026-12-01 — "ars-meta-ai-native-workforce-redesign"
+     (https://arstechnica.com/ai/2026/08/metas-scrapped-plans-to-go-ai-native-included-slashing-teams-by-60-percent/,
+     Ars Technica, 2026-08-26) was the reviewed source for 2027-3. Ars Technica now answers every
+     request from the publishing machine, a real browser included, with an AWS WAF captcha (HTTP 405).
+     It therefore could not be re-verified before publication, which fails the deploy preflight closed,
+     and it blocked Guide publishing in late November 2026. At the owner's instruction of 2026-12-01
+     ("fix these issues") it is REPLACED by "anthropic-working-with-ai-reorganisation" (2026-11-23),
+     which is newer, was verified live from the publishing machine and is at least as relevant to this
+     prediction. The record is removed rather than left in place because an unmapped source fails
+     verify-news-evidence as an "unused news source", and it is NOT relocated to another prediction. */
+  "anthropic-working-with-ai-reorganisation": {
+    url: "https://www.anthropic.com/research/working-with-ai",
+    resolvedUrl: "https://www.anthropic.com/research/working-with-ai",
+    publisher: "Anthropic",
+    publisherHost: "anthropic.com",
+    author: "Anthropic",
+    headline: "Working with AI",
+    publishedAt: "2026-11-23T00:00:00.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-09-03",
-    sourceQuality: "primary-news-organization",
-    quote: "Meta’s case suggests that even some of the most eager organizations may struggle to replace various human workloads with AI while also highlighting the risks of overzealous AI projects.",
-    textSha256: "a04b7d226b3e3a569818d13bbffb2809dd8f69fd808b30d912a6ae576f65b5a8",
+    retrievedAt: "2026-12-01",
+    sourceQuality: "official-company",
+    quote: "Several interviewees described AI adoption as essentially a challenge of organizational change: flattening organizations, shifting reporting lines, or dropping functions.",
+    textSha256: "521491976631952281200bfb20069d3ed9e394db03c98c443ef7e4a1d05065cf",
   },
   /* REPLACED 2026-10-05 — "openai-path-to-astra-frontier-safeguards"
      (https://openai.com/index/path-to-astra, OpenAI, 2026-09-01) was the reviewed source for 2039-1. It
@@ -995,19 +1076,29 @@ const NEWS_SOURCES = {
      still-cited mappings (2028-6, 2029-2, 2031-3, 2038-5) were deliberately deferred: two of those
      sources are also the companion timeline's canonical records, one candidate offered no probative
      sentence for its forecast, and one would have replaced a stronger report with commentary. */
-"ars-nvidia-chip-smuggling-arrest": {
-    url: "https://arstechnica.com/tech-policy/2026/10/us-arrests-tech-ceo-accused-of-smuggling-300m-in-nvidia-chips-into-china/",
-    resolvedUrl: "https://arstechnica.com/tech-policy/2026/10/us-arrests-tech-ceo-accused-of-smuggling-300m-in-nvidia-chips-into-china/",
-    publisher: "Ars Technica",
-    publisherHost: "arstechnica.com",
-    author: "Ashley Belanger",
-    headline: "US arrests tech CEO accused of smuggling $300M in Nvidia chips into China",
-    publishedAt: "2026-10-02T18:39:36.000Z",
+  /* REPLACED 2026-12-01 — "ars-nvidia-chip-smuggling-arrest"
+     (https://arstechnica.com/tech-policy/2026/10/us-arrests-tech-ceo-accused-of-smuggling-300m-in-nvidia-chips-into-china/,
+     Ars Technica, 2026-10-02) was the reviewed source for 2026-5. Ars Technica now answers every
+     request from the publishing machine, a real browser included, with an AWS WAF captcha (HTTP 405).
+     It therefore could not be re-verified before publication, which fails the deploy preflight closed,
+     and it blocked Guide publishing in late November 2026. At the owner's instruction of 2026-12-01
+     ("fix these issues") it is REPLACED by "techreview-chip-security-act-tracking" (2026-11-12), which
+     is newer, was verified live from the publishing machine and is at least as relevant to this
+     prediction. The record is removed rather than left in place because an unmapped source fails
+     verify-news-evidence as an "unused news source", and it is NOT relocated to another prediction. */
+  "techreview-chip-security-act-tracking": {
+    url: "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+    resolvedUrl: "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+    publisher: "MIT Technology Review",
+    publisherHost: "technologyreview.com",
+    author: "James O'Donnell",
+    headline: "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
+    publishedAt: "2026-11-12T20:16:24.000Z",
     publishedAtSource: "page",
-    retrievedAt: "2026-10-05",
+    retrievedAt: "2026-12-01",
     sourceQuality: "primary-news-organization",
-    quote: "Nvidia told Bloomberg it wouldn’t comment on whether it has conducted the urgent checks the US government requested to ensure Megaspeed wasn’t diverting tens of thousands of excess AI chips into China.",
-    textSha256: "63024d3e1769cb3187a2311f628853ac01216bd0515779af463d55492c5d7744",
+    quote: "The Chip Security Act as drafted would require a mechanism to track the locations of chips, either by inspections of facilities, attestations by companies, or ping-based location mechanisms.",
+    textSha256: "c18221e83113fa2649d6d9e5815795761d7eb6e6b30f3a44df2f7011a8ca142a",
   },
   "npr-google-project-suncatcher-launch": {
     url: "https://www.npr.org/2026/10/01/nx-s1-5983697/project-suncatcher-google-ai-data-center-space",
@@ -1198,13 +1289,13 @@ const NEWS_GROUPS = [
     reviewedAt: "2026-08-24",
   },
   {
-    source: "guardian-hollywood-ai-training-agencies",
+    source: "techreview-dead-startup-data-rl-gyms",
     ids: ["2028-2"],
     evidenceType: "leading-indicator",
     evidenceBasis: "reported-industry-practice",
     reuseFamily: "profession-training-pipelines",
-    rationale: "The Guardian reports specialised training agencies under contract to frontier labs recruiting working professionals to transfer their craft into AI systems. That is the profession-by-profession expert-interview pipeline the prediction describes, observed in one industry; it does not evidence the industrialisation of that pipeline across professions, nor the use of deployment data or trained environments.",
-    reviewedAt: "2026-08-24",
+    rationale: "MIT Technology Review reports a growing trade in the workplace data of failed startups, from code bases to emails, chats and documents, whose buyers include foundation AI labs, vendors that build simulated workspaces for AI training and tech companies building their own models; Surge AI buys such archives to build 'reinforcement-learning gyms' where AI agents practise professional tasks such as debugging IT architecture or drafting appellate briefs, and Google paid $10 million for Spirit Airlines' decades of operational data. Real working records turned into training environments for professional tasks is the environments-and-operational-data side of the profession-by-profession training this prediction describes. IT DOES NOT EVIDENCE THE PREDICTION. The article concerns data purchases, not expert interviews; it describes vendors and one company's purchase, not a frontier lab's profession-by-profession programme; the data comes from defunct companies, not from deployed models; and it reports that no company has yet released tests comparing training on real-world data with the alternatives. REPLACES the 2026-08-22 Guardian mapping, which can no longer be re-verified before publication because the Guardian refuses that article to the publishing machine (HTTP 403).",
+    reviewedAt: "2026-12-01",
   },
   {
     source: "nist-ai-consortium-expansion",
@@ -1260,23 +1351,23 @@ const NEWS_GROUPS = [
     rationale: "CNBC reports both governments agreeing to establish intergovernmental AI talks. It evidences the opening of a formal US–China AI channel, which is the precondition the prediction builds on; it does not evidence negotiations over compute declarations, inspections or training limits, none of which are reported as being on the agenda.",
     reviewedAt: "2026-08-24",
   },
-{
-    source: "ars-coding-agents-burnout-limits",
+  {
+    source: "anthropic-messages-api-rust-migration",
     ids: ["2027-1"],
     evidenceType: "leading-indicator",
-    evidenceBasis: "reported-practitioner-limits",
+    evidenceBasis: "attributed-company-practice",
     reuseFamily: "ai-software-production",
-    rationale: "A named Ars Technica journalist reports sustained hands-on use of AI coding agents and concludes their present limitations mean veteran developers should not expect to be replaced soon. It evidences the current state of end-to-end AI software production and, on its face, that the prediction has NOT yet occurred; it is not evidence that it will.",
-    reviewedAt: "2026-08-24",
+    rationale: "Anthropic reports that by May 2026 Claude was writing more than 80% of the code the company merged, and describes migrating its production Messages API from Python to Rust: Claude wrote the first version of the core request path in about a week, agents were dispatched automatically to fix differences found on production traffic, and engineers reviewed the proposed fixes, gave feedback and approved them for deployment. AI writing most of the code while engineers set the goal and review the fixes is the working pattern this prediction describes, observed at one company. IT DOES NOT EVIDENCE THE PREDICTION. It is the company's own account of its own engineering, at a frontier AI lab rather than a typical software employer; the 80% figure covers code Anthropic merged, not production software generally; and the post says verification, not generation, had become the bottleneck, so humans still carried the checking. REPLACES the 2026-01-19 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+    reviewedAt: "2026-12-01",
   },
   {
-    source: "ars-anthropic-ai-welfare-researcher",
+    source: "verge-anthropic-model-cruelty-ban",
     ids: ["2035-5"],
     evidenceType: "leading-indicator",
-    evidenceBasis: "reported-corporate-practice",
+    evidenceBasis: "reported-company-policy",
     reuseFamily: "ai-welfare-status",
-    rationale: "Records a frontier lab creating a dedicated AI-welfare research role alongside a paper arguing models may warrant moral consideration — the earliest corporate-governance foothold the prediction extends. It evidences the question entering a company’s own governance; it does not evidence any legal status, compensation regime or mainstream law.",
-    reviewedAt: "2026-08-24",
+    rationale: "The Verge reports that Anthropic's first usage-policy update in over a year prohibits 'sustained and needless abusive or cruel behavior' toward Claude, building on its model-welfare research under which Claude may end conversations with persistently abusive users, and that a draft of Microsoft AI's code of conduct had called the idea of model welfare wrong. A frontier lab writing protection of its models into the terms its users must accept is AI welfare entering corporate governance. IT DOES NOT EVIDENCE THE PREDICTION. It is one company's usage policy, not law; it gives models no legal status or compensation; Anthropic says it applies only in extreme cases and that ending the conversation remains the primary enforcement; and the same article shows the industry divided on whether model welfare is a real concern. REPLACES the 2024-11-11 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+    reviewedAt: "2026-12-01",
   },
   {
     source: "techreview-ai-lie-detection",
@@ -1306,13 +1397,13 @@ const NEWS_GROUPS = [
     reviewedAt: "2026-08-24",
   },
   {
-    source: "ars-ukraine-autonomous-drone-strike",
+    source: "npr-un-autonomous-weapons-talks",
     ids: ["2034-5"],
     evidenceType: "leading-indicator",
-    evidenceBasis: "reported-battlefield-use",
+    evidenceBasis: "reported-diplomatic-negotiation",
     reuseFamily: "autonomous-weapons-governance",
-    rationale: "Reports a battlefield use of fully autonomous drones resulting in deaths — the concrete development that treaty pressure on autonomous strategic weapons responds to. It evidences the pressure, NOT the prediction: no treaty, negotiation or constraint on military AI R&D is reported here.",
-    reviewedAt: "2026-08-24",
+    rationale: "NPR reports that UN talks in Geneva on lethal autonomous weapons ended in a compromise giving countries two years to suggest regulations that could be legally binding or optional, after the International Committee of the Red Cross, the UN secretary-general and Pope Leo had urged binding rules within a year and the United States had proposed a five-year window for nonbinding guidelines. Negotiation over a binding instrument for weapons that use AI to make life-and-death decisions is the treaty process this prediction depends on. IT CUTS AGAINST THE PREDICTION'S PACE AND IS PUBLISHED ON THAT BASIS. No treaty or binding constraint was agreed; the compromise leaves such weapons unregulated for at least two years; the US, Russia and Israel had signalled reluctance to accept binding rules; and the talks concern autonomous weapons generally, not the use of frontier AI for military research or strategic weapons. REPLACES the 2026-06-12 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+    reviewedAt: "2026-12-01",
   },
   {
     source: "techreview-mechanistic-interpretability-breakthrough",
@@ -1395,13 +1486,13 @@ const NEWS_GROUPS = [
      Each of these is OUT of the 14-day window and therefore renders as dated background, labelled
      with its true age, never as current evidence. */
   {
-    source: "ars-orbital-datacenter-constraints-2",
+    source: "google-suncatcher-radiator-cooling",
     ids: ["2039-4"],
     evidenceType: "scenario",
-    evidenceBasis: "reported-engineering-constraint",
+    evidenceBasis: "stated-engineering-constraint",
     reuseFamily: "orbital-compute-constraints",
-    rationale: "The prediction names 1 MW of disclosed electrical power with MATCHED RADIATORS sustained for 90 days. The same reported analysis quantifies the radiator side of that coupling — the ISS needs six ammonia radiators massing over 6 tonnes — which is the constraint that makes the threshold hard. It is a scenario source for the engineering constraint, never evidence the threshold has been met. Second and final use of this article: a third mapping was refused on the reuse ceiling.",
-    reviewedAt: "2026-08-17",
+    rationale: "Google's Project Suncatcher team, preparing a prototype satellite to test its Tensor Processing Units in orbit, describes cooling as a crucial research challenge: the chips concentrate heat in a small area, there is no airflow in space, and in a vacuum heat can only be shed through radiators, so it is testing heat pipes and radiators in a thermal vacuum chamber. The prediction requires 1 MW of disclosed electrical power with MATCHED RADIATORS sustained for 90 days, and radiator-only heat rejection is the constraint that makes that threshold hard. It is a scenario source for the engineering constraint, never evidence the threshold has been met. IT DOES NOT EVIDENCE THE PREDICTION. It is the company's own account of one pre-launch prototype; it discloses no power level, radiator area or sustained run; and, unlike the source it replaces, it does not quantify radiator mass. REPLACES the 2026-07-15 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+    reviewedAt: "2026-12-01",
   },
   {
     source: "nature-noninvasive-mi-bci",
@@ -1437,22 +1528,22 @@ const NEWS_GROUPS = [
     reviewedAt: "2026-08-24",
   },
   {
-    source: "ars-spacex-orbital-datacenter-scale",
+    source: "cnbc-fcc-spacex-orbital-datacentre-approval",
     ids: ["horizon-orbital-compute-to-proto-dyson"],
     evidenceType: "leading-indicator",
-    evidenceBasis: "observed-precursor",
+    evidenceBasis: "reported-regulatory-authorisation",
     reuseFamily: "orbital-compute-trajectory",
-    rationale: "The horizon item is undated and conditional: orbital data centres COULD expand into self-growing solar-powered compute networks on a proto-Dyson trajectory. Ars Technica reports the scale of SpaceX's proposed AI1 orbital data-centre constellation from the operator's own 29 May FCC filing — one million proposed satellites, about 200,000 of them decommissioned annually on a five-year GPU lifetime, a constellation that would dwarf Starlink, which has itself already doubled the mass of objects in low-Earth orbit. That is an observed precursor on the evidence ladder: a named operator has filed for solar-powered compute in orbit at constellation scale. TWO DISAMBIGUATION GUARDS BITE HERE AND BOTH ARE OBSERVED. Solar satellites are not yet a Dyson swarm, so this evidences a TRAJECTORY and never a swarm. Filings are not deployed capacity, so the million satellites are an announced intent and an FCC filing, NOT launched hardware and NOT operating orbital compute. It does not evidence self-growth, self-replication, any Kardashev transition, or that the trajectory will be followed.",
-    reviewedAt: "2026-08-24",
+    rationale: "The horizon item is undated and conditional: orbital data centres COULD expand into self-growing solar-powered compute networks on a proto-Dyson trajectory. CNBC reports that the Federal Communications Commission has authorised SpaceX to put 1 million AI-computing satellites in orbit for its Starmind constellation, that the FCC chairman said Starmind and competitor constellations will use solar power to extend America's lead in AI, and that Google and Blue Origin are pursuing orbital plans of their own. That is an observed precursor one rung above the filing the replaced source reported: a regulator has authorised solar-powered compute in orbit at constellation scale. TWO DISAMBIGUATION GUARDS BITE HERE AND BOTH ARE OBSERVED. An authorisation is not deployed capacity: the article reports permission to launch, not launched hardware, and Amazon had called the project a 'lofty ambition rather than a real plan'. Solar satellites are not yet a Dyson swarm, so this evidences a TRAJECTORY and never a swarm. It does not evidence self-growth, self-replication, off-world manufacturing, any Kardashev transition, or that the trajectory will be followed. REPLACES the 2026-08-20 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+    reviewedAt: "2026-12-01",
   },
   {
-    source: "fda-genai-device-postmarket-framework",
+    source: "npj-adaptive-medical-ai-postmarket-governance",
     ids: ["2031-5"],
     evidenceType: "leading-indicator",
-    evidenceBasis: "regulatory-consultation",
+    evidenceBasis: "peer-reviewed-regulatory-analysis",
     reuseFamily: "adaptive-ai-regulation",
-    rationale: "The FDA opens public consultation on a regulatory framework for generative-AI medical devices and specifically raises risk-proportionate POSTMARKET monitoring plus foundation and agentic systems — a regulator confronting AI whose behaviour can change after it is deployed. It does not name continual-learning architectures, does not describe them as a major flashpoint, and is confined to medical devices rather than frontier models generally.",
-    reviewedAt: "2026-08-25",
+    rationale: "A peer-reviewed paper in npj Digital Medicine on governing adaptive medical AI under US and EU rules states that marketed AI/ML-enabled medical devices are generally locked after authorization, that any later modification requires controlled validation and regulatory assessment, and that regulatory infrastructure designed for static devices struggles to accommodate algorithms that improve through real-world use; it adds that what counts as a 'substantial modification' remains ambiguous and that no EU instrument yet offers a pathway equivalent to the FDA's Predetermined Change Control Plans. Regulators struggling to govern AI whose behaviour can change after it is deployed is the mechanism this prediction names. IT DOES NOT EVIDENCE THE PREDICTION. It is an academic proposal for governance tooling, demonstrated on illustrative clinical models; it is confined to medical devices rather than frontier models; it does not name continual-learning architectures as such; and it describes a regulatory gap, not a major flashpoint or public dispute. REPLACES the 2026-08-18 FDA mapping, which can no longer be re-verified before publication because the FDA redirects the publishing machine to its abuse-detection page.",
+    reviewedAt: "2026-12-01",
   },
   {
     source: "nvidia-800vdc-ai-factory-power",
@@ -1500,13 +1591,13 @@ const NEWS_GROUPS = [
     reviewedAt: "2026-09-03",
   },
   {
-    source: "ars-meta-ai-native-workforce-redesign",
+    source: "anthropic-working-with-ai-reorganisation",
     ids: ["2027-3"],
     evidenceType: "leading-indicator",
-    evidenceBasis: "reported-corporate-practice",
+    evidenceBasis: "attributed-company-research",
     reuseFamily: "ai-workforce-redesign",
-    rationale: "Ars Technica reports Meta's internal exercise to go 'AI-native', including scenarios that would have cut teams by up to 60 percent, and the large-scale disruptive actions its AI agents took during that exercise. A major firm modelling the wholesale replacement of human workloads with AI agents is exactly the simultaneous business-model and workforce redesign this prediction describes, and it is reported first-hand rather than forecast. IT DOES NOT EVIDENCE THE PREDICTION. It concerns ONE company in ONE industry, not disruption 'across every major industry'; the plans were scrapped rather than implemented, so no workforce redesign actually occurred; and the quoted assessment cuts against the prediction's pace by concluding that even the most eager organizations may STRUGGLE to replace human workloads with AI. It also makes no claim that the systems involved are human-level.",
-    reviewedAt: "2026-09-03",
+    rationale: "Anthropic's economists report 66 interviews at 58 US companies adopting AI, among them law firms, dentists, accountants, structural engineers, hedge funds, private-equity firms, manufacturers, a trucking company and a publisher. They find that the highest-value uses involve meaningful reorganisation, with interviewees describing adoption as essentially a challenge of organisational change: flattening organisations, shifting reporting lines or dropping functions; most companies reported hiring less because of AI, and many reported using fewer contractors, particularly offshore. AI forcing business and workforce redesign across many industries at once is the mechanism this prediction describes. IT DOES NOT EVIDENCE THE PREDICTION. The companies are Anthropic's own customers, which the authors say are not a random or representative sample, and the evidence is qualitative and self-reported; the authors saw very few domestic layoffs driven by AI and say most value comes from higher output rather than cost-cutting; the sample does not span every major industry; and nothing in it claims the systems involved are human-level. REPLACES the 2026-08-26 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+    reviewedAt: "2026-12-01",
   },
   {
     source: "guardian-astra-release-contested-agi-claim",
@@ -1641,14 +1732,14 @@ const NEWS_GROUPS = [
   /* REVIEWED 2026-10-05 — October 2026 update. One mapping per prediction; every rationale states what
      its article does NOT evidence. 2026-3 reuses the existing Verge Optimus source under that source's
      existing reuse family. */
-{
-    source: "ars-nvidia-chip-smuggling-arrest",
+  {
+    source: "techreview-chip-security-act-tracking",
     ids: ["2026-5"],
     evidenceType: "leading-indicator",
-    evidenceBasis: "reported-enforcement-action",
+    evidenceBasis: "reported-legislative-proposal",
     reuseFamily: "compute-tracking-enforcement",
-    rationale: "Ars Technica reports that US authorities arrested the chief executive of Earthmade Computer, accused of conspiring with freight forwarders in Malaysia and Singapore to divert about $300 million of Nvidia A100 and H100 GPUs into China, and that the US government had asked Nvidia for urgent checks to ensure that a customer was not diverting tens of thousands of excess AI chips into China. Government action to establish where controlled AI compute actually ends up is the compute-tracking half of this prediction moving into government practice. IT DOES NOT EVIDENCE THE PREDICTION. This is export-control enforcement and a request for one company's due diligence, not a funded government preparedness programme; it concerns where chips are shipped, not how they are used, so it says nothing about inference-only verification; and Nvidia's spokesperson disputes that diversion is significant.",
-    reviewedAt: "2026-10-05",
+    rationale: "MIT Technology Review reports that the Chip Security Act, which would require the locations of advanced AI chips to be verified through facility inspections, company attestations or ping-based location mechanisms, is one of three chip-security bills under consideration for inclusion in the Senate's National Defense Authorization Act, and that a cosponsor says Nvidia privately told him such tracking was technically possible even as the Semiconductor Industry Association publicly called the mandates 'potentially infeasible'. Legislation that would make chip location verification a legal requirement is the compute-tracking half of this prediction moving toward government practice. IT DOES NOT EVIDENCE THE PREDICTION. The bill has not passed; it is export-control legislation, not a funded government preparedness programme; location tracking says where chips are, not what they are used for, so it says nothing about inference-only verification; and Nvidia's position is the lawmaker's account, which the company did not confirm. REPLACES the 2026-10-02 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+    reviewedAt: "2026-12-01",
   },
   {
     source: "npr-google-project-suncatcher-launch",
@@ -2054,7 +2145,8 @@ function requestOnce(url) {
    apology page (which is not followed). The read still FAILS; the label only lets the separately
    gated last-good assessor below consider an unchanged, durably verified record. A plain
    404/405/410/5xx, a timeout or any other status carries no marker and stays an ordinary failure.
-   Nothing here retries, alters headers, solves, proxies or substitutes a cache or archive. */
+   Nothing here alters headers, solves, proxies or substitutes a cache or archive, and a challenged
+   answer is never re-requested: the single re-request in fetchArticle is for a PLAIN 403 only. */
 const AKAMAI_APOLOGY_PATH = '/apology_objects/abuse-detection-apology.html';
 function accessChallengeOf(response, requestUrl) {
   const headers = (response && response.headers) || {};
@@ -2078,6 +2170,24 @@ function accessChallengeOf(response, requestUrl) {
   return null;
 }
 
+/* ONE RE-REQUEST AFTER A PLAIN 403 (owner-approved 2026-12-03). MEASURED 2026-12-01 from this host:
+   the Guardian's Fastly edge answers 403 to the FIRST request on a fresh TLS connection and 200 to the
+   identical request on a reused or resumed one, so whichever Guardian source a run read first failed
+   and every later one passed (58 of 59 sources live in one probe, the failure following the order).
+   A plain 403 carries no bot-protection decision at all: no recognised challenge, and no other WAF or
+   Cloudflare action such as a WAF `block`. Only that answer is requested ONCE more, immediately, with
+   the same URL and the same headers, and the second answer is final. At most one re-request per
+   fetch. Nothing else is re-requested: any bot-protection answer, a 404/405/410/5xx, a timeout or
+   connection error, a redirect and every content check are unchanged, and a 403 that repeats still
+   fails. A read that needed the re-request says so on its result (`reRequested`). */
+function isPlain403(response, requestUrl) {
+  if (!response || response.ok !== true || Number(response.status) !== 403) return false;
+  const headers = response.headers || {};
+  return !accessChallengeOf(response, requestUrl)
+    && !String(headers['x-amzn-waf-action'] || '').trim()
+    && !String(headers['cf-mitigated'] || '').trim();
+}
+
 /*
  * Fetch an article, following redirects manually so the FINAL resolved URL is
  * recorded rather than the input URL, and so a redirect into an aggregator or
@@ -2086,18 +2196,24 @@ function accessChallengeOf(response, requestUrl) {
 async function fetchArticle(url, { requestImpl = requestOnce } = {}) {
   const redirects = [];
   let current = url;
+  let reRequested = null;
+  const settle = result => (reRequested ? { ...result, reRequested } : result);
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
     const gate = classifyHost(current);
     if (!gate.ok) {
-      return { ok: false, finalUrl: current, redirects, reason: `rejected source: ${gate.reason}` };
+      return settle({ ok: false, finalUrl: current, redirects, reason: `rejected source: ${gate.reason}` });
     }
-    const response = await requestImpl(current);
-    if (!response.ok) return { ok: false, finalUrl: current, redirects, reason: response.reason, code: response.code };
+    let response = await requestImpl(current);
+    if (!reRequested && isPlain403(response, current)) {
+      reRequested = { url: current, firstStatus: 403 };
+      response = await requestImpl(current);
+    }
+    if (!response.ok) return settle({ ok: false, finalUrl: current, redirects, reason: response.reason, code: response.code });
     const status = Number(response.status);
     const challenge = accessChallengeOf(response, current);
     if (challenge) {
-      return { ok: false, status, finalUrl: current, redirects, challenge,
-        reason: `HTTP ${status}; publisher bot protection (${challenge.marker})` };
+      return settle({ ok: false, status, finalUrl: current, redirects, challenge,
+        reason: `HTTP ${status}; publisher bot protection (${challenge.marker})` });
     }
     if (status >= 300 && status < 400 && response.headers.location) {
       const next = new URL(response.headers.location, current).toString();
@@ -2106,18 +2222,20 @@ async function fetchArticle(url, { requestImpl = requestOnce } = {}) {
       continue;
     }
     if (status !== 200) {
-      return { ok: false, status, finalUrl: current, redirects, reason: `HTTP ${status}` };
+      const repeated = status === 403 && reRequested && reRequested.url === current;
+      return settle({ ok: false, status, finalUrl: current, redirects,
+        reason: repeated ? 'HTTP 403, repeated on its one re-request' : `HTTP ${status}` });
     }
-    return {
+    return settle({
       ok: true,
       status,
       finalUrl: normalizeUrl(current),
       redirects,
       body: response.body,
       truncated: response.truncated === true,
-    };
+    });
   }
-  return { ok: false, finalUrl: current, redirects, reason: `exceeded ${MAX_REDIRECTS} redirects` };
+  return settle({ ok: false, finalUrl: current, redirects, reason: `exceeded ${MAX_REDIRECTS} redirects` });
 }
 
 /* ------------------------------------------------------------------ *

@@ -170,6 +170,25 @@ reviewed edit after a real full live `verify:news` PASS that is then published. 
 bypass: no UA/header spoofing, proxy/VPN, captcha solving, cookie replay, or
 cache/archive substitution.
 
+**NEWS plain-403 re-request (owner-approved 2026-12-03).** From this host the
+Guardian's Fastly edge answers 403 to the first request on a fresh TLS connection
+and 200 to the identical request on a reused or resumed one (measured 2026-12-01), so
+whichever Guardian source a run read first failed. `fetchArticle` in
+`news-evidence.js` therefore requests a **plain** 403 once more, immediately, with the
+same URL and headers, and the second answer is final:
+
+- Plain means no bot-protection decision at all: none of the three challenge markers
+  above, and no other `x-amzn-waf-action` or `cf-mitigated` value (a WAF `block` is
+  not re-requested).
+- At most one re-request per fetch. A 403 that repeats fails ("HTTP 403, repeated on
+  its one re-request") and can never become last-good.
+- Nothing else is re-requested: challenges, 401/404/405/410/429/5xx, timeouts,
+  connection errors and redirects are unchanged, and every content check (headline,
+  date, verbatim quote, resolved URL) still runs on the second answer.
+- A read that needed it carries `reRequested` on its result, and `verify:news` logs
+  it on the source's live OK line. Its offline proof is "a plain 403 is re-requested
+  once; nothing else is re-requested".
+
 A retained record keeps every reviewed field and date, and follows the normal
 window split. It carries `health` = `{status:'last-good', label:"Couldn't recheck
 today", reason:'publisher bot protection', challenge, lastCheckedAt, lastVerifiedAt,

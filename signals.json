@@ -6690,8 +6690,8 @@
     "schemaVersion": 1,
     "sha256": "261cab8ab38a2358988f823d61eaec68ba0f31ed02b180114f5a2223ce5dec8b"
   },
-  "updated": "2026-11-21T20:55:58.668Z",
-  "note": "0 predictions carry one reviewed item of direct evidence: an authoritative news article fetched and quote-checked at publication, labeled direct, scenario or leading-indicator, and recorded with what it does not establish. 43 predictions have no qualifying source published inside the 14-day window and are recorded as uncited rather than evidenced by something weaker. Reuse is restricted to reviewed compatible concept families; a source cited by more than one prediction is counted once.",
+  "updated": "2026-12-03T09:45:59.855Z",
+  "note": "4 predictions carry one reviewed item of direct evidence: an authoritative news article fetched and quote-checked at publication, labeled direct, scenario or leading-indicator, and recorded with what it does not establish. 43 predictions have no qualifying source published inside the 14-day window and are recorded as uncited rather than evidenced by something weaker. Reuse is restricted to reviewed compatible concept families; a source cited by more than one prediction is counted once.",
   "source": "news-verified",
   "sourceStatus": {
     "mode": "news-verified",
@@ -6723,9 +6723,9 @@
       "reason": "x-evidence-retired-2026-08-13"
     }
   ],
-  "sourceFetchedAt": "2026-11-21T20:55:24.339Z",
+  "sourceFetchedAt": "2026-12-03T09:45:21.259Z",
   "sourceFresh": true,
-  "newestItemAt": null,
+  "newestItemAt": "2026-11-25T18:22:59.000Z",
   "uncited": {
     "windowDays": 14,
     "count": 43,
@@ -6734,308 +6734,308 @@
         "id": "2027-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.657Z",
+        "searchedAt": "2026-12-03T09:45:59.837Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2027-2": {
         "id": "2027-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.657Z",
+        "searchedAt": "2026-12-03T09:45:59.837Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2027-4": {
         "id": "2027-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.657Z",
+        "searchedAt": "2026-12-03T09:45:59.838Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2028-7": {
         "id": "2028-7",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.659Z",
+        "searchedAt": "2026-12-03T09:45:59.839Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2029-0": {
         "id": "2029-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.659Z",
+        "searchedAt": "2026-12-03T09:45:59.839Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2029-3": {
         "id": "2029-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.839Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2029-5": {
         "id": "2029-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.840Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2030-1": {
         "id": "2030-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.840Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2030-2": {
         "id": "2030-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.840Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2031-0": {
         "id": "2031-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2031-1": {
         "id": "2031-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2031-2": {
         "id": "2031-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-0": {
         "id": "2032-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-2": {
         "id": "2032-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-4": {
         "id": "2032-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2032-5": {
         "id": "2032-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-0": {
         "id": "2033-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-1": {
         "id": "2033-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-2": {
         "id": "2033-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.660Z",
+        "searchedAt": "2026-12-03T09:45:59.841Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2033-5": {
         "id": "2033-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.842Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2034-1": {
         "id": "2034-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.842Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2034-3": {
         "id": "2034-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.842Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2034-4": {
         "id": "2034-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.842Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2035-2": {
         "id": "2035-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.843Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2035-3": {
         "id": "2035-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.843Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2035-4": {
         "id": "2035-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.843Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-2": {
         "id": "2036-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.843Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-3": {
         "id": "2036-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.843Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-4": {
         "id": "2036-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.843Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2036-5": {
         "id": "2036-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.661Z",
+        "searchedAt": "2026-12-03T09:45:59.843Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2037-2": {
         "id": "2037-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2037-4": {
         "id": "2037-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2037-5": {
         "id": "2037-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2038-3": {
         "id": "2038-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2038-4": {
         "id": "2038-4",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-0": {
         "id": "2039-0",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-2": {
         "id": "2039-2",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-3": {
         "id": "2039-3",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2039-5": {
         "id": "2039-5",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.844Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "2040-1": {
         "id": "2040-1",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.662Z",
+        "searchedAt": "2026-12-03T09:45:59.845Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "horizon-kardashev-energy-scaling": {
         "id": "horizon-kardashev-energy-scaling",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.663Z",
+        "searchedAt": "2026-12-03T09:45:59.845Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "horizon-transcension-hypothesis": {
         "id": "horizon-transcension-hypothesis",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.663Z",
+        "searchedAt": "2026-12-03T09:45:59.845Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       },
       "horizon-ruliad-testable-physics": {
         "id": "horizon-ruliad-testable-physics",
         "reason": "no-qualifying-source-in-window",
         "windowDays": 14,
-        "searchedAt": "2026-11-21T20:55:58.663Z",
+        "searchedAt": "2026-12-03T09:45:59.845Z",
         "statement": "No authoritative source published in the last 14 days was found for this prediction. Nothing older, adjacent or unreviewed has been substituted."
       }
     }
   },
   "context": {
     "windowDays": 14,
-    "count": 60,
+    "count": 56,
     "items": {
       "2026-0": {
         "id": "news:microsoft-computer-use-agent-worlds",
@@ -7054,7 +7054,7 @@
         "articleDate": "2026-07-30T17:00:00.000Z",
         "publishedAt": "2026-07-30T17:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 114,
+        "ageDays": 126,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "30 Jul 2026",
@@ -7085,7 +7085,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "48e66aedf1cfdbc65d5bca30a827e6ca6e59544261abeda33c6a0511e93f272d"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 114 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 126 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-1": {
         "id": "news:bbc-openai-agent-internal-evaluation-breach",
@@ -7104,7 +7104,7 @@
         "articleDate": "2026-09-24T14:08:38.298Z",
         "publishedAt": "2026-09-24T14:08:38.298Z",
         "publishedAtSource": "page",
-        "ageDays": 58,
+        "ageDays": 70,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "24 Sept 2026",
@@ -7135,7 +7135,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "c0b53b431635099f89ddf6bcf4640ab1d6ce27a24140c524a1f9493ece1eeddc"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 58 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 70 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-2": {
         "id": "news:cnbc-ai-lab-lobbying-gap",
@@ -7154,7 +7154,7 @@
         "articleDate": "2026-07-21T16:30:11.000Z",
         "publishedAt": "2026-07-21T16:30:11.000Z",
         "publishedAtSource": "page",
-        "ageDays": 123,
+        "ageDays": 135,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "21 Jul 2026",
@@ -7185,7 +7185,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "f98b909c3fade7ab06b527fb2342b6b4fc3ca08942067982a968fe8d7c273de5"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 123 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 135 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-3": {
         "id": "news:verge-tesla-optimus-production-rate",
@@ -7204,7 +7204,7 @@
         "articleDate": "2026-09-25T17:01:36.000Z",
         "publishedAt": "2026-09-25T17:01:36.000Z",
         "publishedAtSource": "page",
-        "ageDays": 57,
+        "ageDays": 69,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "25 Sept 2026",
@@ -7235,7 +7235,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "e94133b0b4ad94aff8227e02d8714094b0266467086942740d1df9683a1b67e7"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 57 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 69 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-4": {
         "id": "news:ec-ai-act-enforcement-august",
@@ -7254,7 +7254,7 @@
         "articleDate": "2026-08-02T00:00:00.000Z",
         "publishedAt": "2026-08-02T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 112,
+        "ageDays": 123,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "02 Aug 2026",
@@ -7285,46 +7285,46 @@
           "lastVerifiedAt": "2026-08-13",
           "textSha256": "48cda069c6afe2e42f715ee6d96b89eab7e1dbc34aaffd1f9ad7ed29e8df889e"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 112 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 123 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-5": {
-        "id": "news:ars-nvidia-chip-smuggling-arrest",
-        "sourceKey": "https://arstechnica.com/tech-policy/2026/10/us-arrests-tech-ceo-accused-of-smuggling-300m-in-nvidia-chips-into-china",
+        "id": "news:techreview-chip-security-act-tracking",
+        "sourceKey": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking",
         "channel": "context",
         "kind": "news",
         "evidenceOwner": "news",
         "evidenceMedium": "news",
-        "publisher": "Ars Technica",
-        "publisherHost": "arstechnica.com",
-        "byline": "Ashley Belanger",
-        "headline": "US arrests tech CEO accused of smuggling $300M in Nvidia chips into China",
-        "quote": "Nvidia told Bloomberg it wouldn’t comment on whether it has conducted the urgent checks the US government requested to ensure Megaspeed wasn’t diverting tens of thousands of excess AI chips into China.",
-        "text": "Nvidia told Bloomberg it wouldn’t comment on whether it has conducted the urgent checks the US government requested to ensure Megaspeed wasn’t diverting tens of thousands of excess AI chips into China.",
-        "url": "https://arstechnica.com/tech-policy/2026/10/us-arrests-tech-ceo-accused-of-smuggling-300m-in-nvidia-chips-into-china/",
-        "articleDate": "2026-10-02T18:39:36.000Z",
-        "publishedAt": "2026-10-02T18:39:36.000Z",
+        "publisher": "MIT Technology Review",
+        "publisherHost": "technologyreview.com",
+        "byline": "James O'Donnell",
+        "headline": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
+        "quote": "The Chip Security Act as drafted would require a mechanism to track the locations of chips, either by inspections of facilities, attestations by companies, or ping-based location mechanisms.",
+        "text": "The Chip Security Act as drafted would require a mechanism to track the locations of chips, either by inspections of facilities, attestations by companies, or ping-based location mechanisms.",
+        "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
+        "articleDate": "2026-11-12T20:16:24.000Z",
+        "publishedAt": "2026-11-12T20:16:24.000Z",
         "publishedAtSource": "page",
-        "ageDays": 50,
-        "ageBucket": "31-90d",
+        "ageDays": 21,
+        "ageBucket": "15-30d",
         "windowDays": 14,
-        "date": "02 Oct 2026",
+        "date": "12 Nov 2026",
         "sourceQuality": "primary-news-organization",
         "evidenceType": "leading-indicator",
-        "mappingRationale": "Ars Technica reports that US authorities arrested the chief executive of Earthmade Computer, accused of conspiring with freight forwarders in Malaysia and Singapore to divert about $300 million of Nvidia A100 and H100 GPUs into China, and that the US government had asked Nvidia for urgent checks to ensure that a customer was not diverting tens of thousands of excess AI chips into China. Government action to establish where controlled AI compute actually ends up is the compute-tracking half of this prediction moving into government practice. IT DOES NOT EVIDENCE THE PREDICTION. This is export-control enforcement and a request for one company's due diligence, not a funded government preparedness programme; it concerns where chips are shipped, not how they are used, so it says nothing about inference-only verification; and Nvidia's spokesperson disputes that diversion is significant.",
+        "mappingRationale": "MIT Technology Review reports that the Chip Security Act, which would require the locations of advanced AI chips to be verified through facility inspections, company attestations or ping-based location mechanisms, is one of three chip-security bills under consideration for inclusion in the Senate's National Defense Authorization Act, and that a cosponsor says Nvidia privately told him such tracking was technically possible even as the Semiconductor Industry Association publicly called the mandates 'potentially infeasible'. Legislation that would make chip location verification a legal requirement is the compute-tracking half of this prediction moving toward government practice. IT DOES NOT EVIDENCE THE PREDICTION. The bill has not passed; it is export-control legislation, not a funded government preparedness programme; location tracking says where chips are, not what they are used for, so it says nothing about inference-only verification; and Nvidia's position is the lawmaker's account, which the company did not confirm. REPLACES the 2026-10-02 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
         "reuseFamily": "compute-tracking-enforcement",
         "matchMethod": "reviewed-news",
         "reviewed": true,
-        "reviewedAt": "2026-10-05",
-        "lastVerifiedAt": "2026-10-05",
+        "reviewedAt": "2026-12-01",
+        "lastVerifiedAt": "2026-12-01",
         "maps": "Compute tracking and inference-only verification move from niche research into government preparedness programs",
         "provenance": {
           "evidenceOwner": "news",
-          "publisher": "Ars Technica",
-          "publisherHost": "arstechnica.com",
-          "byline": "Ashley Belanger",
-          "publishedAt": "2026-10-02T18:39:36.000Z",
+          "publisher": "MIT Technology Review",
+          "publisherHost": "technologyreview.com",
+          "byline": "James O'Donnell",
+          "publishedAt": "2026-11-12T20:16:24.000Z",
           "publishedAtSource": "page",
-          "retrievedAt": "2026-10-05",
+          "retrievedAt": "2026-12-01",
           "sourceQuality": "primary-news-organization",
           "verifiedThrough": "live-fetch+quote-match",
           "sourceChain": [
@@ -7332,10 +7332,10 @@
             "metadata-extract",
             "quote-match"
           ],
-          "lastVerifiedAt": "2026-10-05",
-          "textSha256": "63024d3e1769cb3187a2311f628853ac01216bd0515779af463d55492c5d7744"
+          "lastVerifiedAt": "2026-12-01",
+          "textSha256": "c18221e83113fa2649d6d9e5815795761d7eb6e6b30f3a44df2f7011a8ca142a"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 50 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 21 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-6": {
         "id": "news:guardian-astra-release-contested-agi-claim",
@@ -7354,8 +7354,8 @@
         "articleDate": "2026-09-03T18:24:42.000Z",
         "publishedAt": "2026-09-03T18:24:42.000Z",
         "publishedAtSource": "page",
-        "ageDays": 79,
-        "ageBucket": "31-90d",
+        "ageDays": 91,
+        "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "03 Sept 2026",
         "sourceQuality": "primary-news-organization",
@@ -7385,7 +7385,7 @@
           "lastVerifiedAt": "2026-09-12T23:01:39.806Z",
           "textSha256": "933e209e124547d97cad56b5d53cac6802891a6af9ec8066bde5dfcc56670ac0"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 79 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 91 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-7": {
         "id": "news:techreview-bci-trials-taking-off",
@@ -7404,7 +7404,7 @@
         "articleDate": "2026-06-19T09:00:00.000Z",
         "publishedAt": "2026-06-19T09:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 155,
+        "ageDays": 167,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "19 Jun 2026",
@@ -7435,7 +7435,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "30170e5c7fbba96ef291ed5344a07285373855715e4120e30a408a594fecf7be"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 155 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 167 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2026-8": {
         "id": "news:npr-google-project-suncatcher-launch",
@@ -7454,7 +7454,7 @@
         "articleDate": "2026-10-01T00:00:00.000Z",
         "publishedAt": "2026-10-01T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 52,
+        "ageDays": 63,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "01 Oct 2026",
@@ -7485,107 +7485,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "2ecb953a2ba9b9dd4d34e3b5c2908b0f3be514fe8139e254858783ab73ce0065"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 52 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
-      },
-      "2027-1": {
-        "id": "news:ars-coding-agents-burnout-limits",
-        "sourceKey": "https://arstechnica.com/information-technology/2026/01/10-things-i-learned-from-burning-myself-out-with-ai-coding-agents",
-        "channel": "context",
-        "kind": "news",
-        "evidenceOwner": "news",
-        "evidenceMedium": "news",
-        "publisher": "Ars Technica",
-        "publisherHost": "arstechnica.com",
-        "byline": "Benj Edwards",
-        "headline": "10 things I learned from burning myself out with AI coding agents",
-        "quote": "Even with that impression, though, I know these are hobby projects, and the limitations of coding agents lead me to believe that veteran software developers probably shouldn’t fear losing their jobs to these tools any time soon.",
-        "text": "Even with that impression, though, I know these are hobby projects, and the limitations of coding agents lead me to believe that veteran software developers probably shouldn’t fear losing their jobs to these tools any…",
-        "url": "https://arstechnica.com/information-technology/2026/01/10-things-i-learned-from-burning-myself-out-with-ai-coding-agents/",
-        "articleDate": "2026-01-19T12:00:45.000Z",
-        "publishedAt": "2026-01-19T12:00:45.000Z",
-        "publishedAtSource": "page",
-        "ageDays": 306,
-        "ageBucket": "91-365d",
-        "windowDays": 14,
-        "date": "19 Jan 2026",
-        "sourceQuality": "primary-news-organization",
-        "evidenceType": "leading-indicator",
-        "mappingRationale": "A named Ars Technica journalist reports sustained hands-on use of AI coding agents and concludes their present limitations mean veteran developers should not expect to be replaced soon. It evidences the current state of end-to-end AI software production and, on its face, that the prediction has NOT yet occurred; it is not evidence that it will.",
-        "reuseFamily": "ai-software-production",
-        "matchMethod": "reviewed-news",
-        "reviewed": true,
-        "reviewedAt": "2026-08-24",
-        "lastVerifiedAt": "2026-08-24",
-        "maps": "Most production software is written end-to-end by AI, with humans specifying goals and reviewing exceptions",
-        "provenance": {
-          "evidenceOwner": "news",
-          "publisher": "Ars Technica",
-          "publisherHost": "arstechnica.com",
-          "byline": "Benj Edwards",
-          "publishedAt": "2026-01-19T12:00:45.000Z",
-          "publishedAtSource": "page",
-          "retrievedAt": "2026-08-24",
-          "sourceQuality": "primary-news-organization",
-          "verifiedThrough": "live-fetch+quote-match",
-          "sourceChain": [
-            "live-fetch",
-            "metadata-extract",
-            "quote-match"
-          ],
-          "lastVerifiedAt": "2026-08-24",
-          "textSha256": "72dec099aa537b94a2e6a42cb101f0a2b0ee637c934aead263c7d690736dbe80"
-        },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 306 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
-      },
-      "2027-3": {
-        "id": "news:ars-meta-ai-native-workforce-redesign",
-        "sourceKey": "https://arstechnica.com/ai/2026/08/metas-scrapped-plans-to-go-ai-native-included-slashing-teams-by-60-percent",
-        "channel": "context",
-        "kind": "news",
-        "evidenceOwner": "news",
-        "evidenceMedium": "news",
-        "publisher": "Ars Technica",
-        "publisherHost": "arstechnica.com",
-        "byline": "Scharon Harding",
-        "headline": "AI agents meant to replace Meta workers made “large-scale, disruptive actions”",
-        "quote": "Meta’s case suggests that even some of the most eager organizations may struggle to replace various human workloads with AI while also highlighting the risks of overzealous AI projects.",
-        "text": "Meta’s case suggests that even some of the most eager organizations may struggle to replace various human workloads with AI while also highlighting the risks of overzealous AI projects.",
-        "url": "https://arstechnica.com/ai/2026/08/metas-scrapped-plans-to-go-ai-native-included-slashing-teams-by-60-percent/",
-        "articleDate": "2026-08-26T21:25:27.000Z",
-        "publishedAt": "2026-08-26T21:25:27.000Z",
-        "publishedAtSource": "page",
-        "ageDays": 87,
-        "ageBucket": "31-90d",
-        "windowDays": 14,
-        "date": "26 Aug 2026",
-        "sourceQuality": "primary-news-organization",
-        "evidenceType": "leading-indicator",
-        "mappingRationale": "Ars Technica reports Meta's internal exercise to go 'AI-native', including scenarios that would have cut teams by up to 60 percent, and the large-scale disruptive actions its AI agents took during that exercise. A major firm modelling the wholesale replacement of human workloads with AI agents is exactly the simultaneous business-model and workforce redesign this prediction describes, and it is reported first-hand rather than forecast. IT DOES NOT EVIDENCE THE PREDICTION. It concerns ONE company in ONE industry, not disruption 'across every major industry'; the plans were scrapped rather than implemented, so no workforce redesign actually occurred; and the quoted assessment cuts against the prediction's pace by concluding that even the most eager organizations may STRUGGLE to replace human workloads with AI. It also makes no claim that the systems involved are human-level.",
-        "reuseFamily": "ai-workforce-redesign",
-        "matchMethod": "reviewed-news",
-        "reviewed": true,
-        "reviewedAt": "2026-09-03",
-        "lastVerifiedAt": "2026-09-03",
-        "maps": "Human-level AI becomes operationally disruptive across every major industry, forcing simultaneous business-model and workforce redesign",
-        "provenance": {
-          "evidenceOwner": "news",
-          "publisher": "Ars Technica",
-          "publisherHost": "arstechnica.com",
-          "byline": "Scharon Harding",
-          "publishedAt": "2026-08-26T21:25:27.000Z",
-          "publishedAtSource": "page",
-          "retrievedAt": "2026-09-03",
-          "sourceQuality": "primary-news-organization",
-          "verifiedThrough": "live-fetch+quote-match",
-          "sourceChain": [
-            "live-fetch",
-            "metadata-extract",
-            "quote-match"
-          ],
-          "lastVerifiedAt": "2026-09-03",
-          "textSha256": "a04b7d226b3e3a569818d13bbffb2809dd8f69fd808b30d912a6ae576f65b5a8"
-        },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 87 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 63 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2027-5": {
         "id": "news:guardian-queensland-anthropic-datacentre",
@@ -7604,7 +7504,7 @@
         "articleDate": "2026-10-04T14:00:29.000Z",
         "publishedAt": "2026-10-04T14:00:29.000Z",
         "publishedAtSource": "page",
-        "ageDays": 48,
+        "ageDays": 60,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "04 Oct 2026",
@@ -7635,7 +7535,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "8775bbf24904881776333b7159df5e8e117ef125b5a5cebf4caa8186f13108ef"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 48 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 60 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-0": {
         "id": "news:guardian-georgia-ai-ballot-secrecy",
@@ -7654,7 +7554,7 @@
         "articleDate": "2026-10-02T18:57:05.000Z",
         "publishedAt": "2026-10-02T18:57:05.000Z",
         "publishedAtSource": "page",
-        "ageDays": 50,
+        "ageDays": 62,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "02 Oct 2026",
@@ -7685,7 +7585,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "6ae19e669595b91a94bfd91f85c89acd0e8fe73323176f2bcfaeaaaeba5751b5"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 50 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 62 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-1": {
         "id": "news:challenger-ai-labour-market",
@@ -7704,7 +7604,7 @@
         "articleDate": "2026-08-06T09:30:00.000Z",
         "publishedAt": "2026-08-06T09:30:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 107,
+        "ageDays": 119,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "06 Aug 2026",
@@ -7735,46 +7635,46 @@
           "lastVerifiedAt": "2026-08-13",
           "textSha256": "65c1f4a1c9375966e5d9af23a0db47d185c8aad83c9b0f01d8765f2985ef5d80"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 107 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 119 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-2": {
-        "id": "news:guardian-hollywood-ai-training-agencies",
-        "sourceKey": "https://www.theguardian.com/technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs",
+        "id": "news:techreview-dead-startup-data-rl-gyms",
+        "sourceKey": "https://www.technologyreview.com/2026/10/13/1145755/ai-labs-buying-data-from-dead-startups-to-train-models",
         "channel": "context",
         "kind": "news",
         "evidenceOwner": "news",
         "evidenceMedium": "news",
-        "publisher": "the Guardian",
-        "publisherHost": "theguardian.com",
-        "byline": null,
-        "headline": "‘Digging the grave of my profession’: the Hollywood creatives training AI to do their jobs",
-        "quote": "With feelings ranging from fatalism to guilt, the creatives have signed up with some of the booming training agencies, which have contracts with the biggest AI companies including Anthropic and OpenAI, to pass on hard-won human skills in industries such as finance, health, law and social work.",
-        "text": "With feelings ranging from fatalism to guilt, the creatives have signed up with some of the booming training agencies, which have contracts with the biggest AI companies including Anthropic and OpenAI, to pass on hard…",
-        "url": "https://www.theguardian.com/technology/2026/aug/22/the-hollywood-creatives-training-ai-to-do-their-jobs",
-        "articleDate": "2026-08-22T06:00:55.000Z",
-        "publishedAt": "2026-08-22T06:00:55.000Z",
+        "publisher": "MIT Technology Review",
+        "publisherHost": "technologyreview.com",
+        "byline": "Matthew King",
+        "headline": "AI labs are buying data from dead startups to train their models",
+        "quote": "Surge AI, for example, buys data to build “reinforcement-learning gyms” where clients’ AI agents practice tasks—think debugging a complex IT architecture or drafting appellate briefs.",
+        "text": "Surge AI, for example, buys data to build “reinforcement-learning gyms” where clients’ AI agents practice tasks—think debugging a complex IT architecture or drafting appellate briefs.",
+        "url": "https://www.technologyreview.com/2026/10/13/1145755/ai-labs-buying-data-from-dead-startups-to-train-models/",
+        "articleDate": "2026-10-13T09:00:00.000Z",
+        "publishedAt": "2026-10-13T09:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 92,
-        "ageBucket": "91-365d",
+        "ageDays": 51,
+        "ageBucket": "31-90d",
         "windowDays": 14,
-        "date": "22 Aug 2026",
+        "date": "13 Oct 2026",
         "sourceQuality": "primary-news-organization",
         "evidenceType": "leading-indicator",
-        "mappingRationale": "The Guardian reports specialised training agencies under contract to frontier labs recruiting working professionals to transfer their craft into AI systems. That is the profession-by-profession expert-interview pipeline the prediction describes, observed in one industry; it does not evidence the industrialisation of that pipeline across professions, nor the use of deployment data or trained environments.",
+        "mappingRationale": "MIT Technology Review reports a growing trade in the workplace data of failed startups, from code bases to emails, chats and documents, whose buyers include foundation AI labs, vendors that build simulated workspaces for AI training and tech companies building their own models; Surge AI buys such archives to build 'reinforcement-learning gyms' where AI agents practise professional tasks such as debugging IT architecture or drafting appellate briefs, and Google paid $10 million for Spirit Airlines' decades of operational data. Real working records turned into training environments for professional tasks is the environments-and-operational-data side of the profession-by-profession training this prediction describes. IT DOES NOT EVIDENCE THE PREDICTION. The article concerns data purchases, not expert interviews; it describes vendors and one company's purchase, not a frontier lab's profession-by-profession programme; the data comes from defunct companies, not from deployed models; and it reports that no company has yet released tests comparing training on real-world data with the alternatives. REPLACES the 2026-08-22 Guardian mapping, which can no longer be re-verified before publication because the Guardian refuses that article to the publishing machine (HTTP 403).",
         "reuseFamily": "profession-training-pipelines",
         "matchMethod": "reviewed-news",
         "reviewed": true,
-        "reviewedAt": "2026-08-24",
-        "lastVerifiedAt": "2026-08-24",
+        "reviewedAt": "2026-12-01",
+        "lastVerifiedAt": "2026-12-01",
         "maps": "Frontier labs industrialize profession-by-profession training using expert interviews, environments and deployment data",
         "provenance": {
           "evidenceOwner": "news",
-          "publisher": "the Guardian",
-          "publisherHost": "theguardian.com",
-          "byline": null,
-          "publishedAt": "2026-08-22T06:00:55.000Z",
+          "publisher": "MIT Technology Review",
+          "publisherHost": "technologyreview.com",
+          "byline": "Matthew King",
+          "publishedAt": "2026-10-13T09:00:00.000Z",
           "publishedAtSource": "page",
-          "retrievedAt": "2026-08-24",
+          "retrievedAt": "2026-12-01",
           "sourceQuality": "primary-news-organization",
           "verifiedThrough": "live-fetch+quote-match",
           "sourceChain": [
@@ -7782,10 +7682,10 @@
             "metadata-extract",
             "quote-match"
           ],
-          "lastVerifiedAt": "2026-08-24",
-          "textSha256": "2749302f202fec3c51aa385182d14497448757e55b47daa4615eb21a8b87c6c2"
+          "lastVerifiedAt": "2026-12-01",
+          "textSha256": "6b67933bfe46facbf766e9e20ce0dc88733b2c39fc1c7d489d350d407719e7d0"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 92 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 51 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-3": {
         "id": "news:npr-clayton-ai-czar-white-house-accord",
@@ -7804,7 +7704,7 @@
         "articleDate": "2026-10-04T00:00:00.000Z",
         "publishedAt": "2026-10-04T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 49,
+        "ageDays": 60,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "04 Oct 2026",
@@ -7835,7 +7735,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "fedfeddcc1100c62e0fe1b4fada656366eecbb96041660dd4bf987d2f642cc56"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 49 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 60 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-4": {
         "id": "news:constructiondive-saline-datacentre-project-financing",
@@ -7854,7 +7754,7 @@
         "articleDate": "2026-06-04T00:00:00.000Z",
         "publishedAt": "2026-06-04T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 171,
+        "ageDays": 182,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "04 Jun 2026",
@@ -7885,7 +7785,7 @@
           "lastVerifiedAt": "2026-09-21T22:56:51.858Z",
           "textSha256": "443f8abd9448d97189e8cc8ef2c562df7e95292d8e2251cc7458fe6a660f675a"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 171 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 182 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-5": {
         "id": "news:techreview-recursive-self-improvement-timing",
@@ -7904,7 +7804,7 @@
         "articleDate": "2026-08-18T09:00:00.000Z",
         "publishedAt": "2026-08-18T09:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 95,
+        "ageDays": 107,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "18 Aug 2026",
@@ -7935,7 +7835,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "c59e1b1f5980d3b725de4b86d3171eb0b8207c8cc127b87935777caee40fdc59"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 95 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 107 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2028-6": {
         "id": "news:bbc-un-ai-standards-us-rejects",
@@ -7954,7 +7854,7 @@
         "articleDate": "2026-09-23T22:23:09.737Z",
         "publishedAt": "2026-09-23T22:23:09.737Z",
         "publishedAtSource": "page",
-        "ageDays": 59,
+        "ageDays": 70,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "23 Sept 2026",
@@ -7985,7 +7885,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "a446d0d405874967c30e1cecb3766c73de7c326314263e9eb09583f19c5a108f"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 59 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 70 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2029-1": {
         "id": "news:cnbc-us-china-ai-talks",
@@ -8004,7 +7904,7 @@
         "articleDate": "2026-07-21T10:44:15.000Z",
         "publishedAt": "2026-07-21T10:44:15.000Z",
         "publishedAtSource": "page",
-        "ageDays": 123,
+        "ageDays": 135,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "21 Jul 2026",
@@ -8035,7 +7935,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "5cd38d689c422602feec6ba363474cfbe3c5e5469b91fe57b674841ccb20083e"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 123 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 135 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2029-2": {
         "id": "news:npr-ai-freeze-china-compliance-debate",
@@ -8054,7 +7954,7 @@
         "articleDate": "2026-09-23T00:00:00.000Z",
         "publishedAt": "2026-09-23T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 60,
+        "ageDays": 71,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "23 Sept 2026",
@@ -8085,7 +7985,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "78b56f6c240f38271665250fdcdfa755c78415114d1eeed00d7279b91a69a743"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 60 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 71 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2029-4": {
         "id": "news:nist-ai-consortium-expansion",
@@ -8104,7 +8004,7 @@
         "articleDate": "2026-05-29T12:00:00.000Z",
         "publishedAt": "2026-05-29T12:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 176,
+        "ageDays": 188,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "29 May 2026",
@@ -8135,7 +8035,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "c76fb921379079e47941c034e282569c33f4f1ad9436e1fab373581e802d92f2"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 176 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 188 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2029-6": {
         "id": "news:bbc-boe-ai-market-shocks-warning",
@@ -8154,7 +8054,7 @@
         "articleDate": "2026-10-01T04:03:17.123Z",
         "publishedAt": "2026-10-01T04:03:17.123Z",
         "publishedAtSource": "page",
-        "ageDays": 52,
+        "ageDays": 63,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "01 Oct 2026",
@@ -8185,7 +8085,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "cd1e927c52abf1c20f41a27f81b5118e59fa45543922c7793ecdecce842068c7"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 52 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 63 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2030-0": {
         "id": "news:techreview-openai-automated-researcher",
@@ -8204,7 +8104,7 @@
         "articleDate": "2026-03-20T11:57:16.000Z",
         "publishedAt": "2026-03-20T11:57:16.000Z",
         "publishedAtSource": "page",
-        "ageDays": 246,
+        "ageDays": 258,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "20 Mar 2026",
@@ -8235,7 +8135,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "85c4f28aa9b80db3aa471b0e19c571a6cf5194397aafc84b66b1e78610697c0f"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 246 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 258 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2030-3": {
         "id": "news:anthropic-open-weights-position",
@@ -8254,7 +8154,7 @@
         "articleDate": "2026-07-27T00:00:00.000Z",
         "publishedAt": "2026-07-27T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 118,
+        "ageDays": 129,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "27 Jul 2026",
@@ -8285,7 +8185,7 @@
           "lastVerifiedAt": "2026-08-27",
           "textSha256": "edfda365d5a67727ccc0e8f38621e3ace9b3d8c0984b3952de99a011fe755d96"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 118 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 129 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2030-4": {
         "id": "news:mit-tr-ai-designed-drug-credit",
@@ -8304,7 +8204,7 @@
         "articleDate": "2026-08-21T09:00:00.000Z",
         "publishedAt": "2026-08-21T09:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 92,
+        "ageDays": 104,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "21 Aug 2026",
@@ -8335,7 +8235,7 @@
           "lastVerifiedAt": "2026-08-26",
           "textSha256": "336dd909de849d80d2dad8e0b485a6bd23f22dbadf60242054a19a3f34ff7cf5"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 92 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 104 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2030-5": {
         "id": "news:ieee-common-earth-chip-bottlenecks",
@@ -8354,7 +8254,7 @@
         "articleDate": "2026-08-15T13:00:01.000Z",
         "publishedAt": "2026-08-15T13:00:01.000Z",
         "publishedAtSource": "page",
-        "ageDays": 98,
+        "ageDays": 110,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "15 Aug 2026",
@@ -8385,7 +8285,7 @@
           "lastVerifiedAt": "2026-08-17",
           "textSha256": "b0195a2d1d47deb1abf8b1e3e091248ae5ce6902fef17393a5a6a640b3b0fa8b"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 98 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 110 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2031-3": {
         "id": "news:openai-third-party-assessment-principles",
@@ -8404,7 +8304,7 @@
         "articleDate": "2026-09-22T00:00:00.000Z",
         "publishedAt": "2026-09-22T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 61,
+        "ageDays": 72,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "22 Sept 2026",
@@ -8435,7 +8335,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "1013025ed463786d5a169147f891bce5161ef54aa539e35a4a3a2a9b09862895"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 61 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 72 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2031-4": {
         "id": "news:guardian-openai-hack-review-government-stocktake",
@@ -8454,7 +8354,7 @@
         "articleDate": "2026-10-03T05:39:22.000Z",
         "publishedAt": "2026-10-03T05:39:22.000Z",
         "publishedAtSource": "page",
-        "ageDays": 50,
+        "ageDays": 61,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "03 Oct 2026",
@@ -8485,57 +8385,57 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "527ca2262f6f46e0e773db4b423040a349e851db694c7befb56327313f8c8c33"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 50 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 61 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2031-5": {
-        "id": "news:fda-genai-device-postmarket-framework",
-        "sourceKey": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices",
+        "id": "news:npj-adaptive-medical-ai-postmarket-governance",
+        "sourceKey": "https://www.nature.com/articles/s41746-026-03290-1",
         "channel": "context",
         "kind": "news",
         "evidenceOwner": "news",
         "evidenceMedium": "news",
-        "publisher": "U.S. Food and Drug Administration",
-        "publisherHost": "fda.gov",
-        "byline": "Office of the Commissioner",
-        "headline": "FDA Seeks Public Feedback to Inform Regulatory Approach for Generative AI-Enabled Medical Devices",
-        "quote": "The paper also describes several potential approaches to risk-proportionate postmarket monitoring and discusses considerations around foundation models and agentic AI systems.",
-        "text": "The paper also describes several potential approaches to risk-proportionate postmarket monitoring and discusses considerations around foundation models and agentic AI systems.",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices",
-        "articleDate": "2026-08-18T00:00:00.000Z",
-        "publishedAt": "2026-08-18T00:00:00.000Z",
+        "publisher": "Nature",
+        "publisherHost": "nature.com",
+        "byline": "Afdideh, Fardin",
+        "headline": "AEGIS: an operational infrastructure for post-market governance of adaptive medical AI under US and EU regulatory frameworks - npj Digital Medicine",
+        "quote": "Yet the regulatory infrastructure designed for static devices struggles to accommodate algorithms that improve through real-world use.",
+        "text": "Yet the regulatory infrastructure designed for static devices struggles to accommodate algorithms that improve through real-world use.",
+        "url": "https://www.nature.com/articles/s41746-026-03290-1",
+        "articleDate": "2026-10-13T00:00:00.000Z",
+        "publishedAt": "2026-10-13T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 96,
-        "ageBucket": "91-365d",
+        "ageDays": 51,
+        "ageBucket": "31-90d",
         "windowDays": 14,
-        "date": "18 Aug 2026",
-        "sourceQuality": "government",
+        "date": "13 Oct 2026",
+        "sourceQuality": "peer-reviewed-journal",
         "evidenceType": "leading-indicator",
-        "mappingRationale": "The FDA opens public consultation on a regulatory framework for generative-AI medical devices and specifically raises risk-proportionate POSTMARKET monitoring plus foundation and agentic systems — a regulator confronting AI whose behaviour can change after it is deployed. It does not name continual-learning architectures, does not describe them as a major flashpoint, and is confined to medical devices rather than frontier models generally.",
+        "mappingRationale": "A peer-reviewed paper in npj Digital Medicine on governing adaptive medical AI under US and EU rules states that marketed AI/ML-enabled medical devices are generally locked after authorization, that any later modification requires controlled validation and regulatory assessment, and that regulatory infrastructure designed for static devices struggles to accommodate algorithms that improve through real-world use; it adds that what counts as a 'substantial modification' remains ambiguous and that no EU instrument yet offers a pathway equivalent to the FDA's Predetermined Change Control Plans. Regulators struggling to govern AI whose behaviour can change after it is deployed is the mechanism this prediction names. IT DOES NOT EVIDENCE THE PREDICTION. It is an academic proposal for governance tooling, demonstrated on illustrative clinical models; it is confined to medical devices rather than frontier models; it does not name continual-learning architectures as such; and it describes a regulatory gap, not a major flashpoint or public dispute. REPLACES the 2026-08-18 FDA mapping, which can no longer be re-verified before publication because the FDA redirects the publishing machine to its abuse-detection page.",
         "reuseFamily": "adaptive-ai-regulation",
         "matchMethod": "reviewed-news",
         "reviewed": true,
-        "reviewedAt": "2026-08-25",
-        "lastVerifiedAt": "2026-08-25",
+        "reviewedAt": "2026-12-01",
+        "lastVerifiedAt": "2026-12-01",
         "maps": "Continual-learning architectures become a major regulatory flashpoint because deployed capabilities can change",
         "provenance": {
           "evidenceOwner": "news",
-          "publisher": "U.S. Food and Drug Administration",
-          "publisherHost": "fda.gov",
-          "byline": "Office of the Commissioner",
-          "publishedAt": "2026-08-18T00:00:00.000Z",
+          "publisher": "Nature",
+          "publisherHost": "nature.com",
+          "byline": "Afdideh, Fardin",
+          "publishedAt": "2026-10-13T00:00:00.000Z",
           "publishedAtSource": "page",
-          "retrievedAt": "2026-08-25",
-          "sourceQuality": "government",
+          "retrievedAt": "2026-12-01",
+          "sourceQuality": "peer-reviewed-journal",
           "verifiedThrough": "live-fetch+quote-match",
           "sourceChain": [
             "live-fetch",
             "metadata-extract",
             "quote-match"
           ],
-          "lastVerifiedAt": "2026-08-25",
-          "textSha256": "2376abeff15d7a954e88a6b399e325d53d221d182084229f1990a7f130fd9088"
+          "lastVerifiedAt": "2026-12-01",
+          "textSha256": "a0c3e48b38a7ec1b10ad895f7860a3636a5903d76a1000e68fececb213b2bee9"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 96 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 51 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2032-1": {
         "id": "news:ieee-persona-humanoid-welders",
@@ -8554,7 +8454,7 @@
         "articleDate": "2026-08-17T15:33:42.000Z",
         "publishedAt": "2026-08-17T15:33:42.000Z",
         "publishedAtSource": "page",
-        "ageDays": 96,
+        "ageDays": 108,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "17 Aug 2026",
@@ -8585,7 +8485,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "d736f4ab13bdabe558f2ffe2b5809509a8a1dae32e83cc53e2619455a17c5c2d"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 96 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 108 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2032-3": {
         "id": "news:ieee-agility-digit5-production-capital",
@@ -8604,7 +8504,7 @@
         "articleDate": "2026-09-15T15:22:30.000Z",
         "publishedAt": "2026-09-15T15:22:30.000Z",
         "publishedAtSource": "page",
-        "ageDays": 67,
+        "ageDays": 79,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "15 Sept 2026",
@@ -8635,7 +8535,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "9fe3ee6a5ad76ef136feae0a930ae5c955a27962dc254d01ce234167124c4dad"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 67 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 79 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2033-3": {
         "id": "news:guardian-uk-information-defence-centre",
@@ -8654,7 +8554,7 @@
         "articleDate": "2026-09-23T07:52:20.000Z",
         "publishedAt": "2026-09-23T07:52:20.000Z",
         "publishedAtSource": "page",
-        "ageDays": 60,
+        "ageDays": 71,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "23 Sept 2026",
@@ -8685,7 +8585,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "caec4287d82a4bfa4ca826be313a1b7432656db4f7e49a558c819294678f0585"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 60 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 71 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2033-4": {
         "id": "news:npr-meta-muse-personal-agent",
@@ -8704,7 +8604,7 @@
         "articleDate": "2026-09-30T00:00:00.000Z",
         "publishedAt": "2026-09-30T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 53,
+        "ageDays": 64,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "30 Sept 2026",
@@ -8735,7 +8635,7 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "e324b872538112b1e3bb3b2eacd73870776aa6b6e4673a11533c041e622728e5"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 53 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 64 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2033-6": {
         "id": "news:wired-cepi-ebola-vaccine-funding-gap",
@@ -8754,7 +8654,7 @@
         "articleDate": "2026-09-23T09:45:00.000Z",
         "publishedAt": "2026-09-23T09:45:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 59,
+        "ageDays": 71,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "23 Sept 2026",
@@ -8785,7 +8685,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "b69c609af634d3eeabe211a6c82390ae3c3f15880614bbf72f056b32d2725b07"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 59 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 71 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2034-0": {
         "id": "news:ieee-openai-llm-chip-design",
@@ -8804,7 +8704,7 @@
         "articleDate": "2026-09-14T14:06:31.000Z",
         "publishedAt": "2026-09-14T14:06:31.000Z",
         "publishedAtSource": "page",
-        "ageDays": 68,
+        "ageDays": 80,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "14 Sept 2026",
@@ -8835,7 +8735,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "30c2eeb53fe512347df7c400975ed269ed2522a44a01ed6cfc849add70d784c2"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 68 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 80 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2034-2": {
         "id": "news:nvidia-800vdc-ai-factory-power",
@@ -8854,7 +8754,7 @@
         "articleDate": "2026-08-11T15:00:06.000Z",
         "publishedAt": "2026-08-11T15:00:06.000Z",
         "publishedAtSource": "page",
-        "ageDays": 102,
+        "ageDays": 114,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "11 Aug 2026",
@@ -8885,57 +8785,7 @@
           "lastVerifiedAt": "2026-08-25",
           "textSha256": "577b2742dd6ef873c504522236b5d726e966062b55b7bf351e1403bdf7ccbca9"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 102 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
-      },
-      "2034-5": {
-        "id": "news:ars-ukraine-autonomous-drone-strike",
-        "sourceKey": "https://arstechnica.com/ai/2026/06/ukraines-one-time-test-used-fully-autonomous-drones-to-kill-russian-soldiers",
-        "channel": "context",
-        "kind": "news",
-        "evidenceOwner": "news",
-        "evidenceMedium": "news",
-        "publisher": "Ars Technica",
-        "publisherHost": "arstechnica.com",
-        "byline": "Jeremy Hsu",
-        "headline": "Ukraine's one-time test used fully autonomous drones to kill Russian soldiers",
-        "quote": "But Kokhanovskyy told New Scientist that human-piloted drones sent to check out the aftermath found “a couple” of dead Russian soldiers, which led to the conclusion that the fully autonomous drones had killed them.",
-        "text": "But Kokhanovskyy told New Scientist that human-piloted drones sent to check out the aftermath found “a couple” of dead Russian soldiers, which led to the conclusion that the fully autonomous drones had killed them.",
-        "url": "https://arstechnica.com/ai/2026/06/ukraines-one-time-test-used-fully-autonomous-drones-to-kill-russian-soldiers/",
-        "articleDate": "2026-06-12T18:03:29.000Z",
-        "publishedAt": "2026-06-12T18:03:29.000Z",
-        "publishedAtSource": "page",
-        "ageDays": 162,
-        "ageBucket": "91-365d",
-        "windowDays": 14,
-        "date": "12 Jun 2026",
-        "sourceQuality": "primary-news-organization",
-        "evidenceType": "leading-indicator",
-        "mappingRationale": "Reports a battlefield use of fully autonomous drones resulting in deaths — the concrete development that treaty pressure on autonomous strategic weapons responds to. It evidences the pressure, NOT the prediction: no treaty, negotiation or constraint on military AI R&D is reported here.",
-        "reuseFamily": "autonomous-weapons-governance",
-        "matchMethod": "reviewed-news",
-        "reviewed": true,
-        "reviewedAt": "2026-08-24",
-        "lastVerifiedAt": "2026-08-24",
-        "maps": "Treaties constrain the use of frontier AI for military R&D and autonomous strategic weapons",
-        "provenance": {
-          "evidenceOwner": "news",
-          "publisher": "Ars Technica",
-          "publisherHost": "arstechnica.com",
-          "byline": "Jeremy Hsu",
-          "publishedAt": "2026-06-12T18:03:29.000Z",
-          "publishedAtSource": "page",
-          "retrievedAt": "2026-08-24",
-          "sourceQuality": "primary-news-organization",
-          "verifiedThrough": "live-fetch+quote-match",
-          "sourceChain": [
-            "live-fetch",
-            "metadata-extract",
-            "quote-match"
-          ],
-          "lastVerifiedAt": "2026-08-24",
-          "textSha256": "df60e79a18fa5fcf0138a5e700b58c9bb215d9d1a8549808322d74ff25896136"
-        },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 162 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 114 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2035-0": {
         "id": "news:google-research-amie-video-expert-level",
@@ -8954,7 +8804,7 @@
         "articleDate": "2026-08-11T00:00:00.000Z",
         "publishedAt": "2026-08-11T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 103,
+        "ageDays": 114,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "11 Aug 2026",
@@ -8985,7 +8835,7 @@
           "lastVerifiedAt": "2026-08-27",
           "textSha256": "d554f056790b647904b1748a7df817e20a3d4c06be604023cf93b338a6944fe7"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 103 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 114 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2035-1": {
         "id": "news:guardian-gemini-restricted-release",
@@ -9004,7 +8854,7 @@
         "articleDate": "2026-10-01T16:47:29.000Z",
         "publishedAt": "2026-10-01T16:47:29.000Z",
         "publishedAtSource": "page",
-        "ageDays": 51,
+        "ageDays": 63,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "01 Oct 2026",
@@ -9035,46 +8885,46 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "0acae2e020312ea81bcb206b72f9b4306e87cd2e6eaa0d7fcfbd35b55f6d640e"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 51 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 63 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2035-5": {
-        "id": "news:ars-anthropic-ai-welfare-researcher",
-        "sourceKey": "https://arstechnica.com/ai/2024/11/anthropic-hires-its-first-ai-welfare-researcher",
+        "id": "news:verge-anthropic-model-cruelty-ban",
+        "sourceKey": "https://www.theverge.com/ai-artificial-intelligence/1008100/anthropic-new-usage-policy-abuse-claude",
         "channel": "context",
         "kind": "news",
         "evidenceOwner": "news",
         "evidenceMedium": "news",
-        "publisher": "Ars Technica",
-        "publisherHost": "arstechnica.com",
-        "byline": "Benj Edwards",
-        "headline": "Anthropic hires its first “AI welfare” researcher",
-        "quote": "Titled “Taking AI Welfare Seriously,” the paper warns that AI models could soon develop consciousness or agency—traits that some might consider requirements for moral consideration.",
-        "text": "Titled “Taking AI Welfare Seriously,” the paper warns that AI models could soon develop consciousness or agency—traits that some might consider requirements for moral consideration.",
-        "url": "https://arstechnica.com/ai/2024/11/anthropic-hires-its-first-ai-welfare-researcher/",
-        "articleDate": "2024-11-11T15:51:54.000Z",
-        "publishedAt": "2024-11-11T15:51:54.000Z",
+        "publisher": "The Verge",
+        "publisherHost": "theverge.com",
+        "byline": "Hayden Field",
+        "headline": "Anthropic bans ‘abusive or cruel behavior’ toward Claude",
+        "quote": "But one of the most significant changes prohibits “sustained and needless abusive or cruel behavior” toward Claude.",
+        "text": "But one of the most significant changes prohibits “sustained and needless abusive or cruel behavior” toward Claude.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1008100/anthropic-new-usage-policy-abuse-claude",
+        "articleDate": "2026-10-08T17:00:00.000Z",
+        "publishedAt": "2026-10-08T17:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 740,
-        "ageBucket": ">1yr",
+        "ageDays": 56,
+        "ageBucket": "31-90d",
         "windowDays": 14,
-        "date": "11 Nov 2024",
+        "date": "08 Oct 2026",
         "sourceQuality": "primary-news-organization",
         "evidenceType": "leading-indicator",
-        "mappingRationale": "Records a frontier lab creating a dedicated AI-welfare research role alongside a paper arguing models may warrant moral consideration — the earliest corporate-governance foothold the prediction extends. It evidences the question entering a company’s own governance; it does not evidence any legal status, compensation regime or mainstream law.",
+        "mappingRationale": "The Verge reports that Anthropic's first usage-policy update in over a year prohibits 'sustained and needless abusive or cruel behavior' toward Claude, building on its model-welfare research under which Claude may end conversations with persistently abusive users, and that a draft of Microsoft AI's code of conduct had called the idea of model welfare wrong. A frontier lab writing protection of its models into the terms its users must accept is AI welfare entering corporate governance. IT DOES NOT EVIDENCE THE PREDICTION. It is one company's usage policy, not law; it gives models no legal status or compensation; Anthropic says it applies only in extreme cases and that ending the conversation remains the primary enforcement; and the same article shows the industry divided on whether model welfare is a real concern. REPLACES the 2024-11-11 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
         "reuseFamily": "ai-welfare-status",
         "matchMethod": "reviewed-news",
         "reviewed": true,
-        "reviewedAt": "2026-08-24",
-        "lastVerifiedAt": "2026-08-24",
+        "reviewedAt": "2026-12-01",
+        "lastVerifiedAt": "2026-12-01",
         "maps": "AI welfare, compensation and legal status enter mainstream law and corporate governance",
         "provenance": {
           "evidenceOwner": "news",
-          "publisher": "Ars Technica",
-          "publisherHost": "arstechnica.com",
-          "byline": "Benj Edwards",
-          "publishedAt": "2024-11-11T15:51:54.000Z",
+          "publisher": "The Verge",
+          "publisherHost": "theverge.com",
+          "byline": "Hayden Field",
+          "publishedAt": "2026-10-08T17:00:00.000Z",
           "publishedAtSource": "page",
-          "retrievedAt": "2026-08-24",
+          "retrievedAt": "2026-12-01",
           "sourceQuality": "primary-news-organization",
           "verifiedThrough": "live-fetch+quote-match",
           "sourceChain": [
@@ -9082,10 +8932,10 @@
             "metadata-extract",
             "quote-match"
           ],
-          "lastVerifiedAt": "2026-08-24",
-          "textSha256": "231f1a5a64931ec8be6c41f90b2ce691ed15f0479b98b48406df9075508443f4"
+          "lastVerifiedAt": "2026-12-01",
+          "textSha256": "b41a5bd8c08c606714a5008dd535ffed4a3aa7cc4bf97f62d4296eb8f40c2607"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 740 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 56 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2035-6": {
         "id": "news:techreview-mechanistic-interpretability-breakthrough",
@@ -9104,7 +8954,7 @@
         "articleDate": "2026-01-12T11:00:00.000Z",
         "publishedAt": "2026-01-12T11:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 313,
+        "ageDays": 325,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "12 Jan 2026",
@@ -9135,7 +8985,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "64dce5c8ae7a5a313f7c3dc749d8a964d07aae2e8f05be7cdeaeec18a4628ccd"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 313 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 325 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2036-0": {
         "id": "news:verge-tesla-optimus-production-rate",
@@ -9154,7 +9004,7 @@
         "articleDate": "2026-09-25T17:01:36.000Z",
         "publishedAt": "2026-09-25T17:01:36.000Z",
         "publishedAtSource": "page",
-        "ageDays": 57,
+        "ageDays": 69,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "25 Sept 2026",
@@ -9185,7 +9035,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "e94133b0b4ad94aff8227e02d8714094b0266467086942740d1df9683a1b67e7"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 57 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 69 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2036-1": {
         "id": "news:deepmind-gemini-robotics-er2-multi-robot",
@@ -9204,7 +9054,7 @@
         "articleDate": "2026-07-30T00:00:00.000Z",
         "publishedAt": "2026-07-30T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 115,
+        "ageDays": 126,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "30 Jul 2026",
@@ -9235,7 +9085,7 @@
           "lastVerifiedAt": "2026-08-25",
           "textSha256": "a97752247f41e3d585b18465878bd809ff6e3fb80ee28d291c2577f29b10ab13"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 115 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 126 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2036-6": {
         "id": "news:guardian-universities-beyond-employability",
@@ -9254,7 +9104,7 @@
         "articleDate": "2026-09-17T09:00:44.000Z",
         "publishedAt": "2026-09-17T09:00:44.000Z",
         "publishedAtSource": "page",
-        "ageDays": 65,
+        "ageDays": 77,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "17 Sept 2026",
@@ -9285,7 +9135,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "57b15e00266291c3b2f613234db57f404ec9736bf8d7ea92cdd02e9e44e2fcc2"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 65 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 77 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2037-0": {
         "id": "news:techreview-ai-for-science-reasoning",
@@ -9304,7 +9154,7 @@
         "articleDate": "2026-08-10T09:00:00.000Z",
         "publishedAt": "2026-08-10T09:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 103,
+        "ageDays": 115,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "10 Aug 2026",
@@ -9335,7 +9185,7 @@
           "lastVerifiedAt": "2026-08-13",
           "textSha256": "6feebcca8e6ceb873d58dcd8ae9028e798be537365da4e218ded3af073012161"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 103 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 115 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2037-1": {
         "id": "news:anthropic-claude-enzyme-discovery",
@@ -9354,7 +9204,7 @@
         "articleDate": "2026-09-23T00:00:00.000Z",
         "publishedAt": "2026-09-23T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 60,
+        "ageDays": 71,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "23 Sept 2026",
@@ -9385,7 +9235,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "f977420210e58961e362770626cb2c7adcda95a007a2413bdcda8241c983b2cb"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 60 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 71 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2037-3": {
         "id": "news:techreview-ai-lie-detection",
@@ -9404,7 +9254,7 @@
         "articleDate": "2024-07-05T09:00:00.000Z",
         "publishedAt": "2024-07-05T09:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 869,
+        "ageDays": 881,
         "ageBucket": ">1yr",
         "windowDays": 14,
         "date": "05 Jul 2024",
@@ -9435,7 +9285,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "364e63b778f231beb9bf0b89a816916ade886ef455c6c0c1e17276a9c299bfd8"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 869 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 881 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2038-0": {
         "id": "news:openai-misalignment-reporting-framework",
@@ -9454,7 +9304,7 @@
         "articleDate": "2026-09-16T00:00:00.000Z",
         "publishedAt": "2026-09-16T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 67,
+        "ageDays": 78,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "16 Sept 2026",
@@ -9485,7 +9335,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "2b1fe264aa88877af0834ccef80bb80196b3524bcfe26c46e4133ab17951cb67"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 67 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 78 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2038-1": {
         "id": "news:wired-agent-collusion-interpretability-probe",
@@ -9504,7 +9354,7 @@
         "articleDate": "2026-09-23T18:30:00.000Z",
         "publishedAt": "2026-09-23T18:30:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 59,
+        "ageDays": 71,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "23 Sept 2026",
@@ -9535,7 +9385,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "2edfe9aa7e785931dde8a9deb048e0ef0f8bff93f3a98a0214e10761ae1cecda"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 59 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 71 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2038-2": {
         "id": "news:wired-openai-astra-safety-protocols",
@@ -9554,7 +9404,7 @@
         "articleDate": "2026-08-18T18:33:11.087Z",
         "publishedAt": "2026-08-18T18:33:11.087Z",
         "publishedAtSource": "page",
-        "ageDays": 95,
+        "ageDays": 107,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "18 Aug 2026",
@@ -9585,7 +9435,7 @@
           "lastVerifiedAt": "2026-08-27",
           "textSha256": "f5c7ad223a87e0785257175b6f12bdef59010e9fc5c154e4b726d49dbe999692"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 95 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 107 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2038-5": {
         "id": "news:verge-openai-frontier-training-pause",
@@ -9604,7 +9454,7 @@
         "articleDate": "2026-09-26T16:34:59.000Z",
         "publishedAt": "2026-09-26T16:34:59.000Z",
         "publishedAtSource": "page",
-        "ageDays": 56,
+        "ageDays": 68,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "26 Sept 2026",
@@ -9635,7 +9485,7 @@
           "lastVerifiedAt": "2026-09-26",
           "textSha256": "1f0efa0e4fdd465dedca786f331cf5352a699c2d63884abee2c933bbce103d9e"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 56 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 68 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2039-1": {
         "id": "news:openai-safety-cases-frontier-training",
@@ -9654,7 +9504,7 @@
         "articleDate": "2026-09-28T00:00:00.000Z",
         "publishedAt": "2026-09-28T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 55,
+        "ageDays": 66,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "28 Sept 2026",
@@ -9685,57 +9535,57 @@
           "lastVerifiedAt": "2026-10-05",
           "textSha256": "e7f4a9e21b2f1e04109eb8b396cd2cbb5c3f0de40e8b9d26542a124562ffa759"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 55 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 66 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2039-4": {
-        "id": "news:ars-orbital-datacenter-constraints-2",
-        "sourceKey": "https://arstechnica.com/space/2026/07/how-hard-is-it-to-build-orbital-data-centers-actually",
+        "id": "news:google-suncatcher-radiator-cooling",
+        "sourceKey": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts",
         "channel": "context",
         "kind": "news",
         "evidenceOwner": "news",
         "evidenceMedium": "news",
-        "publisher": "Ars Technica",
-        "publisherHost": "arstechnica.com",
-        "byline": "Eric Berger",
-        "headline": "How hard is it to build orbital data centers, actually?",
-        "quote": "The six radiators on the International Space Station, which use ammonia as a coolant, have a combined mass of just over 6 metric tons.",
-        "text": "The six radiators on the International Space Station, which use ammonia as a coolant, have a combined mass of just over 6 metric tons.",
-        "url": "https://arstechnica.com/space/2026/07/how-hard-is-it-to-build-orbital-data-centers-actually/",
-        "articleDate": "2026-07-15T11:00:09.000Z",
-        "publishedAt": "2026-07-15T11:00:09.000Z",
+        "publisher": "Google",
+        "publisherHost": "blog.google",
+        "byline": "Travis Beals",
+        "headline": "Behind Project Suncatcher, our moonshot to put AI in space",
+        "quote": "In a vacuum, you can only diffuse heat via radiators, which requires a totally different approach to cooling electronics.",
+        "text": "In a vacuum, you can only diffuse heat via radiators, which requires a totally different approach to cooling electronics.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
+        "articleDate": "2026-09-24T00:00:00.000Z",
+        "publishedAt": "2026-09-24T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 129,
-        "ageBucket": "91-365d",
+        "ageDays": 70,
+        "ageBucket": "31-90d",
         "windowDays": 14,
-        "date": "15 Jul 2026",
-        "sourceQuality": "primary-news-organization",
+        "date": "24 Sept 2026",
+        "sourceQuality": "official-company",
         "evidenceType": "scenario",
-        "mappingRationale": "The prediction names 1 MW of disclosed electrical power with MATCHED RADIATORS sustained for 90 days. The same reported analysis quantifies the radiator side of that coupling — the ISS needs six ammonia radiators massing over 6 tonnes — which is the constraint that makes the threshold hard. It is a scenario source for the engineering constraint, never evidence the threshold has been met. Second and final use of this article: a third mapping was refused on the reuse ceiling.",
+        "mappingRationale": "Google's Project Suncatcher team, preparing a prototype satellite to test its Tensor Processing Units in orbit, describes cooling as a crucial research challenge: the chips concentrate heat in a small area, there is no airflow in space, and in a vacuum heat can only be shed through radiators, so it is testing heat pipes and radiators in a thermal vacuum chamber. The prediction requires 1 MW of disclosed electrical power with MATCHED RADIATORS sustained for 90 days, and radiator-only heat rejection is the constraint that makes that threshold hard. It is a scenario source for the engineering constraint, never evidence the threshold has been met. IT DOES NOT EVIDENCE THE PREDICTION. It is the company's own account of one pre-launch prototype; it discloses no power level, radiator area or sustained run; and, unlike the source it replaces, it does not quantify radiator mass. REPLACES the 2026-07-15 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
         "reuseFamily": "orbital-compute-constraints",
         "matchMethod": "reviewed-news",
         "reviewed": true,
-        "reviewedAt": "2026-08-17",
-        "lastVerifiedAt": "2026-08-17",
+        "reviewedAt": "2026-12-01",
+        "lastVerifiedAt": "2026-12-01",
         "maps": "At least one orbital-compute platform sustains 1 MW of disclosed electrical power with matched radiators and a named external workload for 90 days",
         "provenance": {
           "evidenceOwner": "news",
-          "publisher": "Ars Technica",
-          "publisherHost": "arstechnica.com",
-          "byline": "Eric Berger",
-          "publishedAt": "2026-07-15T11:00:09.000Z",
+          "publisher": "Google",
+          "publisherHost": "blog.google",
+          "byline": "Travis Beals",
+          "publishedAt": "2026-09-24T00:00:00.000Z",
           "publishedAtSource": "page",
-          "retrievedAt": "2026-08-17",
-          "sourceQuality": "primary-news-organization",
+          "retrievedAt": "2026-12-01",
+          "sourceQuality": "official-company",
           "verifiedThrough": "live-fetch+quote-match",
           "sourceChain": [
             "live-fetch",
             "metadata-extract",
             "quote-match"
           ],
-          "lastVerifiedAt": "2026-08-17",
-          "textSha256": "a2decd2e64052479bc0e9c6a647fff54a847d230cb63649be05c3b0054969762"
+          "lastVerifiedAt": "2026-12-01",
+          "textSha256": "7a8066a55636d876a9ef0ec2e8b7b83db9925507f7fbf2283622e4114a8ce7fa"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 129 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 70 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2040-0": {
         "id": "news:ieee-ai-robots-superconductor-discovery",
@@ -9754,8 +9604,8 @@
         "articleDate": "2026-09-02T14:00:04.000Z",
         "publishedAt": "2026-09-02T14:00:04.000Z",
         "publishedAtSource": "page",
-        "ageDays": 80,
-        "ageBucket": "31-90d",
+        "ageDays": 92,
+        "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "02 Sept 2026",
         "sourceQuality": "primary-news-organization",
@@ -9785,7 +9635,7 @@
           "lastVerifiedAt": "2026-09-03",
           "textSha256": "7981a318930b7390965bacee22db202233ae3c0f01d74ab2d5a0e2294d4fca6e"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 80 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 92 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "2040-2": {
         "id": "news:nist-ai-critical-infrastructure-centers",
@@ -9804,7 +9654,7 @@
         "articleDate": "2025-12-22T12:00:00.000Z",
         "publishedAt": "2025-12-22T12:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 334,
+        "ageDays": 346,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "22 Dec 2025",
@@ -9835,7 +9685,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "90a73a194cf96f25ccbe435890976308afd23bd77546c27bd943758b9b0b17b2"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 334 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 346 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "horizon-implantable-neural-symbiosis": {
         "id": "news:commsbio-intracortical-bci-decoding",
@@ -9854,7 +9704,7 @@
         "articleDate": "2026-04-29T00:00:00.000Z",
         "publishedAt": "2026-04-29T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 207,
+        "ageDays": 218,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "29 Apr 2026",
@@ -9885,7 +9735,7 @@
           "lastVerifiedAt": "2026-08-24",
           "textSha256": "e886b3f0b316b51d51596fc4d0f46362d3783b0f073944df06154ede9247786b"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 207 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 218 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "horizon-non-invasive-neural-symbiosis": {
         "id": "news:nature-noninvasive-mi-bci",
@@ -9904,7 +9754,7 @@
         "articleDate": "2026-07-15T00:00:00.000Z",
         "publishedAt": "2026-07-15T00:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 130,
+        "ageDays": 141,
         "ageBucket": "91-365d",
         "windowDays": 14,
         "date": "15 Jul 2026",
@@ -9935,7 +9785,7 @@
           "lastVerifiedAt": "2026-08-17",
           "textSha256": "52bf33ed7d00e5cd7cd73f4ff0bf8e559de5875f180956f4e0bf138d1ff198ae"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 130 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 141 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       },
       "horizon-whole-brain-emulation-and-uploading": {
         "id": "news:techreview-mind-preservation-emulation-limits",
@@ -9954,7 +9804,7 @@
         "articleDate": "2026-10-15T09:00:00.000Z",
         "publishedAt": "2026-10-15T09:00:00.000Z",
         "publishedAtSource": "page",
-        "ageDays": 37,
+        "ageDays": 49,
         "ageBucket": "31-90d",
         "windowDays": 14,
         "date": "15 Oct 2026",
@@ -9985,95 +9835,52 @@
           "lastVerifiedAt": "2026-10-18",
           "textSha256": "3b8136daf1a17c2cdd55ae2971d7c938688017e5d77c104e668c4bf3fd28f195"
         },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 37 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
-      },
-      "horizon-orbital-compute-to-proto-dyson": {
-        "id": "news:ars-spacex-orbital-datacenter-scale",
-        "sourceKey": "https://arstechnica.com/science/2026/08/spacexs-orbital-data-centers-would-create-a-new-category-of-e-waste",
-        "channel": "context",
-        "kind": "news",
-        "evidenceOwner": "news",
-        "evidenceMedium": "news",
-        "publisher": "Ars Technica",
-        "publisherHost": "arstechnica.com",
-        "byline": "Scott K. Johnson",
-        "headline": "SpaceX’s orbital data centers would create a new category of e-waste",
-        "quote": "Given the roughly five-year expected lifetime for data center GPUs, about 200,000 of the 1 million proposed SpaceX AI1 satellites would be decommissioned each year.",
-        "text": "Given the roughly five-year expected lifetime for data center GPUs, about 200,000 of the 1 million proposed SpaceX AI1 satellites would be decommissioned each year.",
-        "url": "https://arstechnica.com/science/2026/08/spacexs-orbital-data-centers-would-create-a-new-category-of-e-waste/",
-        "articleDate": "2026-08-20T13:59:50.000Z",
-        "publishedAt": "2026-08-20T13:59:50.000Z",
-        "publishedAtSource": "page",
-        "ageDays": 93,
-        "ageBucket": "91-365d",
-        "windowDays": 14,
-        "date": "20 Aug 2026",
-        "sourceQuality": "primary-news-organization",
-        "evidenceType": "leading-indicator",
-        "mappingRationale": "The horizon item is undated and conditional: orbital data centres COULD expand into self-growing solar-powered compute networks on a proto-Dyson trajectory. Ars Technica reports the scale of SpaceX's proposed AI1 orbital data-centre constellation from the operator's own 29 May FCC filing — one million proposed satellites, about 200,000 of them decommissioned annually on a five-year GPU lifetime, a constellation that would dwarf Starlink, which has itself already doubled the mass of objects in low-Earth orbit. That is an observed precursor on the evidence ladder: a named operator has filed for solar-powered compute in orbit at constellation scale. TWO DISAMBIGUATION GUARDS BITE HERE AND BOTH ARE OBSERVED. Solar satellites are not yet a Dyson swarm, so this evidences a TRAJECTORY and never a swarm. Filings are not deployed capacity, so the million satellites are an announced intent and an FCC filing, NOT launched hardware and NOT operating orbital compute. It does not evidence self-growth, self-replication, any Kardashev transition, or that the trajectory will be followed.",
-        "reuseFamily": "orbital-compute-trajectory",
-        "matchMethod": "reviewed-news",
-        "reviewed": true,
-        "reviewedAt": "2026-08-24",
-        "lastVerifiedAt": "2026-08-24",
-        "maps": "Orbital data centres could expand into self-growing solar-powered compute networks on a proto-Dyson trajectory",
-        "provenance": {
-          "evidenceOwner": "news",
-          "publisher": "Ars Technica",
-          "publisherHost": "arstechnica.com",
-          "byline": "Scott K. Johnson",
-          "publishedAt": "2026-08-20T13:59:50.000Z",
-          "publishedAtSource": "page",
-          "retrievedAt": "2026-08-24",
-          "sourceQuality": "primary-news-organization",
-          "verifiedThrough": "live-fetch+quote-match",
-          "sourceChain": [
-            "live-fetch",
-            "metadata-extract",
-            "quote-match"
-          ],
-          "lastVerifiedAt": "2026-08-24",
-          "textSha256": "95b0598cd9735dd3a3b41772cd7a09842e6c1dad1ddd907d37128eff8bfdfeb6"
-        },
-        "statement": "Dated background: the most recent authoritative source found for this prediction was published 93 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
+        "statement": "Dated background: the most recent authoritative source found for this prediction was published 49 days ago, outside the 14-day currency window. It is shown as context, not as current evidence."
       }
     }
   },
   "coverage": {
-    "cited": 0,
-    "context": 60,
+    "cited": 4,
+    "context": 56,
     "uncited": 43,
     "searches": 0,
     "total": 103,
     "kept": 103,
     "dropped": 0,
     "complete": true,
-    "uniqueSources": 0,
-    "maxReuse": 0,
-    "reuseDistribution": {},
+    "uniqueSources": 4,
+    "maxReuse": 1,
+    "reuseDistribution": {
+      "1": 4
+    },
     "byEvidenceOwner": {
-      "news": 0
+      "news": 4
     },
     "byEvidenceMedium": {
       "x": 0,
-      "news": 0
+      "news": 4
     },
     "byPeterAuthorship": {
       "authored": 0,
       "reposted": 0
     },
-    "bySourceQuality": {},
-    "byEvidenceType": {},
+    "bySourceQuality": {
+      "official-company": 2,
+      "primary-news-organization": 2
+    },
+    "byEvidenceType": {
+      "leading-indicator": 4
+    },
     "currency": {
       "predictions": 0,
       "links": 0,
       "sources": 0,
       "withoutCurrency": 103,
       "registered": 13,
-      "refusedNoOrigin": 13,
+      "refusedNoOrigin": 12,
       "unknownSource": 0,
-      "demoted": 0,
-      "demotedEmptied": 0,
+      "demoted": 1,
+      "demotedEmptied": 1,
       "maxAgeDays": 14,
       "freshness": {
         "<=14d": 0,
@@ -10084,24 +9891,299 @@
       }
     }
   },
-  "embeds": {},
+  "embeds": {
+    "2027-1": {
+      "id": "news:anthropic-messages-api-rust-migration",
+      "sourceKey": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "kind": "news",
+      "activityKind": "news",
+      "authorship": "news",
+      "evidenceOwner": "news",
+      "evidenceMedium": "news",
+      "publisher": "Anthropic",
+      "publisherHost": "anthropic.com",
+      "byline": "Anthropic",
+      "headline": "Migrating our Messages API to Rust",
+      "quote": "The effort required to undertake the project was dropping fast: by May 2026, Claude was writing more than 80% of the code Anthropic merged.",
+      "articleDate": "2026-11-25T00:00:00.000Z",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "provenance": {
+        "evidenceOwner": "news",
+        "activityKind": "news",
+        "publisher": "Anthropic",
+        "publisherHost": "anthropic.com",
+        "byline": "Anthropic",
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "publishedAtSource": "page",
+        "retrievedAt": "2026-12-01",
+        "sourceQuality": "official-company",
+        "verifiedThrough": "live-fetch+quote-match",
+        "sourceChain": [
+          "live-fetch",
+          "metadata-extract",
+          "quote-match"
+        ],
+        "lastVerifiedAt": "2026-12-01",
+        "textSha256": "d8aae17c2374a912125bade7bec7c6bea9948e37351bf57fbfd7cda62b7edb72"
+      },
+      "recency": "news",
+      "matchMethod": "reviewed-news",
+      "matchBasis": "leading-indicator",
+      "assignmentMode": "unique",
+      "evidenceFamily": "software-automation",
+      "reuseFamily": "ai-software-production",
+      "evidenceType": "leading-indicator",
+      "mappingRationale": "Anthropic reports that by May 2026 Claude was writing more than 80% of the code the company merged, and describes migrating its production Messages API from Python to Rust: Claude wrote the first version of the core request path in about a week, agents were dispatched automatically to fix differences found on production traffic, and engineers reviewed the proposed fixes, gave feedback and approved them for deployment. AI writing most of the code while engineers set the goal and review the fixes is the working pattern this prediction describes, observed at one company. IT DOES NOT EVIDENCE THE PREDICTION. It is the company's own account of its own engineering, at a frontier AI lab rather than a typical software employer; the 80% figure covers code Anthropic merged, not production software generally; and the post says verification, not generation, had become the bottleneck, so humans still carried the checking. REPLACES the 2026-01-19 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+      "sourceQuality": "official-company",
+      "reuseCount": 1,
+      "matchedConcepts": [
+        "coding",
+        "production",
+        "ai"
+      ],
+      "matchedFacets": [
+        "leading-indicator"
+      ],
+      "reviewed": true,
+      "reviewedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-01",
+      "date": "25 Nov 2026",
+      "maps": "Most production software is written end-to-end by AI, with humans specifying goals and reviewing exceptions",
+      "text": "The effort required to undertake the project was dropping fast: by May 2026, Claude was writing more than 80% of the code Anthropic merged."
+    },
+    "2027-3": {
+      "id": "news:anthropic-working-with-ai-reorganisation",
+      "sourceKey": "https://www.anthropic.com/research/working-with-ai",
+      "kind": "news",
+      "activityKind": "news",
+      "authorship": "news",
+      "evidenceOwner": "news",
+      "evidenceMedium": "news",
+      "publisher": "Anthropic",
+      "publisherHost": "anthropic.com",
+      "byline": "Anthropic",
+      "headline": "Working with AI",
+      "quote": "Several interviewees described AI adoption as essentially a challenge of organizational change: flattening organizations, shifting reporting lines, or dropping functions.",
+      "articleDate": "2026-11-23T00:00:00.000Z",
+      "url": "https://www.anthropic.com/research/working-with-ai",
+      "provenance": {
+        "evidenceOwner": "news",
+        "activityKind": "news",
+        "publisher": "Anthropic",
+        "publisherHost": "anthropic.com",
+        "byline": "Anthropic",
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "publishedAtSource": "page",
+        "retrievedAt": "2026-12-01",
+        "sourceQuality": "official-company",
+        "verifiedThrough": "live-fetch+quote-match",
+        "sourceChain": [
+          "live-fetch",
+          "metadata-extract",
+          "quote-match"
+        ],
+        "lastVerifiedAt": "2026-12-01",
+        "textSha256": "521491976631952281200bfb20069d3ed9e394db03c98c443ef7e4a1d05065cf"
+      },
+      "recency": "news",
+      "matchMethod": "reviewed-news",
+      "matchBasis": "leading-indicator",
+      "assignmentMode": "unique",
+      "evidenceFamily": "labor-automation",
+      "reuseFamily": "ai-workforce-redesign",
+      "evidenceType": "leading-indicator",
+      "mappingRationale": "Anthropic's economists report 66 interviews at 58 US companies adopting AI, among them law firms, dentists, accountants, structural engineers, hedge funds, private-equity firms, manufacturers, a trucking company and a publisher. They find that the highest-value uses involve meaningful reorganisation, with interviewees describing adoption as essentially a challenge of organisational change: flattening organisations, shifting reporting lines or dropping functions; most companies reported hiring less because of AI, and many reported using fewer contractors, particularly offshore. AI forcing business and workforce redesign across many industries at once is the mechanism this prediction describes. IT DOES NOT EVIDENCE THE PREDICTION. The companies are Anthropic's own customers, which the authors say are not a random or representative sample, and the evidence is qualitative and self-reported; the authors saw very few domestic layoffs driven by AI and say most value comes from higher output rather than cost-cutting; the sample does not span every major industry; and nothing in it claims the systems involved are human-level. REPLACES the 2026-08-26 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+      "sourceQuality": "official-company",
+      "reuseCount": 1,
+      "matchedConcepts": [
+        "agi",
+        "labor",
+        "institutions",
+        "ai"
+      ],
+      "matchedFacets": [
+        "leading-indicator"
+      ],
+      "reviewed": true,
+      "reviewedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-01",
+      "date": "23 Nov 2026",
+      "maps": "Human-level AI becomes operationally disruptive across every major industry, forcing simultaneous business-model and workforce redesign",
+      "text": "Several interviewees described AI adoption as essentially a challenge of organizational change: flattening organizations, shifting reporting lines, or dropping functions."
+    },
+    "2034-5": {
+      "id": "news:npr-un-autonomous-weapons-talks",
+      "sourceKey": "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones",
+      "kind": "news",
+      "activityKind": "news",
+      "authorship": "news",
+      "evidenceOwner": "news",
+      "evidenceMedium": "news",
+      "publisher": "NPR",
+      "publisherHost": "npr.org",
+      "byline": "Imogen Foulkes",
+      "headline": "Killer robots: U.N. talks fall short of hopes for legally binding rules",
+      "quote": "Although most U.N. member states do agree there should be some controls over autonomous weapons, the compromise in Geneva means that, for the next two years at least, weapons that can use artificial intelligence to make life-and-death decisions will remain unregulated.",
+      "articleDate": "2026-11-21T00:00:00.000Z",
+      "url": "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones",
+      "provenance": {
+        "evidenceOwner": "news",
+        "activityKind": "news",
+        "publisher": "NPR",
+        "publisherHost": "npr.org",
+        "byline": "Imogen Foulkes",
+        "publishedAt": "2026-11-21T00:00:00.000Z",
+        "publishedAtSource": "page",
+        "retrievedAt": "2026-12-01",
+        "sourceQuality": "primary-news-organization",
+        "verifiedThrough": "live-fetch+quote-match",
+        "sourceChain": [
+          "live-fetch",
+          "metadata-extract",
+          "quote-match"
+        ],
+        "lastVerifiedAt": "2026-12-01",
+        "textSha256": "41d9a460d62e88861d6e2e29e29300001c2922ef0ebc7249f6d49bf6c9452be5"
+      },
+      "recency": "news",
+      "matchMethod": "reviewed-news",
+      "matchBasis": "leading-indicator",
+      "assignmentMode": "unique",
+      "evidenceFamily": "frontier-governance",
+      "reuseFamily": "autonomous-weapons-governance",
+      "evidenceType": "leading-indicator",
+      "mappingRationale": "NPR reports that UN talks in Geneva on lethal autonomous weapons ended in a compromise giving countries two years to suggest regulations that could be legally binding or optional, after the International Committee of the Red Cross, the UN secretary-general and Pope Leo had urged binding rules within a year and the United States had proposed a five-year window for nonbinding guidelines. Negotiation over a binding instrument for weapons that use AI to make life-and-death decisions is the treaty process this prediction depends on. IT CUTS AGAINST THE PREDICTION'S PACE AND IS PUBLISHED ON THAT BASIS. No treaty or binding constraint was agreed; the compromise leaves such weapons unregulated for at least two years; the US, Russia and Israel had signalled reluctance to accept binding rules; and the talks concern autonomous weapons generally, not the use of frontier AI for military research or strategic weapons. REPLACES the 2026-06-12 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+      "sourceQuality": "primary-news-organization",
+      "reuseCount": 1,
+      "matchedConcepts": [
+        "agents",
+        "research",
+        "institutions",
+        "ai"
+      ],
+      "matchedFacets": [
+        "leading-indicator"
+      ],
+      "reviewed": true,
+      "reviewedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-01",
+      "date": "21 Nov 2026",
+      "maps": "Treaties constrain the use of frontier AI for military R&D and autonomous strategic weapons",
+      "text": "Although most U.N. member states do agree there should be some controls over autonomous weapons, the compromise in Geneva means that, for the next two years at least, weapons that can use artificial intelligence to ma…"
+    },
+    "horizon-orbital-compute-to-proto-dyson": {
+      "id": "news:cnbc-fcc-spacex-orbital-datacentre-approval",
+      "sourceKey": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+      "kind": "news",
+      "activityKind": "news",
+      "authorship": "news",
+      "evidenceOwner": "news",
+      "evidenceMedium": "news",
+      "publisher": "CNBC",
+      "publisherHost": "cnbc.com",
+      "byline": null,
+      "headline": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
+      "quote": "Carr said in a post on X, the social network owned by SpaceX, that the company's Starmind constellation, and \"competitor constellations will use solar power to extend America's lead\" in AI.",
+      "articleDate": "2026-11-25T18:22:59.000Z",
+      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+      "provenance": {
+        "evidenceOwner": "news",
+        "activityKind": "news",
+        "publisher": "CNBC",
+        "publisherHost": "cnbc.com",
+        "byline": null,
+        "publishedAt": "2026-11-25T18:22:59.000Z",
+        "publishedAtSource": "page",
+        "retrievedAt": "2026-12-01",
+        "sourceQuality": "primary-news-organization",
+        "verifiedThrough": "live-fetch+quote-match",
+        "sourceChain": [
+          "live-fetch",
+          "metadata-extract",
+          "quote-match"
+        ],
+        "lastVerifiedAt": "2026-12-01",
+        "textSha256": "5649a2462c271c609accd5939a269fbcd48cac1baefe2ff1e0300dc4a98da49b"
+      },
+      "recency": "news",
+      "matchMethod": "reviewed-news",
+      "matchBasis": "leading-indicator",
+      "assignmentMode": "unique",
+      "evidenceFamily": "orbital-compute",
+      "reuseFamily": "orbital-compute-trajectory",
+      "evidenceType": "leading-indicator",
+      "mappingRationale": "The horizon item is undated and conditional: orbital data centres COULD expand into self-growing solar-powered compute networks on a proto-Dyson trajectory. CNBC reports that the Federal Communications Commission has authorised SpaceX to put 1 million AI-computing satellites in orbit for its Starmind constellation, that the FCC chairman said Starmind and competitor constellations will use solar power to extend America's lead in AI, and that Google and Blue Origin are pursuing orbital plans of their own. That is an observed precursor one rung above the filing the replaced source reported: a regulator has authorised solar-powered compute in orbit at constellation scale. TWO DISAMBIGUATION GUARDS BITE HERE AND BOTH ARE OBSERVED. An authorisation is not deployed capacity: the article reports permission to launch, not launched hardware, and Amazon had called the project a 'lofty ambition rather than a real plan'. Solar satellites are not yet a Dyson swarm, so this evidences a TRAJECTORY and never a swarm. It does not evidence self-growth, self-replication, off-world manufacturing, any Kardashev transition, or that the trajectory will be followed. REPLACES the 2026-08-20 Ars Technica mapping, which can no longer be re-verified before publication because Ars Technica answers the publishing machine with a bot-protection captcha.",
+      "sourceQuality": "primary-news-organization",
+      "reuseCount": 1,
+      "matchedConcepts": [
+        "compute",
+        "energy",
+        "orbitalcompute",
+        "civilizationalenergy",
+        "space",
+        "infrastructure"
+      ],
+      "matchedFacets": [
+        "leading-indicator"
+      ],
+      "reviewed": true,
+      "reviewedAt": "2026-12-01",
+      "lastVerifiedAt": "2026-12-01",
+      "date": "25 Nov 2026",
+      "maps": "Orbital data centres could expand into self-growing solar-powered compute networks on a proto-Dyson trajectory",
+      "text": "Carr said in a post on X, the social network owned by SpaceX, that the company's Starmind constellation, and \"competitor constellations will use solar power to extend America's lead\" in AI."
+    }
+  },
   "currency": {},
   "search": {},
   "reality": [
     {
-      "tag": "LABOUR",
-      "t": "No authoritative source published in the last 14 days matched this theme. Nothing older or unverified has been substituted.",
-      "kind": "none",
-      "recency": "none"
+      "tag": "ABUNDANCE",
+      "t": "Carr said in a post on X, the social network owned by SpaceX, that the company's Starmind constellation, and \"competitor constellations will use so…",
+      "kind": "news",
+      "headline": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
+      "publisher": "CNBC",
+      "publisherHost": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+      "author": null,
+      "recency": "recent",
+      "ageDays": 8,
+      "date": "25 Nov 2026",
+      "publishedAt": "2026-11-25T18:22:59.000Z",
+      "publishedAtSource": "page"
     },
     {
       "tag": "CODE",
-      "t": "No authoritative source published in the last 14 days matched this theme. Nothing older or unverified has been substituted.",
-      "kind": "none",
-      "recency": "none"
+      "t": "The effort required to undertake the project was dropping fast: by May 2026, Claude was writing more than 80% of the code Anthropic merged.",
+      "kind": "news",
+      "headline": "Migrating our Messages API to Rust",
+      "publisher": "Anthropic",
+      "publisherHost": "anthropic.com",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "author": "Anthropic",
+      "recency": "recent",
+      "ageDays": 8,
+      "date": "25 Nov 2026",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "publishedAtSource": "page"
     },
     {
       "tag": "ROBOTS",
+      "t": "Although most U.N. member states do agree there should be some controls over autonomous weapons, the compromise in Geneva means that, for the next …",
+      "kind": "news",
+      "headline": "Killer robots: U.N. talks fall short of hopes for legally binding rules",
+      "publisher": "NPR",
+      "publisherHost": "npr.org",
+      "url": "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones",
+      "author": "Imogen Foulkes",
+      "recency": "recent",
+      "ageDays": 12,
+      "date": "21 Nov 2026",
+      "publishedAt": "2026-11-21T00:00:00.000Z",
+      "publishedAtSource": "page"
+    },
+    {
+      "tag": "LABOUR",
       "t": "No authoritative source published in the last 14 days matched this theme. Nothing older or unverified has been substituted.",
       "kind": "none",
       "recency": "none"
@@ -10114,12 +10196,6 @@
     },
     {
       "tag": "MARKETS",
-      "t": "No authoritative source published in the last 14 days matched this theme. Nothing older or unverified has been substituted.",
-      "kind": "none",
-      "recency": "none"
-    },
-    {
-      "tag": "ABUNDANCE",
       "t": "No authoritative source published in the last 14 days matched this theme. Nothing older or unverified has been substituted.",
       "kind": "none",
       "recency": "none"
@@ -10146,10 +10222,10 @@
   },
   "actualsRefresh": {
     "schemaVersion": 1,
-    "checkedAt": "2026-11-21T20:55:58.668Z",
-    "contentSha256": "12788a2e947b45258db89e7e3b9af9ca35acdc8b2167f23573e2fb3df463cf29",
-    "contentChangedAt": "2026-11-11T00:44:45.091Z",
+    "checkedAt": "2026-12-03T09:45:59.855Z",
+    "contentSha256": "2be5f331fc03973de908d240c45d81b7aab74a69c21fb1a3afd8220d88b7c20f",
+    "contentChangedAt": "2026-12-03T09:45:59.855Z",
     "status": "checked",
-    "note": "Existing reviewed NEWS is unchanged. A source check is not a new reported event."
+    "note": "Reviewed NEWS content changed; publication dates are preserved."
   }
 }
