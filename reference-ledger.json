@@ -2443,7 +2443,7 @@
       "id": "2027-2",
       "sourceId": "ref-056e0ff33675",
       "predictionText": "Full automation of AI R&D remains incomplete, but coding agents materially accelerate model research",
-      "predictionSha256": "766eb6a2cf9b8325e7f4a6e4ffcb9356b2f7d920d76803fdf429d303ed348d56",
+      "predictionSha256": "df48242c649eeec189868fd9ef2b9218ace502e0f23a057b0931dd479ef6b2b3",
       "predictionTextSha256": "1bcc13d2c1f72e48f94e120a93b45746ce0254e193c544bd578db08ea11c2eb5",
       "domain": "technology",
       "excerpt": "To do so, the agent implemented novel custom CUDA kernels and experimented over different parameters of the solution, achieving a solution that runs in 0.64 milliseconds.",
@@ -2459,7 +2459,7 @@
         "evidence": "the agent implemented novel custom CUDA kernels and experimented over different parameters of the solution, achieving a solution that runs in 0.64 milliseconds."
       },
       "reuseFamily": "bounded-ml-research-engineering-evaluation",
-      "reviewedAt": "2026-09-05T00:34:41.188Z",
+      "reviewedAt": "2026-12-04T00:22:03.343Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
