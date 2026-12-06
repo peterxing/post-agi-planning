@@ -18,6 +18,10 @@
     {
       "source": "/support",
       "destination": "https://peterxing.github.io/singularity-daily/support"
+    },
+    {
+      "source": "/speaking",
+      "destination": "https://peterxing.github.io/singularity-daily/speaking"
     }
   ],
   "headers": [
