@@ -668,14 +668,14 @@ const FACET_GUARDS = [
     ],
   },
   {
-    title: /\bimplantable neural interfaces could support high bandwidth bidirectional\b/,
+    title: /\bimplantable neural interfaces support high bandwidth bidirectional\b/,
     all: [
       /\b(?:neuralink|neural implant|brain implant|intracortical|ecog|stentrode|endovascular|implant(?:ed|able) (?:brain computer|brain machine|bci|neural interface)|invasive bci|surgically implanted)\b/,
       /\b(?:communication|control|decode|decoding|stimulation|sensory|bidirectional|bandwidth|prosthe\w*)\b/,
     ],
   },
   {
-    title: /\bgenuinely non invasive neural interfaces could become a separate\b/,
+    title: /\bgenuinely non invasive neural interfaces become a separate\b/,
     all: [
       /\b(?:scalp eeg|eeg|meg|fnirs|transcranial ultrasound|optical brain|external brain)\b/,
       /\b(?:brain|neural|bci|communication|decode|decoding|stimulation)\b/,
@@ -707,7 +707,7 @@ const FACET_GUARDS = [
     text: /\b(?:transcension hypothesis|john smart|universal transcension)\b/,
   },
   {
-    title: /\bruliad research could become forecast relevant\b/,
+    title: /\bruliad research yields discriminating testable physical predictions\b/,
     all: [
       /\b(?:ruliad|rulial|wolfram physics)\b/,
       /\b(?:physics|formalism|prediction|predictions|testable|falsifiable|engineering|computational)\b/,
@@ -1457,7 +1457,7 @@ function passesFacetGuards(text, p){
       && /\b(?:cure|cures|cured|eradicated|approved treatment|clinical breakthrough)\b/.test(normText)
       && /\b(?:low cost clean energy|cheap clean energy|abundant clean energy|commercial fusion|fusion power|energy cost fell|energy costs fell)\b/.test(normText);
   }
-  if (/\bgenuinely non invasive neural interfaces could become a separate\b/.test(normTitle)) {
+  if (/\bgenuinely non invasive neural interfaces become a separate\b/.test(normTitle)) {
     if (/\b(?:wrist|forearm|peripheral).{0,36}\b(?:semg|emg|muscle|motor nerve)\b|\b(?:semg|emg).{0,36}\b(?:wrist|forearm|peripheral|muscle)\b/.test(normText)) return false;
     if (/\b(?:endovascular|stentrode|intravascular|inside a blood vessel)\b/.test(normText)
         && !/\b(?:scalp eeg|eeg|meg|fnirs|transcranial ultrasound|optical brain|external brain)\b/.test(normText)) return false;
@@ -1483,7 +1483,7 @@ function passesFacetGuards(text, p){
       && !/\b(?:dyson|self grow\w*|self expand\w*|mining|manufactur\w*|orbital compute|space data cent(?:er|re))\b/.test(normText)) return false;
   if (/\bcivilizational energy use could climb by measurable orders of magnitude toward kardashev\b/.test(normTitle)
       && !/\b(?:orders of magnitude|increas\w*|grow\w*|rising|rose|capture\w*|consume\w*|use[sd]? \d|\d+(?:\.\d+)?\s*(?:terawatts?|petawatts?|exawatts?|watts?))\b/.test(normText)) return false;
-  if (/\bruliad research could become forecast relevant\b/.test(normTitle)
+  if (/\bruliad research yields discriminating testable physical predictions\b/.test(normTitle)
       && /\b(?:enter the ruliad|travel to the ruliad|ruliad is a destination|ruliad is a simulation|proven asi roadmap)\b/.test(normText)
       && !/\b(?:not|isn t|is not|no evidence)\b/.test(normText)) return false;
   if (SIMULATED_SCALE_CONTEXT.test(normText)

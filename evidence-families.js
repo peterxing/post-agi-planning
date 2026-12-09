@@ -219,10 +219,10 @@ const FAMILY_PREDICTION_IDS = {
   'ai-capability': ['2026-6', '2028-5', '2030-1', '2035-0'],
   'bci-implantable': [
     '2026-7',
-    'horizon-implantable-neural-symbiosis',
+    '2035-7',
   ],
   'bci-non-invasive': [
-    'horizon-non-invasive-neural-symbiosis',
+    '2040-3',
   ],
   'orbital-compute': [
     '2026-8',
@@ -247,7 +247,7 @@ const FAMILY_PREDICTION_IDS = {
   connectomics: ['2028-7', 'horizon-whole-brain-emulation-and-uploading'],
   'civilizational-energy': ['horizon-kardashev-energy-scaling'],
   transcension: ['horizon-transcension-hypothesis'],
-  ruliad: ['horizon-ruliad-testable-physics'],
+  ruliad: ['2040-4'],
 };
 
 const PREDICTION_FAMILY = new Map();

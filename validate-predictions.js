@@ -169,9 +169,13 @@ if (!horizon || typeof horizon !== 'object' || Array.isArray(horizon)) {
       if (/\b20(?:2[6-9]|3\d|40)\b/.test(String(item.t || ''))) problems.push(`${tag}: t must remain undated`);
       // Horizon items carry a conditional best-guess date (the owner's instruction of 22 November
       // 2026): a year-level estimate of when the item could arrive if aligned superintelligence and
-      // every listed prerequisite arrive first. The date lives in its own fields, never in `t`.
+      // every listed prerequisite arrive first. The date lives in its own fields, never in `t`. Since
+      // 9 December 2026 (the owner's instruction) it must fall after 2040: an item whose best guess
+      // falls inside 2026–2040 belongs in the dated timeline, with an unconditional prob.
       if (!Number.isInteger(item.mYear) || item.mYear < 2028 || item.mYear > 2100) {
         problems.push(`${tag}: mYear must be the conditional best-guess year (an integer within 2028–2100)`);
+      } else if (item.mYear <= 2040) {
+        problems.push(`${tag}: ${item.id} is dated ${item.mYear}, inside the 2026–2040 timeline; move it into the dated timeline (year ${item.mYear}) instead of the horizon`);
       } else {
         const expectedBand = horizonBandForYear(item.mYear);
         if (!Number.isInteger(item.m) || item.m < 1 || item.m > 12) problems.push(`${tag}: m must be an integer month in 1–12`);
@@ -219,7 +223,17 @@ if (!horizon || typeof horizon !== 'object' || Array.isArray(horizon)) {
       }
     }
 
-    const findItem = rx => horizon.items.find(item => rx.test(String(item && item.id || '')) || rx.test(String(item && item.t || '')));
+    /* The families below stay explicitly covered wherever their item sits: in the horizon, or, once
+       its best guess falls inside 2026–2040, in the dated timeline (the owner's instruction of
+       9 December 2026). A dated event has no caveat or dependency lists, so it must carry the same
+       distinctions in its title and month basis, which both sites show. */
+    const datedEvents = d.years.flatMap(year => (Array.isArray(year.events) ? year.events : []).filter(Boolean));
+    const findItem = rx => {
+      const item = horizon.items.find(row => rx.test(String(row && row.id || '')) || rx.test(String(row && row.t || '')));
+      if (item) return { text: horizonItemText(item) };
+      const event = datedEvents.find(row => rx.test(String(row.t || '')));
+      return event ? { text: [event.t, event.mBasis].join(' ').toLowerCase() } : null;
+    };
     const implant = findItem(/implantable-neural-symbiosis|implantable neural/i);
     const nonInvasive = findItem(/non-invasive-neural-symbiosis|non-invasive neural/i);
     const uploading = findItem(/whole-brain-emulation|mind uploading/i);
@@ -227,48 +241,48 @@ if (!horizon || typeof horizon !== 'object' || Array.isArray(horizon)) {
     const kardashev = findItem(/kardashev/i);
     const transcension = findItem(/transcension/i);
     const ruliad = findItem(/ruliad/i);
-    if (!implant || !/\bbidirectional\b/.test(horizonItemText(implant)) || !/\bsensory restoration\b/.test(horizonItemText(implant))) {
-      problems.push('horizon missing distinct implantable bidirectional/sensory neural-symbiosis coverage');
+    if (!implant || !/\bbidirectional\b/.test(implant.text) || !/\bsensory restoration\b/.test(implant.text)) {
+      problems.push('horizon or dated timeline missing distinct implantable bidirectional/sensory neural-symbiosis coverage');
     }
     if (!nonInvasive
-        || !/\b(?:eeg|meg|fnirs)\b/.test(horizonItemText(nonInvasive))
-        || !/\bendovascular bcis are minimally invasive, not non-invasive\b/.test(horizonItemText(nonInvasive))
-        || !/\b(?:semg|muscle).*not bcis\b/.test(horizonItemText(nonInvasive))) {
-      problems.push('horizon missing strict genuinely non-invasive neural-interface distinctions');
+        || !/\b(?:eeg|meg|fnirs)\b/.test(nonInvasive.text)
+        || !/\bendovascular bcis are minimally invasive, not non-invasive\b/.test(nonInvasive.text)
+        || !/\b(?:semg|muscle).*not bcis\b/.test(nonInvasive.text)) {
+      problems.push('horizon or dated timeline missing strict genuinely non-invasive neural-interface distinctions');
     }
     if (!uploading
-        || !/\bscanning\b/.test(horizonItemText(uploading))
-        || !/\bbiochemical\b/.test(horizonItemText(uploading))
-        || !/\bfunctional emulation\b/.test(horizonItemText(uploading))
-        || !/\bidentity continuity\b/.test(horizonItemText(uploading))
-        || !/\bchatbot or digital replica\b/.test(horizonItemText(uploading))) {
+        || !/\bscanning\b/.test(uploading.text)
+        || !/\bbiochemical\b/.test(uploading.text)
+        || !/\bfunctional emulation\b/.test(uploading.text)
+        || !/\bidentity continuity\b/.test(uploading.text)
+        || !/\bchatbot or digital replica\b/.test(uploading.text)) {
       problems.push('horizon missing whole-brain-emulation dependencies and upload/replica/identity distinctions');
     }
     if (!dyson
-        || !/\bmining\b/.test(horizonItemText(dyson))
-        || !/\bmanufactur/.test(horizonItemText(dyson))
-        || !/\bsolar\b/.test(horizonItemText(dyson))
-        || !/\bsmall orbital clusters are not a dyson swarm\b/.test(horizonItemText(dyson))) {
+        || !/\bmining\b/.test(dyson.text)
+        || !/\bmanufactur/.test(dyson.text)
+        || !/\bsolar\b/.test(dyson.text)
+        || !/\bsmall orbital clusters are not a dyson swarm\b/.test(dyson.text)) {
       problems.push('horizon missing the gated orbital-compute-to-proto-Dyson trajectory');
     }
     if (!kardashev
-        || !/\borders of magnitude\b/.test(horizonItemText(kardashev))
-        || !/\benergy-use classification\b/.test(horizonItemText(kardashev))
-        || !/\btype i and type ii remain long-horizon\b/.test(horizonItemText(kardashev))) {
+        || !/\borders of magnitude\b/.test(kardashev.text)
+        || !/\benergy-use classification\b/.test(kardashev.text)
+        || !/\btype i and type ii remain long-horizon\b/.test(kardashev.text)) {
       problems.push('horizon missing measurable, non-achievement Kardashev framing');
     }
     if (!transcension
-        || !/\binward\b/.test(horizonItemText(transcension))
-        || !/\bspeculative\b/.test(horizonItemText(transcension))
-        || !/\bno empirical confirmation\b/.test(horizonItemText(transcension))) {
+        || !/\binward\b/.test(transcension.text)
+        || !/\bspeculative\b/.test(transcension.text)
+        || !/\bno empirical confirmation\b/.test(transcension.text)) {
       problems.push('horizon missing speculative, unconfirmed Transcension framing');
     }
     if (!ruliad
-        || !/\btestable\b/.test(horizonItemText(ruliad))
-        || !/\b(?:computational-metaphysics|foundational-physics)\b/.test(horizonItemText(ruliad))
-        || !/\bnot an established physical theory\b/.test(horizonItemText(ruliad))
-        || !/\bnot .*simulation to enter\b/.test(horizonItemText(ruliad))) {
-      problems.push('horizon missing cautious, testability-gated ruliad framing');
+        || !/\btestable\b/.test(ruliad.text)
+        || !/\b(?:computational-metaphysics|foundational-physics)\b/.test(ruliad.text)
+        || !/\bnot an established physical theory\b/.test(ruliad.text)
+        || !/\bnot .*simulation to enter\b/.test(ruliad.text)) {
+      problems.push('horizon or dated timeline missing cautious, testability-gated ruliad framing');
     }
   }
 }

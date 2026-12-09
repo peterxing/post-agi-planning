@@ -147,6 +147,11 @@ const SUBJECTS = {
   '2035-4': ['persuasion', 'influence operation', 'international control'],
   '2035-5': ['ai welfare', 'model welfare', 'legal personhood', 'ai rights', 'moral status'],
   '2035-6': ['mechanistic interpretability', 'interpretability', 'sparse autoencoder', 'circuit analysis', 'deception detection', 'linear probe'],
+  // Moved here from the horizon on 9 December 2026. Invasiveness is LOAD-BEARING on both neural
+  // forecasts (this one and 2040-3), so a non-invasive EEG study must not be admissible here and an
+  // intracortical result must not be admissible there. Without this split a scalp-EEG motor-imagery
+  // paper matched the IMPLANTABLE item.
+  '2035-7': ['intracortical', 'neuralink', 'neural implant', 'implanted electrode', 'neuroprosthes', 'cortical implant', 'braingate', 'implanted brain-computer interface', 'invasive brain-computer interface'],
 
   // ---- 2036 --------------------------------------------------------------------------
   '2036-0': ['installed base', 'robot population', 'agent population'],
@@ -185,21 +190,19 @@ const SUBJECTS = {
   '2040-0': ['full automation', 'all human labor', 'all human labour', 'complete automation'],
   '2040-1': ['lift the pause', 'superhuman ai', 'scaling resumption'],
   '2040-2': ['critical infrastructure', 'kill switch', 'shutdown', 'systemic dependency'],
+  // Moved here from the horizon on 9 December 2026, with the invasiveness split noted at 2035-7 and
+  // the same narrow ruliad subjects; neither became easier to support by gaining a date.
+  '2040-3': ['non-invasive brain', 'noninvasive brain', 'non-invasive neural', 'eeg', 'magnetoencephalograph', 'fnirs', 'functional ultrasound', 'wearable brain', 'scalp recording', 'motor imagery'],
+  '2040-4': ['ruliad', 'wolfram physics', 'hypergraph', 'computational irreducibility', 'discrete spacetime'],
 
   // ---- Post-superintelligence horizon -------------------------------------------------
-  // These seven are deliberately undated and deliberately hard to support. A currency link
-  // attaches only when the article is squarely about that specific horizon, never merely
-  // about an adjacent technology.
-  // Invasiveness is LOAD-BEARING on both neural horizon items, so a non-invasive EEG study
-  // must not be admissible here and an intracortical result must not be admissible there.
-  // Without this split a scalp-EEG motor-imagery paper matched the IMPLANTABLE horizon.
-  'horizon-implantable-neural-symbiosis': ['intracortical', 'neuralink', 'neural implant', 'implanted electrode', 'neuroprosthes', 'cortical implant', 'braingate', 'implanted brain-computer interface', 'invasive brain-computer interface'],
-  'horizon-non-invasive-neural-symbiosis': ['non-invasive brain', 'noninvasive brain', 'non-invasive neural', 'eeg', 'magnetoencephalograph', 'fnirs', 'functional ultrasound', 'wearable brain', 'scalp recording', 'motor imagery'],
+  // These are deliberately hard to support (four since 9 December 2026, when the three dated
+  // inside 2040 moved into the timeline above). A currency link attaches only when the article
+  // is squarely about that specific horizon, never merely about an adjacent technology.
   'horizon-whole-brain-emulation-and-uploading': ['whole-brain emulation', 'whole brain emulation', 'mind uploading', 'brain emulation', 'connectome', 'brain preservation', 'digital mind'],
   'horizon-orbital-compute-to-proto-dyson': ['dyson', 'orbital data cent', 'orbital compute', 'space-based solar power', 'in-space manufacturing', 'space manufacturing', 'asteroid mining', 'self-replicating'],
   'horizon-kardashev-energy-scaling': ['kardashev', 'space-based solar power', 'civilizational energy', 'civilisational energy', 'type i civilization', 'energy capture'],
   'horizon-transcension-hypothesis': ['transcension', 'seti', 'femtotechnology', 'landauer', 'reversible computing', 'computational density', 'black hole computer'],
-  'horizon-ruliad-testable-physics': ['ruliad', 'wolfram physics', 'hypergraph', 'computational irreducibility', 'discrete spacetime'],
 };
 
 /*

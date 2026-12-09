@@ -113,6 +113,10 @@ const ALLOWED_EGRESS_HOSTS = new Set([
   'pmc.ncbi.nlm.nih.gov', 'www.cdc.gov', 'news.microsoft.com', 'ifr.org',
   'news.utexas.edu', 'flywire.ai', 'www.caltech.edu', 'www.energyinst.org',
   'writings.stephenwolfram.com',
+  // Reviewed 2026-12-09: UC Davis Health's own release of its peer-reviewed intracortical BCI home-use study, the
+  // reference for 2035-7 since www.nih.gov began answering 403 behind Cloudflare to every client. A research
+  // institution's first-party page, not a republisher; reference egress only, never NEWS admission.
+  'health.ucdavis.edu',
   // Individually fetched and reviewed for the complete 2026-09-05 reference roster.
   // These are reference publishers, not automatic NEWS admission or live metric adapters.
   'apfc.org', 'bidenwhitehouse.archives.gov', 'citizens-initiative.europa.eu',

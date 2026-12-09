@@ -430,31 +430,31 @@ const fixtures = [
   {
     name: 'external EEG communication BCI supports non-invasive path',
     expect: true,
-    title: 'Genuinely non-invasive neural interfaces could become a separate, lower-risk path to communication and augmentation',
+    title: 'Genuinely non-invasive neural interfaces become a separate, lower-risk path to communication and augmentation',
     text: 'A non-invasive scalp EEG brain-computer interface decoded communication commands without implanted hardware.',
   },
   {
     name: 'implanted intracortical control supports the implantable path',
     expect: true,
-    title: 'Implantable neural interfaces could support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration',
+    title: 'Implantable neural interfaces support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration',
     text: 'An AI-assisted implanted intracortical BCI decoded cursor control and supported bidirectional sensory stimulation.',
   },
   {
     name: 'non-invasive BCI control is not evidence for the implantable path',
     expect: false,
-    title: 'Implantable neural interfaces could support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration',
+    title: 'Implantable neural interfaces support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration',
     text: 'A non-invasive scalp EEG BCI decoded computer control without implanted hardware.',
   },
   {
     name: 'wrist sEMG is not a non-invasive BCI',
     expect: false,
-    title: 'Genuinely non-invasive neural interfaces could become a separate, lower-risk path to communication and augmentation',
+    title: 'Genuinely non-invasive neural interfaces become a separate, lower-risk path to communication and augmentation',
     text: 'A wrist sEMG band reads peripheral muscle signals for fast computer control.',
   },
   {
     name: 'endovascular BCI is minimally invasive, not non-invasive',
     expect: false,
-    title: 'Genuinely non-invasive neural interfaces could become a separate, lower-risk path to communication and augmentation',
+    title: 'Genuinely non-invasive neural interfaces become a separate, lower-risk path to communication and augmentation',
     text: 'An endovascular Stentrode BCI implanted inside a blood vessel enables computer control.',
   },
   {
@@ -510,13 +510,13 @@ const fixtures = [
   {
     name: 'testable ruliad physics is accepted',
     expect: true,
-    title: 'Ruliad research could become forecast-relevant only if it yields discriminating, testable physical predictions or engineering consequences',
+    title: 'Ruliad research yields discriminating, testable physical predictions or engineering consequences',
     text: 'Wolfram’s ruliad formalism needs a testable physics prediction and independent experimental comparison.',
   },
   {
     name: 'ruliad is not a simulation destination',
     expect: false,
-    title: 'Ruliad research could become forecast-relevant only if it yields discriminating, testable physical predictions or engineering consequences',
+    title: 'Ruliad research yields discriminating, testable physical predictions or engineering consequences',
     text: 'The ruliad is a destination and simulation that superintelligence will let us enter.',
   },
   {

@@ -1,5 +1,6 @@
 // month-estimates.js — the canonical, auditable source of truth for Part 2 of the
-// currency directive: an estimated month for each of the 96 DATED events.
+// currency directive: an estimated month for each DATED event (96 until 9 December 2026,
+// 99 since three horizon items moved into the dated timeline).
 //
 // DESIGN RULES, enforced by validate-predictions.js and verify-currency.js:
 //
@@ -19,13 +20,17 @@
 //     month field still carries early/mid/late-year information; the band states how much
 //     of that information to trust.
 //
-//  4. THE SEVEN POST-SUPERINTELLIGENCE HORIZON ITEMS CARRY A CONDITIONAL BEST-GUESS YEAR
+//  4. THE POST-SUPERINTELLIGENCE HORIZON ITEMS CARRY A CONDITIONAL BEST-GUESS YEAR
 //     (the owner's instruction of 22 November 2026; until then they were deliberately
 //     undated). The date answers "when, if aligned superintelligence and every listed
 //     prerequisite arrive first", never "when, unconditionally". It is a year-level estimate
-//     with a band of several years (horizonBandForYear), it must fall after the ungoverned
-//     superintelligence anchor, and its basis states the pace evidence and the assumption.
-//     HORIZON_ESTIMATES below is its canonical table.
+//     with a band of several years (horizonBandForYear), it must fall after 2040, and its
+//     basis states the pace evidence and the assumption. HORIZON_ESTIMATES below is its
+//     canonical table. An item whose best guess falls inside 2026–2040 belongs in the dated
+//     timeline instead (the owner's instruction of 9 December 2026): it moves there with an
+//     unconditional `prob`, outcome wording and a MONTH_ESTIMATES row, as implantable neural
+//     symbiosis (2035-7), non-invasive neural interfaces (2040-3) and testable ruliad
+//     physics (2040-4) did that day, leaving four horizon items.
 //
 //  5. MONTHS NEVER MOVE `prob`. A pace finding that genuinely warrants a probability change
 //     goes through the existing anti-churn reassessment with revisedAt + changeNote,
@@ -165,6 +170,7 @@ const MONTH_ESTIMATES = {
   '2035-4': { m: 8, basis: 'International controls follow documented capability by a twelve-to-eighteen month rulemaking and ratification cycle.' },
   '2035-5': { m: 10, basis: 'Legal-status and corporate-governance changes are adopted on annual reporting and legislative cycles that conclude in Q4.' },
   '2035-6': { m: 6, basis: 'Interpretability results publish on annual conference cycles whose acceptances land mid-year.' },
+  '2035-7': { m: 6, basis: "In November 2026 the FDA approved Neuralink's LINK study, the first US pivotal trial of an implanted brain-computer interface, after more than 30 implanted participants, and in July 2026 Pitt and UChicago reported touch-restoring cortical stimulation in five people over 27 implant-years without a serious adverse event. Approvals for implanted communication BCIs follow from about 2030; bidirectional systems that add sensory restoration need their own pivotal trials, so the best guess is mid-2035." },
 
   // ---- 2036 · band +/-12 · displayed as a year -------------------------------------
   '2036-0': { m: 12, basis: 'Worker and robot installed-base totals close on annual statistics at year end.' },
@@ -203,6 +209,8 @@ const MONTH_ESTIMATES = {
   '2040-0': { m: 12, basis: 'A full-coverage automation claim resolves against year-end annual statistics.' },
   '2040-1': { m: 6, basis: 'A lift decision follows the preceding year of cap-revision negotiation by roughly two quarters.' },
   '2040-2': { m: 9, basis: 'Assessed against annual critical-infrastructure dependency reviews published in the second half.' },
+  '2040-3': { m: 6, basis: "Genuinely non-invasive interfaces (scalp EEG, wearable MEG, fNIRS, ultrasound or optical sensing) remain laboratory and bedside demonstrations in 2026, far below implanted bandwidth. They need clinically useful external sensing, multi-site validation and safe portable home use, about five years behind the implanted path, so the best guess is mid-2040. Endovascular BCIs are minimally invasive, not non-invasive, and wrist sEMG or other peripheral muscle and nerve interfaces are not BCIs, so neither counts." },
+  '2040-4': { m: 6, basis: "More than six years after the Wolfram Physics Project began, the ruliad has produced no accepted quantitative prediction that differs from established physics. If AI-accelerated theoretical physics arrives in the late 2030s, as this timeline expects of science generally, a discriminating, testable result is most likely around mid-2040, if the framework yields one at all. The ruliad is a computational-metaphysics and foundational-physics research construct, not an established physical theory, a destination or a simulation to enter." },
 };
 
 /*
@@ -239,19 +247,17 @@ const PREREQUISITES = [
 
 /*
  * Conditional best-guess dates for the post-superintelligence horizon, keyed by horizon id.
- * `y` is the year, `m` the month the year-level window is centred on (mid-year), and
+ * `y` is the year (after 2040: an item dated inside 2026–2040 moves into the dated timeline),
+ * `m` the month the year-level window is centred on (mid-year), and
  * `basis` the pace evidence plus the assumption that aligned superintelligence and every
  * listed prerequisite arrive first. predictions.json carries the same values as
  * mYear, m, mBand (horizonBandForYear), mPrecision and mBasis, and must match exactly.
  */
 const HORIZON_ESTIMATES = {
-  'implantable-neural-symbiosis': { y: 2035, m: 6, basis: 'In 2026 implanted BCIs are still in early-feasibility safety trials, with single-participant home-use records and no pivotal trial or approval. Pivotal trials and approval for chronic home use take years more, and bidirectional sensory restoration follows communication; aligned superintelligence after 2028–2030 can speed materials and decoding but not years of clinical follow-up, so if every prerequisite is met the best guess is the mid-2030s.' },
-  'non-invasive-neural-symbiosis': { y: 2040, m: 6, basis: 'Genuinely non-invasive interfaces remain far below implanted bandwidth in 2026, with laboratory demonstrations rather than reproduced home use. They need better external sensing (wearable MEG, ultrasound or optical) and multi-site validation, so even with aligned superintelligence speeding sensing and decoding, the conditional best guess sits about five years after the implanted path, around 2040.' },
   'whole-brain-emulation-and-uploading': { y: 2050, m: 6, basis: 'The largest synapse-resolution maps in 2026 cover a fly brain and a cubic millimetre of mouse cortex, and no functional emulation of a whole brain exists; a survey of 312 neuroscientists published in 2025 put human whole-brain emulation no earlier than 2125 at human research pace. If aligned superintelligence speeds scanning, preservation and modelling research several-fold from the 2030s, the conditional best guess is around 2050, with identity continuity still unresolved.' },
   'orbital-compute-to-proto-dyson': { y: 2046, m: 6, basis: 'SpaceX plans its first orbital data-centre satellites for late 2027 and this timeline now expects the first 1 MW orbital platform around 2030, but a self-growing network also needs autonomous off-world mining, refining and manufacturing, which in 2026 remain at the experiment stage. If aligned superintelligence and those industries mature, growth that uses a measured share of off-world material is a conditional best guess for the mid-2040s.' },
   'kardashev-energy-scaling': { y: 2050, m: 6, basis: "World energy supply grows by about 2% a year in 2026, so a tenfold rise would take more than a century at today's pace. If aligned superintelligence brings the explosive growth that later forecasts on this timeline describe, and power, storage and heat rejection scale with it, the first sustained order-of-magnitude rise in measured energy use is a conditional best guess for around 2050; Type I and Type II remain long-horizon reference points." },
   'transcension-hypothesis': { y: 2060, m: 6, basis: 'This is a speculative hypothesis with no empirical confirmation, so its date is the least certain on the site. It needs superintelligence first and then a deliberate choice of density over expansion once outward infrastructure is possible, so the conditional best guess sits after the outward branch of the mid-2040s, around 2060, with about nine years either side.' },
-  'ruliad-testable-physics': { y: 2040, m: 6, basis: 'Six years after the Wolfram Physics Project began, the ruliad has produced no accepted quantitative prediction that differs from established physics. If aligned superintelligence speeds up theoretical physics the way this timeline expects science to accelerate in the late 2030s, a discriminating, testable result is a conditional best guess for around 2040, if the framework yields one at all.' },
 };
 
 module.exports = {

@@ -116,6 +116,19 @@ it must fall after the ungoverned superintelligence anchor, its basis must state
 evidence and that assumption, and the site must present it as conditional. Move it only when the
 evidence for a prerequisite or the anchor changes materially, never for daily novelty.
 
+**The horizon holds only best guesses after 2040** (the owner's instruction of 9 December 2026:
+"bring them into the relevant years if within the 2040 or earlier timeframe"). An item whose best
+guess falls inside 2026–2040 moves into the dated timeline under that year, appended so no existing
+id shifts: its title states the outcome rather than a possibility, its `conditionalProb` becomes an
+unconditional `prob` (roughly the conditional value times the chance that aligned superintelligence
+and its prerequisites arrive in time), it takes a reasoned `MONTH_ESTIMATES` row with the dated band,
+and the family distinctions that its caveat carried move into its `mBasis`, which both sites show.
+Its evidence-family, news, currency, reference and game bindings are re-keyed to the new id and
+re-reviewed against the new wording, the matcher's title-keyed facet guards and fixtures follow the
+new title, and the Daily's scorecard gains its test. On 9 December 2026 implantable neural symbiosis
+became 2035-7, genuinely non-invasive neural interfaces 2040-3 and testable ruliad physics 2040-4.
+`validate-predictions.js` fails a horizon item dated inside 2040.
+
 Every item follows an evidence ladder:
 
 1. **Observed precursor** — a real, accurately described result, registration, launch or measurement.
@@ -128,7 +141,9 @@ indicator, but cannot substitute for a clinical result, deployment, measured eng
 theoretical validation. Horizon wording and `conditionalProb` change only when evidence or a
 dependency changes materially; never rewrite them for daily novelty.
 
-Maintain explicit coverage of these families:
+Maintain explicit coverage of these families, wherever the item sits: in the horizon, or in the
+dated timeline once its best guess falls inside 2040 (then its title and `mBasis` carry the
+distinctions, and `validate-predictions.js` and `verify-perpred.js` look for them there):
 
 - **Neural symbiosis:** implantable and genuinely non-invasive pathways remain separate. Cover
   bidirectional communication, sensory restoration/augmentation and possible aligned-ASI
@@ -302,7 +317,8 @@ Rules that make this reach rather than dilution:
    fix the data, or accept the uncited record. An unsupported claim is published as **uncited** with
    its reason stated — that is a correct outcome, not a gap to be filled. Nothing self-approves.
 12. **Keep the horizon dependency-gated and conditionally dated.** Do not add years after 2040 to
-   the dated timeline. Every horizon item needs a stable ID, epistemic label, conditional
+   the dated timeline, and keep every horizon best guess after 2040: an item dated inside 2040
+   moves into the dated timeline (see above). Every horizon item needs a stable ID, epistemic label, conditional
    plausibility, 2-4 dependencies, 2-4 indicators, a caveat, a curated topic-term match definition
    and a conditional best-guess date (see above). Run the same unique-source-first
    allocation across dated and horizon items; horizon keys are `horizon-STABLE-ID`.

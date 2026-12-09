@@ -1326,12 +1326,12 @@ const NEWS_GROUPS = [
   },
   {
     source: "commsbio-intracortical-bci-decoding",
-    ids: ["horizon-implantable-neural-symbiosis"],
+    ids: ["2035-7"],
     evidenceType: "leading-indicator",
     evidenceBasis: "peer-reviewed-result",
     reuseFamily: "implantable-bci-bandwidth",
-    rationale: "A peer-reviewed study reports a low-power feature that improves decoding performance from intracortical recordings across datasets, bearing directly on the bandwidth and power budget an implanted interface must meet. It evidences incremental progress on the read side of an implanted link; it does not evidence bidirectional symbiosis, sensory restoration, or any high-bandwidth human–AI channel.",
-    reviewedAt: "2026-08-24",
+    rationale: "A peer-reviewed study reports a low-power feature that improves decoding performance from intracortical recordings across datasets, bearing directly on the bandwidth and power budget an implanted interface must meet. It evidences incremental progress on the read side of an implanted link; it does not evidence bidirectional symbiosis, sensory restoration, or any high-bandwidth human–AI channel. RE-REVIEWED 2026-12-09 against the outcome wording this forecast took when it moved from the post-superintelligence horizon into the dated timeline as 2035-7: the facets it does and does not evidence are unchanged.",
+    reviewedAt: "2026-12-09",
   },
   {
     source: "cnbc-ai-lab-lobbying-gap",
@@ -1496,12 +1496,12 @@ const NEWS_GROUPS = [
   },
   {
     source: "nature-noninvasive-mi-bci",
-    ids: ["horizon-non-invasive-neural-symbiosis"],
+    ids: ["2040-3"],
     evidenceType: "leading-indicator",
     evidenceBasis: "peer-reviewed-result",
     reuseFamily: "non-invasive-bci",
-    rationale: "The horizon item is about GENUINELY non-invasive interfaces as a separate, lower-risk path. This peer-reviewed Nature Communications study is on scalp-recorded EEG motor-imagery BCI and states directly that non-invasive EEG BCIs are the safer, more accessible alternative. The disambiguation guard holds: EEG is scalp-recorded, so this is not an implanted or endovascular interface. It evidences the path's viability, not its arrival.",
-    reviewedAt: "2026-08-17",
+    rationale: "The forecast is about GENUINELY non-invasive interfaces becoming a separate, lower-risk path. This peer-reviewed Nature Communications study is on scalp-recorded EEG motor-imagery BCI and states directly that non-invasive EEG BCIs are the safer, more accessible alternative. The disambiguation guard holds: EEG is scalp-recorded, so this is not an implanted or endovascular interface. It evidences the path's viability, not its arrival. RE-REVIEWED 2026-12-09 when the item moved from the post-superintelligence horizon into the dated timeline as 2040-3 with outcome wording.",
+    reviewedAt: "2026-12-09",
   },
   /* IN-WINDOW GROUPS reviewed 2026-08-17. Both articles were published inside the 14-day window,
      so these are CITED rather than CONTEXT. Each rationale states what the article evidences AND

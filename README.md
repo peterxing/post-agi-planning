@@ -2,8 +2,9 @@
 
 A living, data-driven civilization forecast and long-form guide to the post-AGI transition. The
 REHOBOAM timeline spans **2026–2040** across six domains, plus a dependency-gated
-post-superintelligence horizon whose items carry conditional best-guess dates (since 22 Nov 2026),
-and is published at [peterxing.com](https://peterxing.com).
+post-superintelligence horizon whose items carry conditional best-guess dates after 2040 (dated
+since 22 Nov 2026; since 9 Dec 2026 an item dated inside 2040 moves into the timeline), and is
+published at [peterxing.com](https://peterxing.com).
 
 ## Evidence contract
 
@@ -152,7 +153,8 @@ browse-evidence.js ──browses──> publishers' own search pages ──> pro
 - **`validate-predictions.js`** enforces schema plus portfolio coherence: exact/near duplicates,
   repeated valuation/science/AI-R&D endpoints, conventional career milestones after full automation,
   and unlabelled top-expert milestones after an earlier ungoverned ASI branch all fail publication.
-  Similar later events must advance a threshold, scope, deployment stage, or branch.
+  Similar later events must advance a threshold, scope, deployment stage, or branch. A horizon item
+  dated inside 2040 fails too: it belongs in the dated timeline (REVISE-PREDICTIONS.md).
 - **`refresh-signals.js`** builds `signals.json`: it verifies every reviewed news citation live,
   publishes an uncited record for every prediction without one, and fails closed rather than
   approximating.

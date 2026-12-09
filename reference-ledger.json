@@ -1,44 +1,19 @@
 {
   "schemaVersion": 1,
   "sources": {
-    "ref-b5286382df13": {
-      "url": "https://www.nih.gov/news-events/nih-research-matters/brain-computer-device-helps-man-speak",
+    "ref-9639f22326b9": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11304553/",
       "urls": [
-        "https://www.nih.gov/news-events/nih-research-matters/brain-computer-device-helps-man-speak"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11304553/"
       ],
-      "title": "Brain-computer device helps man speak",
-      "organization": "National Institutes of Health",
-      "quality": "official-agency",
-      "transport": "browser",
-      "format": "html",
-      "publishedAt": "2026-07-14",
-      "dateEvidence": "July 14, 2026",
-      "retrievedAt": "2026-09-05",
-      "reuse": [
-        {
-          "family": "implantable-neural-communication",
-          "domains": [
-            "technology"
-          ],
-          "ids": [
-            "horizon-implantable-neural-symbiosis"
-          ]
-        }
-      ]
-    },
-    "ref-47e27d029551": {
-      "url": "https://news.utexas.edu/2023/05/01/brain-activity-decoder-can-reveal-stories-in-peoples-minds/",
-      "urls": [
-        "https://news.utexas.edu/2023/05/01/brain-activity-decoder-can-reveal-stories-in-peoples-minds/"
-      ],
-      "title": "Brain Activity Decoder Can Reveal Stories in People’s Minds",
-      "organization": "The University of Texas at Austin",
-      "quality": "official-research",
+      "title": "Semantic reconstruction of continuous language from non-invasive brain recordings",
+      "organization": "Nature Neuroscience; Tang, LeBel, Jain and Huth",
+      "quality": "peer-reviewed",
       "transport": "https",
       "format": "html",
-      "publishedAt": "2023-05-01T15:01:19+00:00",
-      "dateEvidence": "2023-05-01T15:01:19+00:00",
-      "retrievedAt": "2026-09-05",
+      "publishedAt": "2023-05-01",
+      "dateEvidence": "2023 May 1",
+      "retrievedAt": "2026-12-09",
       "reuse": [
         {
           "family": "noninvasive-neural-communication",
@@ -46,7 +21,7 @@
             "technology"
           ],
           "ids": [
-            "horizon-non-invasive-neural-symbiosis"
+            "2040-3"
           ]
         }
       ]
@@ -171,7 +146,7 @@
             "technology"
           ],
           "ids": [
-            "horizon-ruliad-testable-physics"
+            "2040-4"
           ]
         }
       ]
@@ -2197,6 +2172,31 @@
           ]
         }
       ]
+    },
+    "ref-8174f7fd8696": {
+      "url": "https://health.ucdavis.edu/news/headlines/brain-computer-interface-enables-independent-accurate-communication-for-man-living-with-als/2026/06",
+      "urls": [
+        "https://health.ucdavis.edu/news/headlines/brain-computer-interface-enables-independent-accurate-communication-for-man-living-with-als/2026/06"
+      ],
+      "title": "Brain-computer interface enables independent, accurate communication for man living with ALS",
+      "organization": "UC Davis Health",
+      "quality": "official-research",
+      "transport": "https",
+      "format": "html",
+      "publishedAt": "2026-06-15",
+      "dateEvidence": "June 15, 2026",
+      "retrievedAt": "2026-12-09",
+      "reuse": [
+        {
+          "family": "implantable-neural-communication",
+          "domains": [
+            "technology"
+          ],
+          "ids": [
+            "2035-7"
+          ]
+        }
+      ]
     }
   },
   "mappings": [
@@ -4200,27 +4200,27 @@
       "reviewedBy": "Agent review under user authorization"
     },
     {
-      "id": "horizon-implantable-neural-symbiosis",
-      "sourceId": "ref-b5286382df13",
-      "predictionText": "Implantable neural interfaces could support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration",
-      "predictionSha256": "e785ab465519483298ef1a2eda81f5f5fd9662dc472237dd5d9c82ccc5f26832",
-      "predictionTextSha256": "6ca40361592646197692f32799219ddb32c47609439b16947088f0a1bfe8033f",
+      "id": "2035-7",
+      "sourceId": "ref-8174f7fd8696",
+      "predictionText": "Implantable neural interfaces support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration",
+      "predictionSha256": "602e73d6afdef18a21a352a28fad9372867c2e095034d22d6924c243193554ab",
+      "predictionTextSha256": "2f49113975a652af198406edb677eb9d2b055c4d73794252aa6592b3cd8d4741",
       "domain": "technology",
-      "excerpt": "After almost 23 months, he had used it for more than 3,800 hours of in-person conversations, video calls, email, and text messaging.",
+      "excerpt": "Over nearly two years, Harrell used the BCI system in his home for more than 3,800 hours.",
       "relation": "precursor",
       "direction": "supports-prerequisite",
       "facet": "Durable implanted neural decoding for practical communication outside a laboratory.",
-      "why": "Reported long-term intracortical speech and cursor use at home is a concrete step toward stable implanted communication interfaces, one of this horizon's prerequisites.",
+      "why": "Reported long-term intracortical speech and cursor use at home is a concrete step toward stable implanted communication interfaces, one of this forecast's prerequisites.",
       "doesNotEstablish": "One participant's speech/cursor decoding is not high-bandwidth bidirectional human-AI symbiosis, sensory restoration, multi-patient reproducibility or general chronic-use regulatory approval.",
       "metric": {
         "value": 3800,
         "operator": ">",
         "unit": "hours of reported communication use",
-        "coverage": "One participant with ALS, after almost 23 months; not population-level bidirectional symbiosis.",
-        "evidence": "After almost 23 months, he had used it for more than 3,800 hours of in-person conversations, video calls, email, and text messaging."
+        "coverage": "One participant with ALS, over nearly two years; not population-level bidirectional symbiosis.",
+        "evidence": "Over nearly two years, Harrell used the BCI system in his home for more than 3,800 hours."
       },
       "reuseFamily": "implantable-neural-communication",
-      "reviewedAt": "2026-11-21T20:49:13.992Z",
+      "reviewedAt": "2026-12-09T02:27:15.468Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
@@ -4247,13 +4247,13 @@
       "reviewedBy": "Agent review under user authorization"
     },
     {
-      "id": "horizon-non-invasive-neural-symbiosis",
-      "sourceId": "ref-47e27d029551",
-      "predictionText": "Genuinely non-invasive neural interfaces could become a separate, lower-risk path to communication and augmentation",
-      "predictionSha256": "575b02d4c354089560e8a2d9c06c71c062131d7800ab10a5bc19a9d5ac732c4c",
-      "predictionTextSha256": "49b2e691d22ef115350817056d6955c438aa962da306521f2885c5a715093120",
+      "id": "2040-3",
+      "sourceId": "ref-9639f22326b9",
+      "predictionText": "Genuinely non-invasive neural interfaces become a separate, lower-risk path to communication and augmentation",
+      "predictionSha256": "3ba1f0a7d9b45183b938f6cd3580b0638339f7962016dfd4a8794f59107a4531",
+      "predictionTextSha256": "3bfc626b47874c90fe760fe495170e1daca8b0e8013fb92e4eb27e988c3040ae",
       "domain": "technology",
-      "excerpt": "Unlike other language decoding systems in development, this system does not require subjects to have surgical implants, making the process noninvasive.",
+      "excerpt": "Here we introduce a non-invasive decoder that reconstructs continuous language from cortical semantic representations recorded using functional magnetic resonance imaging (fMRI).",
       "relation": "precursor",
       "direction": "supports-prerequisite",
       "facet": "Language-related decoding without implanted hardware.",
@@ -4261,7 +4261,7 @@
       "doesNotEstablish": "It needs a large laboratory scanner, extensive person-specific training and cooperation; it does not establish portable daily use, exact thought transcription, safe stimulation, cognitive augmentation or a lower overall clinical-risk profile.",
       "metric": null,
       "reuseFamily": "noninvasive-neural-communication",
-      "reviewedAt": "2026-11-21T20:49:13.992Z",
+      "reviewedAt": "2026-12-09T02:27:15.468Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {
@@ -4283,11 +4283,11 @@
       "reviewedBy": "Agent review under user authorization"
     },
     {
-      "id": "horizon-ruliad-testable-physics",
+      "id": "2040-4",
       "sourceId": "ref-a114147745ae",
-      "predictionText": "Ruliad research could become forecast-relevant only if it yields discriminating, testable physical predictions or engineering consequences",
-      "predictionSha256": "2f22f774b23c46227d2decc083f304388c03e6bd5a6baf17b3d70df4671285b3",
-      "predictionTextSha256": "c1c13658a8fefb2338f78aeaf0d86040df3dfee4e0637c3ccba27ac8c06f4751",
+      "predictionText": "Ruliad research yields discriminating, testable physical predictions or engineering consequences",
+      "predictionSha256": "e1eb9620c4688d3dcedb66a1bf61e6a4bd5ffef1cce0f000b744c59e0003e248",
+      "predictionTextSha256": "aaeb1cc901f919a5cb9c02d6b5107f56aaa9cb3e08995b751c43ab7fe6440937",
       "domain": "technology",
       "excerpt": "The full ruliad involves taking the infinite limits of all possible rules, all possible initial conditions and all possible steps.",
       "relation": "theory",
@@ -4297,7 +4297,7 @@
       "doesNotEstablish": "An author's theoretical essay is not independent empirical corroboration. This reference does not meet the forecast's discriminating-test, independent-replication or engineering-consequence conditions and must not be labelled evidence that they have been achieved.",
       "metric": null,
       "reuseFamily": "ruliad-formalism-and-testability",
-      "reviewedAt": "2026-11-21T20:49:13.992Z",
+      "reviewedAt": "2026-12-09T02:27:15.468Z",
       "reviewedBy": "Agent review under user authorization"
     },
     {

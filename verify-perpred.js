@@ -29,7 +29,10 @@ async function main(){
     assert(row.caveat?.trim());assert(Number.isFinite(row.conditionalProb)&&row.conditionalProb>=0&&row.conditionalProb<=100);
     assert(!/\bfrom:\s*peterxing\b|x\.com|twitter\.com/i.test(row.match.search));
   }
-  const caveats=horizon.items.map(row=>`${row.t} ${row.caveat}`).join(' ').toLowerCase();
+  /* Since 9 December 2026 an item whose best guess falls inside 2040 sits in the dated timeline and
+     carries these distinctions in its title and month basis, so they are looked for there too. */
+  const caveats=[...horizon.items.map(row=>`${row.t} ${row.caveat}`),
+    ...predictions.years.flatMap(year=>year.events.map(event=>`${event.t} ${event.mBasis}`))].join(' ').toLowerCase();
   for(const text of ['endovascular bcis are minimally invasive, not non-invasive','chatbot or digital replica','small orbital clusters are not a dyson swarm','energy-use classification','no empirical confirmation','not an established physical theory'])assert(caveats.includes(text));
   const browser=await chromium.launch({channel:'msedge',headless:true});
   try{

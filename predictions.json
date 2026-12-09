@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T00:22:03.343Z",
-  "basis": "The 4 December 2026 daily date review moved 1 best guess on verified reporting. Full automation of AI R&D remains incomplete, but coding agents materially accelerate model research: Moved from June 2027 to January 2027: METR's independent assessment (5 November 2026) found Anthropic improving its models at around twice its earlier rate, mostly through its use of AI as an assistant while people direct the research, so the acceleration expected by mid-2027 is already measured. Probabilities, wording, branches and evidence bindings are unchanged; the changed records' reference and game bindings were re-reviewed and re-pinned. X discussion stays withheld under its named, reviewed state.",
+  "updated": "2026-12-09T02:27:15.468Z",
+  "basis": "On 9 December 2026, at the owner's request, the three post-superintelligence horizon items whose conditional best guess fell inside 2026–2040 moved into the dated timeline, each reassessed first: implantable neural symbiosis became 2035-7 (mid-2035, 45%), genuinely non-invasive neural interfaces 2040-3 (mid-2040, 30%) and testable ruliad physics 2040-4 (mid-2040, 7%). Neuralink's FDA-approved LINK pivotal study (25 November 2026) and Pitt and UChicago's 27 implant-years of safe touch-restoring cortical stimulation (Science Translational Medicine, 15 July 2026) keep mid-2035 for approved bidirectional implants, and nothing in 2026 moves the other two. Their conditional probabilities became unconditional ones, their titles now state outcomes rather than possibilities, and their strict BCI and ruliad distinctions moved into their date bases. The four remaining horizon items (orbital compute to proto-Dyson around 2046, whole-brain emulation and Kardashev scaling around 2050, Transcension around 2060) were reassessed and stay beyond 2040: the FCC's 25 November 2026 authorization of SpaceX's orbital data-centre constellation is a licence, not deployed capacity or off-world industry. The moved records' reviewed evidence, reference and game bindings were re-reviewed against the new wording and re-pinned to their new ids.",
   "domains": {
     "individual": "Individual",
     "social": "Social",
@@ -1004,6 +1004,18 @@
           "mBand": 11,
           "mPrecision": "year",
           "mBasis": "Interpretability results publish on annual conference cycles whose acceptances land mid-year."
+        },
+        {
+          "t": "Implantable neural interfaces support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration",
+          "d": "technology",
+          "high": false,
+          "prob": 45,
+          "revisedAt": "2026-12-09T02:27:15.468Z",
+          "changeNote": "Moved into the dated timeline from the post-superintelligence horizon at the owner's request, because its best guess (around 2035) falls inside 2026–2040. Its 72% was conditional on aligned superintelligence and every listed prerequisite; 45% is the unconditional chance, and the wording now states the outcome rather than a possibility.",
+          "m": 6,
+          "mBand": 11,
+          "mPrecision": "year",
+          "mBasis": "In November 2026 the FDA approved Neuralink's LINK study, the first US pivotal trial of an implanted brain-computer interface, after more than 30 implanted participants, and in July 2026 Pitt and UChicago reported touch-restoring cortical stimulation in five people over 27 implant-years without a serious adverse event. Approvals for implanted communication BCIs follow from about 2030; bidirectional systems that add sensory restoration need their own pivotal trials, so the best guess is mid-2035."
         }
       ],
       "match": {
@@ -1443,6 +1455,30 @@
           "mBand": 16,
           "mPrecision": "year",
           "mBasis": "Assessed against annual critical-infrastructure dependency reviews published in the second half."
+        },
+        {
+          "t": "Genuinely non-invasive neural interfaces become a separate, lower-risk path to communication and augmentation",
+          "d": "technology",
+          "high": false,
+          "prob": 30,
+          "revisedAt": "2026-12-09T02:27:15.468Z",
+          "changeNote": "Moved into the dated timeline from the post-superintelligence horizon at the owner's request, because its best guess (around 2040) falls inside 2026–2040. Its 40% was conditional on aligned superintelligence and every listed prerequisite; 30% is the unconditional chance, and the wording now states the outcome rather than a possibility.",
+          "m": 6,
+          "mBand": 16,
+          "mPrecision": "year",
+          "mBasis": "Genuinely non-invasive interfaces (scalp EEG, wearable MEG, fNIRS, ultrasound or optical sensing) remain laboratory and bedside demonstrations in 2026, far below implanted bandwidth. They need clinically useful external sensing, multi-site validation and safe portable home use, about five years behind the implanted path, so the best guess is mid-2040. Endovascular BCIs are minimally invasive, not non-invasive, and wrist sEMG or other peripheral muscle and nerve interfaces are not BCIs, so neither counts."
+        },
+        {
+          "t": "Ruliad research yields discriminating, testable physical predictions or engineering consequences",
+          "d": "technology",
+          "high": false,
+          "prob": 7,
+          "revisedAt": "2026-12-09T02:27:15.468Z",
+          "changeNote": "Moved into the dated timeline from the post-superintelligence horizon at the owner's request, because its best guess (around 2040) falls inside 2026–2040. Its 10% was conditional on aligned superintelligence and every listed prerequisite; 7% is the unconditional chance, and the wording now states the outcome rather than a condition.",
+          "m": 6,
+          "mBand": 16,
+          "mPrecision": "year",
+          "mBasis": "More than six years after the Wolfram Physics Project began, the ruliad has produced no accepted quantitative prediction that differs from established physics. If AI-accelerated theoretical physics arrives in the late 2030s, as this timeline expects of science generally, a discriminating, testable result is most likely around mid-2040, if the framework yields one at all. The ruliad is a computational-metaphysics and foundational-physics research construct, not an established physical theory, a destination or a simulation to enter."
         }
       ],
       "match": {
@@ -1474,104 +1510,8 @@
   ],
   "postSuperintelligence": {
     "title": "Post-superintelligence horizon",
-    "summary": "Dependency-gated possibilities beyond the dated timeline. Each carries a conditional best-guess date: when it could arrive if aligned superintelligence and every listed prerequisite arrive first, with a window of several years either side. conditionalProb is conditional on aligned superintelligence and every listed prerequisite, not a probability by 2040; mutually exclusive outward-expansion and inward-transcension branches can coexist here without being forced into the dated timeline.",
+    "summary": "Dependency-gated possibilities beyond the dated timeline. Each carries a conditional best-guess date after 2040: when it could arrive if aligned superintelligence and every listed prerequisite arrive first, with a window of several years either side. A possibility whose best guess falls inside 2026–2040 belongs in the dated timeline instead. conditionalProb is conditional on aligned superintelligence and every listed prerequisite, not a probability by 2040; mutually exclusive outward-expansion and inward-transcension branches can coexist here without being forced into the dated timeline.",
     "items": [
-      {
-        "id": "implantable-neural-symbiosis",
-        "t": "Implantable neural interfaces could support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration",
-        "d": "technology",
-        "epistemic": "conditional",
-        "conditionalProb": 72,
-        "dependencies": [
-          "Long-term biocompatible intracortical or cortical-surface hardware with stable signals",
-          "Reproducible high-bandwidth decoding and safe, precise stimulation across multi-patient trials",
-          "Regulatory approval for chronic home use with cybersecurity, consent and explantability safeguards",
-          "Aligned superintelligence accelerates materials, decoding and stimulation without bypassing clinical validation"
-        ],
-        "indicators": [
-          "Peer-reviewed multi-patient communication or robotic-control outcomes with preregistered endpoints",
-          "Stable bidirectional home use measured over years rather than supervised demonstrations",
-          "Reproduced sensory-restoration outcomes without unacceptable device or procedure adverse events",
-          "Pivotal trials and approvals beyond early-feasibility cohorts"
-        ],
-        "caveat": "Current implanted studies are small and safety-first; company announcements alone do not establish efficacy, bandwidth or durable home use, and surgery plus chronic hardware carry material risks.",
-        "match": {
-          "headline": "Implantable bidirectional BCI and neural symbiosis",
-          "search": "Neuralink BCI neural implant",
-          "phrases": [
-            "brain computer interface",
-            "neural implant",
-            "bidirectional bci",
-            "sensory restoration",
-            "neuralink"
-          ],
-          "strong": [
-            "bci",
-            "neuralink",
-            "intracortical",
-            "implant",
-            "stimulation"
-          ],
-          "weak": [
-            "brain",
-            "neural",
-            "prosthetic"
-          ]
-        },
-        "mYear": 2035,
-        "m": 6,
-        "mBand": 36,
-        "mPrecision": "year",
-        "mBasis": "In 2026 implanted BCIs are still in early-feasibility safety trials, with single-participant home-use records and no pivotal trial or approval. Pivotal trials and approval for chronic home use take years more, and bidirectional sensory restoration follows communication; aligned superintelligence after 2028–2030 can speed materials and decoding but not years of clinical follow-up, so if every prerequisite is met the best guess is the mid-2030s."
-      },
-      {
-        "id": "non-invasive-neural-symbiosis",
-        "t": "Genuinely non-invasive neural interfaces could become a separate, lower-risk path to communication and augmentation",
-        "d": "technology",
-        "epistemic": "speculative",
-        "conditionalProb": 40,
-        "dependencies": [
-          "External EEG, MEG, fNIRS, ultrasound or optical sensing reaches clinically useful signal quality",
-          "Communication decoding and safe stimulation reproduce across patients and independent laboratories",
-          "Portable systems remain robust outside controlled laboratories without implanted components",
-          "Aligned superintelligence accelerates sensing and decoding while preserving consent and safety"
-        ],
-        "indicators": [
-          "Registered clinical communication or control trials using only external sensing or stimulation",
-          "Peer-reviewed patient outcomes that reproduce useful bandwidth outside the laboratory",
-          "Independent comparisons against implanted systems on accuracy, latency and long-term reliability",
-          "Portable non-invasive systems demonstrate safe home use"
-        ],
-        "caveat": "Current genuinely non-invasive systems do not match implanted bandwidth. Endovascular BCIs are minimally invasive, not non-invasive, and wrist sEMG or other peripheral muscle and nerve interfaces are not BCIs.",
-        "match": {
-          "headline": "Genuinely non-invasive BCI pathway",
-          "search": "non-invasive BCI EEG MEG ultrasound",
-          "phrases": [
-            "non invasive bci",
-            "eeg brain computer",
-            "meg brain interface",
-            "fnirs brain interface",
-            "transcranial ultrasound"
-          ],
-          "strong": [
-            "eeg",
-            "meg",
-            "fnirs",
-            "ultrasound",
-            "optical"
-          ],
-          "weak": [
-            "brain",
-            "neural",
-            "interface"
-          ]
-        },
-        "mYear": 2040,
-        "m": 6,
-        "mBand": 48,
-        "mPrecision": "year",
-        "mBasis": "Genuinely non-invasive interfaces remain far below implanted bandwidth in 2026, with laboratory demonstrations rather than reproduced home use. They need better external sensing (wearable MEG, ultrasound or optical) and multi-site validation, so even with aligned superintelligence speeding sensing and decoding, the conditional best guess sits about five years after the implanted path, around 2040."
-      },
       {
         "id": "whole-brain-emulation-and-uploading",
         "t": "Whole-brain emulation could enable digital minds, but mind uploading and digital immortality would still leave identity continuity unresolved",
@@ -1760,52 +1700,6 @@
         "mBand": 108,
         "mPrecision": "year",
         "mBasis": "This is a speculative hypothesis with no empirical confirmation, so its date is the least certain on the site. It needs superintelligence first and then a deliberate choice of density over expansion once outward infrastructure is possible, so the conditional best guess sits after the outward branch of the mid-2040s, around 2060, with about nine years either side."
-      },
-      {
-        "id": "ruliad-testable-physics",
-        "t": "Ruliad research could become forecast-relevant only if it yields discriminating, testable physical predictions or engineering consequences",
-        "d": "technology",
-        "epistemic": "speculative",
-        "conditionalProb": 10,
-        "dependencies": [
-          "The ruliad receives a precise, tractable formalism with clearly stated physical commitments",
-          "It produces predictions that differ from established theories and cannot be tuned after observation",
-          "Independent researchers reproduce the mathematics, simulations and experimental implications",
-          "At least one validated prediction enables a distinct engineering consequence"
-        ],
-        "indicators": [
-          "Peer-reviewed papers derive quantitative, falsifiable predictions unique to the framework",
-          "Independent teams reproduce a discriminating result",
-          "Experiments compare ruliad-derived predictions against established physical theories",
-          "A validated result changes the design or performance of a real engineered system"
-        ],
-        "caveat": "The ruliad is a computational-metaphysics and foundational-physics research construct with unfinished formalism, not an established physical theory, a destination, a simulation to enter or a proven roadmap for superintelligence.",
-        "match": {
-          "headline": "Ruliad testable physics branch",
-          "search": "Wolfram ruliad testable physics",
-          "phrases": [
-            "the ruliad",
-            "rulial space",
-            "wolfram physics",
-            "computational metaphysics",
-            "testable prediction"
-          ],
-          "strong": [
-            "ruliad",
-            "rulial",
-            "wolfram"
-          ],
-          "weak": [
-            "physics",
-            "computation",
-            "formalism"
-          ]
-        },
-        "mYear": 2040,
-        "m": 6,
-        "mBand": 48,
-        "mPrecision": "year",
-        "mBasis": "Six years after the Wolfram Physics Project began, the ruliad has produced no accepted quantitative prediction that differs from established physics. If aligned superintelligence speeds up theoretical physics the way this timeline expects science to accelerate in the late 2030s, a discriminating, testable result is a conditional best guess for around 2040, if the framework yields one at all."
       }
     ]
   }

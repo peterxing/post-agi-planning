@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "rulesVersion": "coalition-1",
   "rulesSha256": "b5755555d635a75276f117d882ccaf6e1b53eb9d483e11ed640b2b58f38df12a",
-  "forecastSha256": "2969722fcae48c5a681396869a6e2ec1f06098d6dbd4b32a05d5c8e91e15b48a",
+  "forecastSha256": "1b9afba8837fe172396622386dcb790d5cae56b721a310f51ef6cef7c981ad3f",
   "authorSha256": "7b676d97f7ad4acf1349de7bc06a3ca50db54b396c01502d24d40dd40d6fdabe",
   "bookSha256": "309b67df150aa1cf9e5bb770638afdb4f9cb40e0b9a8a3488319d1c8c12e93fc",
   "toolsSha256": "34bfefacf44df312dbb9b63f0422a3028dd9cb4adcd615f94432677855fb859a",
-  "mappingSha256": "cc52a74a05a3507006a5b39015bcc1ca898e2b58dc0629ae2c28b5a22a9e4c27",
+  "mappingSha256": "b64d4064874299949811a4c010f7e0fefa976cd217faefb85e7aed8d438abc83",
   "sourceIndexSha256": "00ca344323fda6c4bcfeca4fcfb953e4379bbf62f17563bc5d573e0d6f625b81",
   "book": [
     {
@@ -5182,6 +5182,32 @@
       "simulationScope": "Not simulated: Tracing a model circuit, detecting deception or validating interpretability tools. The original forecast, probability and source evidence remain unchanged."
     },
     {
+      "forecastId": "2035-7",
+      "recordSha256": "602e73d6afdef18a21a352a28fad9372867c2e095034d22d6924c243193554ab",
+      "mission": "M11",
+      "region": "frontier",
+      "task": "frontier",
+      "choices": [
+        "rights",
+        "exclusive",
+        "observe"
+      ],
+      "secondaryMissions": [
+        "M08"
+      ],
+      "chapters": [
+        11,
+        8,
+        2,
+        4,
+        10
+      ],
+      "mechanicRole": "Conditional research charter / Implantable neural symbiosis",
+      "conceptScenario": "The embodied-agency emphasis plus rights/oversight or observation keeps consent and prerequisite boundaries attached to the frontier commitment.",
+      "tradeoff": "The research emphasis and consent boundary are explicit; rights/oversight, exclusive funding and observation have different assurance, access and output effects.",
+      "simulationScope": "Not simulated: Implantation, bandwidth, bidirectional communication, sensory restoration or an achieved forecast. The original forecast, probability and source evidence remain unchanged."
+    },
+    {
       "forecastId": "2036-0",
       "recordSha256": "1135811540bca0894badb1281f0cc6c86fa094be0b418e1af3b996c3c33e7bad",
       "mission": "M06",
@@ -5888,34 +5914,8 @@
       "simulationScope": "Not simulated: Actual infrastructure dependency, shutdown capability or sovereignty. The original forecast, probability and source evidence remain unchanged."
     },
     {
-      "forecastId": "horizon-implantable-neural-symbiosis",
-      "recordSha256": "e785ab465519483298ef1a2eda81f5f5fd9662dc472237dd5d9c82ccc5f26832",
-      "mission": "M11",
-      "region": "frontier",
-      "task": "frontier",
-      "choices": [
-        "rights",
-        "exclusive",
-        "observe"
-      ],
-      "secondaryMissions": [
-        "M08"
-      ],
-      "chapters": [
-        11,
-        8,
-        2,
-        4,
-        10
-      ],
-      "mechanicRole": "Conditional research charter / Implantable neural symbiosis",
-      "conceptScenario": "The embodied-agency emphasis plus rights/oversight or observation keeps consent and prerequisite boundaries attached to the frontier commitment.",
-      "tradeoff": "The research emphasis and consent boundary are explicit; rights/oversight, exclusive funding and observation have different assurance, access and output effects.",
-      "simulationScope": "Not simulated: Implantation, bandwidth, bidirectional communication, sensory restoration or an achieved horizon. The original forecast, probability and source evidence remain unchanged."
-    },
-    {
-      "forecastId": "horizon-non-invasive-neural-symbiosis",
-      "recordSha256": "575b02d4c354089560e8a2d9c06c71c062131d7800ab10a5bc19a9d5ac732c4c",
+      "forecastId": "2040-3",
+      "recordSha256": "3ba1f0a7d9b45183b938f6cd3580b0638339f7962016dfd4a8794f59107a4531",
       "mission": "M11",
       "region": "frontier",
       "task": "frontier",
@@ -5937,6 +5937,33 @@
       "conceptScenario": "The embodied-agency emphasis allows a conditional research commitment while the no-enhancement/observation choices remain valid.",
       "tradeoff": "The research emphasis and consent boundary are explicit; rights/oversight, exclusive funding and observation have different assurance, access and output effects.",
       "simulationScope": "Not simulated: A non-invasive device, communication accuracy, augmentation or proof of lower clinical risk. The original forecast, probability and source evidence remain unchanged."
+    },
+    {
+      "forecastId": "2040-4",
+      "recordSha256": "e1eb9620c4688d3dcedb66a1bf61e6a4bd5ffef1cce0f000b744c59e0003e248",
+      "mission": "M11",
+      "region": "frontier",
+      "task": "frontier",
+      "choices": [
+        "rights",
+        "exclusive",
+        "observe"
+      ],
+      "secondaryMissions": [
+        "M03"
+      ],
+      "chapters": [
+        11,
+        3,
+        5,
+        7,
+        8,
+        12
+      ],
+      "mechanicRole": "Conditional research charter / Testability of ruliad ideas",
+      "conceptScenario": "The inward/theoretical selection retains the evidence boundary and the option to observe rather than claim a result.",
+      "tradeoff": "The research emphasis and consent boundary are explicit; rights/oversight, exclusive funding and observation have different assurance, access and output effects.",
+      "simulationScope": "Not simulated: Discriminating physical predictions, experiments, engineering consequences or theoretical validation. The original forecast, probability and source evidence remain unchanged."
     },
     {
       "forecastId": "horizon-whole-brain-emulation-and-uploading",
@@ -6041,33 +6068,6 @@
       "conceptScenario": "The inward/theoretical emphasis is a distinct frontier selection from outward exploration; neither selection validates the hypothesis.",
       "tradeoff": "The research emphasis and consent boundary are explicit; rights/oversight, exclusive funding and observation have different assurance, access and output effects.",
       "simulationScope": "Not simulated: STEM compression, transcension, miniaturization limits or evidence that the inward branch is true. The original forecast, probability and source evidence remain unchanged."
-    },
-    {
-      "forecastId": "horizon-ruliad-testable-physics",
-      "recordSha256": "2f22f774b23c46227d2decc083f304388c03e6bd5a6baf17b3d70df4671285b3",
-      "mission": "M11",
-      "region": "frontier",
-      "task": "frontier",
-      "choices": [
-        "rights",
-        "exclusive",
-        "observe"
-      ],
-      "secondaryMissions": [
-        "M03"
-      ],
-      "chapters": [
-        11,
-        3,
-        5,
-        7,
-        8,
-        12
-      ],
-      "mechanicRole": "Conditional research charter / Testability of ruliad ideas",
-      "conceptScenario": "The inward/theoretical selection retains the evidence boundary and the option to observe rather than claim a result.",
-      "tradeoff": "The research emphasis and consent boundary are explicit; rights/oversight, exclusive funding and observation have different assurance, access and output effects.",
-      "simulationScope": "Not simulated: Discriminating physical predictions, experiments, engineering consequences or theoretical validation. The original forecast, probability and source evidence remain unchanged."
     }
   ],
   "coverage": {
