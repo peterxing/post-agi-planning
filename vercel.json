@@ -22,6 +22,10 @@
     {
       "source": "/speaking",
       "destination": "https://peterxing.github.io/singularity-daily/speaking"
+    },
+    {
+      "source": "/play",
+      "destination": "https://peterxing.github.io/singularity-daily/play"
     }
   ],
   "headers": [

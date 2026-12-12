@@ -670,6 +670,7 @@ changed; only routing: `middleware.ts` (Vercel Routing Middleware) and `vercel.j
 | `/daily`, `/daily/*` | the Daily, proxied by `vercel.json` on both domains (`/daily` is an alias; `/daily/*` carries its files) |
 | `/support` | the Daily's supporter page (`support.html` on its GitHub Pages site, built by its `engine\build\support.js` from Transhumanism Australia's Stripe payment links), proxied by `vercel.json` on both domains |
 | `/speaking` | Peter's speaking page (`speaking.html` on the Daily's GitHub Pages site, written by hand; its deposit button is the Stripe payment link the Daily's `engine\build\support.js speaking` makes), proxied by `vercel.json` on both domains |
+| `/play` | *Singularity: Navigate the Future*, Peter's 3D game of the nine paths through Sydney (`play.html` on the Daily's GitHub Pages site, which frames the game from peterxing-singularity.peterxing.chatgpt.site and links players to the real forecasts; since 12 December 2026), proxied by `vercel.json` on both domains. Not this site's own game at `/game` |
 | `/guide` | this site's unchanged `index.html` on both domains. Links into the Guide that point at `/` (the AI timeline's "Back to the field guide", the game's header) land on the Daily on peterxing.com, whose `route.js` forwards them here |
 
 The Daily forwards old links to the Guide's homepage (`/#chapter-3`, `/#event-2027-1`, `/?fd=economic`
