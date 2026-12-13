@@ -26,6 +26,10 @@
     {
       "source": "/play",
       "destination": "https://peterxing.github.io/singularity-daily/play"
+    },
+    {
+      "source": "/light-geometry",
+      "destination": "https://peterxing.github.io/singularity-daily/light-geometry"
     }
   ],
   "headers": [
