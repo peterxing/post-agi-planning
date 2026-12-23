@@ -30,6 +30,18 @@
     {
       "source": "/light-geometry",
       "destination": "https://peterxing.github.io/singularity-daily/light-geometry"
+    },
+    {
+      "source": "/chiral-lattice",
+      "destination": "https://peterxing.github.io/singularity-daily/chiral-lattice"
+    },
+    {
+      "source": "/de-sitter-lab",
+      "destination": "https://peterxing.github.io/singularity-daily/de-sitter-lab"
+    },
+    {
+      "source": "/navigate",
+      "destination": "https://peterxing.github.io/singularity-daily/navigate"
     }
   ],
   "headers": [
