@@ -40,6 +40,10 @@
       "destination": "https://peterxing.github.io/singularity-daily/de-sitter-lab"
     },
     {
+      "source": "/ruliad-lab",
+      "destination": "https://peterxing.github.io/singularity-daily/ruliad-lab"
+    },
+    {
       "source": "/navigate",
       "destination": "https://peterxing.github.io/singularity-daily/navigate"
     }
