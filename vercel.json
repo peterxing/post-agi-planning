@@ -44,6 +44,14 @@
       "destination": "https://peterxing.github.io/singularity-daily/ruliad-lab"
     },
     {
+      "source": "/shape-of-now",
+      "destination": "https://peterxing.github.io/singularity-daily/shape-of-now"
+    },
+    {
+      "source": "/afterlight",
+      "destination": "https://peterxing.github.io/singularity-daily/afterlight"
+    },
+    {
       "source": "/navigate",
       "destination": "https://peterxing.github.io/singularity-daily/navigate"
     }
