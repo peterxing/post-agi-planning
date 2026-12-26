@@ -52,6 +52,10 @@
       "destination": "https://peterxing.github.io/singularity-daily/afterlight"
     },
     {
+      "source": "/hypothesis-atlas",
+      "destination": "https://peterxing.github.io/singularity-daily/hypothesis-atlas"
+    },
+    {
       "source": "/navigate",
       "destination": "https://peterxing.github.io/singularity-daily/navigate"
     }
