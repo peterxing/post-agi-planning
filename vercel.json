@@ -28,6 +28,18 @@
       "destination": "https://peterxing.github.io/singularity-daily/play"
     },
     {
+      "source": "/eacc-vs-ea",
+      "destination": "https://peterxing.github.io/singularity-daily/eacc-vs-ea"
+    },
+    {
+      "source": "/neural-clash",
+      "destination": "https://peterxing.github.io/singularity-daily/neural-clash"
+    },
+    {
+      "source": "/vector-raid",
+      "destination": "https://peterxing.github.io/singularity-daily/vector-raid"
+    },
+    {
       "source": "/light-geometry",
       "destination": "https://peterxing.github.io/singularity-daily/light-geometry"
     },
