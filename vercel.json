@@ -40,6 +40,10 @@
       "destination": "https://peterxing.github.io/singularity-daily/vector-raid"
     },
     {
+      "source": "/2027",
+      "destination": "https://peterxing.github.io/singularity-daily/2027"
+    },
+    {
       "source": "/light-geometry",
       "destination": "https://peterxing.github.io/singularity-daily/light-geometry"
     },
