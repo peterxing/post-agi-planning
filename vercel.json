@@ -72,6 +72,10 @@
       "destination": "https://peterxing.github.io/singularity-daily/hypothesis-atlas"
     },
     {
+      "source": "/gravity-lab",
+      "destination": "https://peterxing.github.io/singularity-daily/gravity-lab"
+    },
+    {
       "source": "/navigate",
       "destination": "https://peterxing.github.io/singularity-daily/navigate"
     }
