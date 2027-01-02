@@ -4,10 +4,10 @@
   "rulesSha256": "b5755555d635a75276f117d882ccaf6e1b53eb9d483e11ed640b2b58f38df12a",
   "forecastSha256": "1b9afba8837fe172396622386dcb790d5cae56b721a310f51ef6cef7c981ad3f",
   "authorSha256": "504a31c27d47a8b8ea5793ba833f2e7f1e0fd153a80079a67e3e1b4d69d82c2c",
-  "bookSha256": "2b9074a794b8bbfd62fd152c3c2a7d7089582ef27ec799fe8b231160d787ff0c",
+  "bookSha256": "d5c70b01dc6a45fa9b74ffb548b8ba4ceabe5010127b508d79a895b8786b9da7",
   "toolsSha256": "34bfefacf44df312dbb9b63f0422a3028dd9cb4adcd615f94432677855fb859a",
-  "mappingSha256": "17b88f20e1cb0d9bcdf1f5cfdf0524dfe677e9d5a851d2f86c69ee1b9440d09c",
-  "sourceIndexSha256": "c366d9419644d1ed22fa0ae5e8d369cf18da8c06ee899808b05b860c34e6c15d",
+  "mappingSha256": "9c27cdc65feb5ed7c868a199798bbfdb59c3f3cdf3eb0dc58cd16a807f12dc93",
+  "sourceIndexSha256": "422ff2b782abb86a637e0d38a1bd6fe97233ab5de270153505319df3070ab093",
   "book": [
     {
       "index": 0,
@@ -2678,7 +2678,7 @@
         {
           "tag": "p",
           "children": [
-            "Revised 1 January 2027. The big call came due on New Year's Eve, and it was wrong. This is the answer for it."
+            "Revised 2 January 2027. China, New York and America's next Speaker all reached for the controls over New Year, and that's now part of the answer."
           ]
         },
         "\n",
@@ -2736,15 +2736,15 @@
               ],
               "href": "https://labs.scale.com/leaderboard/rli"
             },
-            " as well as the professionals had. In another test the best of twelve models ",
+            " as well as the professionals had. Researchers also put one of Google's models in charge of a real car, in an empty car park, with some cones. It got round. It took ",
             {
               "tag": "a",
               "children": [
-                "managed about seventy per cent of everyday office errands"
+                "between 26 and 49 minutes"
               ],
-              "href": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+              "href": "https://www.gadgetreview.com/ai-has-learned-to-get-behind-the-wheel-of-real-cars-and-thats-kind-of-terrifying"
             },
-            ". Demis Hassabis, who runs Google DeepMind, had said in October that it was ",
+            ". A person takes about three. Demis Hassabis, who runs Google DeepMind, had said in October that human-level AI was ",
             {
               "tag": "a",
               "children": [
@@ -2782,7 +2782,7 @@
         {
           "tag": "p",
           "children": [
-            "So it can do something no human has done, and then miss a third of what you'd give the intern. I'd been watching the peaks. My test was about the valleys."
+            "So it can do something no human has done, and then take three-quarters of an hour to drive round some cones. I'd been watching the peaks. My test was about the valleys."
           ]
         },
         "\n",
@@ -2830,23 +2830,23 @@
                 "Deployment"
               ]
             },
-            " is what people have in their hands. It runs unevenly. Inside Anthropic there are about ",
+            " is what people have in their hands. It runs unevenly. At a spa in Singapore ",
             {
               "tag": "a",
               "children": [
-                "eight AI agents for every member of staff"
+                "a robot arm does your back while a person does your neck"
               ],
-              "href": "https://www.anthropic.com/institute/scaling-agents"
+              "href": "https://www.straitstimes.com/life/new-year-reset-how-natureland-plus-is-pairing-robotic-arms-with-human-hands-at-paragon"
             },
-            ". Outside, in April 2026, ",
+            ". And on New Year's Eve, the night my big call ran out, Tesla's robotaxis ",
             {
               "tag": "a",
               "children": [
-                "about 2.9% of American consumers"
+                "stopped in the road in three American cities"
               ],
-              "href": "https://finance.yahoo.com/technology/ai/articles/harvard-finds-just-2-9-161227420.html"
+              "href": "https://www.yahoo.com/news/us/articles/teslas-robotaxis-were-supposed-future-204140131.html"
             },
-            " were paying for one of the big AI services."
+            ", some with their hazard lights on and one of them on a drawbridge."
           ]
         },
         "\n",
@@ -2918,7 +2918,7 @@
               ],
               "href": "https://www.malaymail.com/news/tech-gadgets/2026/12/25/elon-musk-says-ai-will-be-smarter-than-almost-every-human-at-everything-by-2027/248480"
             },
-            " in 2027, and he's said that sort of thing before. People betting real money give 61% to some company ",
+            " in 2027, and he's said that sort of thing before. People betting real money give 56% to some company ",
             {
               "tag": "a",
               "children": [
@@ -2940,14 +2940,14 @@
         {
           "tag": "p",
           "children": [
-            "When the people selling the clocks can't agree on the time, look at the hands."
+            "The people selling the clocks can't agree on the time, so look at the hands."
           ]
         },
         "\n",
         {
           "tag": "p",
           "children": [
-            "Mine are still on the wall. Four of my forecasts have their best guess in 2027 and are waiting to be judged. Three to watch:"
+            "My own clock is still on the wall. Four of my forecasts have their best guess in 2027 and are waiting to be judged. Three to watch:"
           ]
         },
         "\n",
@@ -3018,7 +3018,45 @@
         {
           "tag": "p",
           "children": [
-            "I haven't moved any of them because of this one. They rest on agents and on money, and those have been running early. But they're the real examination. If they're marked wrong as well, every later date in this book is too soon, and I'll move them."
+            "That ",
+            {
+              "tag": "em",
+              "children": [
+                "if"
+              ]
+            },
+            " put on weight over New Year. On the last day of 2026 China published a draft law that would let it ",
+            {
+              "tag": "a",
+              "children": [
+                "destroy a model that escapes control"
+              ],
+              "href": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+            },
+            ". On the first day of 2027 New York began giving the big labs ",
+            {
+              "tag": "a",
+              "children": [
+                "72 hours to report a serious incident"
+              ],
+              "href": "https://nypost.com/2027/01/01/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/"
+            },
+            ", and the man about to become Speaker of the House in Washington asked them to ",
+            {
+              "tag": "a",
+              "children": [
+                "pause work on their most advanced models"
+              ],
+              "href": "https://finance.yahoo.com/technology/ai/articles/top-democrat-jeffries-calls-ai-173820262.html"
+            },
+            ". None of them can stop the clock alone. But that's three hands reaching for it in two days, and part of the answer to \"when\" is \"when we let it\"."
+          ]
+        },
+        "\n",
+        {
+          "tag": "p",
+          "children": [
+            "I haven't moved any of those dates because of the one I missed. They rest on agents and on money, and those have been running early. But they're the real examination. If they're marked wrong as well, every later date in this book is too soon, and I'll move them."
           ]
         },
         "\n",
@@ -3137,7 +3175,7 @@
         {
           "tag": "p",
           "children": [
-            "Start on 1 January 2027 and day 1,000 falls on 27 September 2029."
+            "Start on 2 January 2027 and day 1,000 falls on 28 September 2029."
           ]
         },
         "\n",
@@ -3378,7 +3416,7 @@
         {
           "tag": "p",
           "children": [
-            "There isn't a finishing test. There's a question to ask on 27 September 2029. If the thing you depend on most vanished tomorrow, how many people could you ring, and how many would ring you?"
+            "There isn't a finishing test. There's a question to ask on 28 September 2029. If the thing you depend on most vanished tomorrow, how many people could you ring, and how many would ring you?"
           ]
         },
         "\n",
@@ -3424,7 +3462,7 @@
             {
               "tag": "p",
               "children": [
-                "Write today's date on a page and call it day zero. Under it write 31 January 2027, 30 June 2027, 1 January 2028 and 27 September 2029. Put the first ninety-day review in your calendar and invite somebody. Now it's a plan."
+                "Write today's date on a page and call it day zero. Under it write 1 February 2027, 1 July 2027, 2 January 2028 and 28 September 2029. Put the first ninety-day review in your calendar and invite somebody. Now it's a plan."
               ]
             },
             "\n"
@@ -4494,7 +4532,7 @@
       ]
     }
   ],
-  "bookCharacters": 82906,
+  "bookCharacters": 84121,
   "tools": {
     "sixDs": [
       [
